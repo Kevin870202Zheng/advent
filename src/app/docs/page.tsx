@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { docsI18n } from "@/lib/i18n";
+import HreflangLinks from "@/components/HreflangLinks";
 import { serverLang } from "@/lib/server-lang";
 import { translate } from "@/lib/i18n";
 import { LangProvider } from "@/components/i18n-context";
@@ -8,8 +9,9 @@ import LanguageSwitcher from "@/components/LanguageSwitcher";
 import SoundToggle from "@/components/SoundToggle";
 
 export const metadata: Metadata = {
-  title: "文档 · 降临",
-  description: "科技点计算方法、贡献比例、时间轴尺度、社区共识与数据来源。",
+  title: "文档 · 方法与规则",
+  description: "科技点计算方法、人类与 AI 贡献比例、时间轴尺度、社区共识、数据来源与 AI 运营占比的完整说明。支持 9 种语言。",
+  openGraph: { url: "/docs", title: "文档 · THE ADVENT" },
 };
 
 const sections = [
@@ -31,6 +33,7 @@ export default async function DocsPage() {
     const d = docsI18n[lang] ?? docsI18n.en;
     return (
       <div className="app docs"><LangProvider lang={lang}>
+        <HreflangLinks path="/docs" />
         <header className="topbar">
           <Link className="brand" href="/">
             <span className="brand-en">THE ADVENT</span>
@@ -64,6 +67,7 @@ export default async function DocsPage() {
 
   return (
     <div className="app docs"><LangProvider lang={lang}>
+      <HreflangLinks path="/docs" />
       <header className="topbar">
         <Link className="brand" href="/">
           <span className="brand-en">THE ADVENT</span>

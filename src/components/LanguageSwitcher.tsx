@@ -12,7 +12,9 @@ export default function LanguageSwitcher() {
     const next = e.target.value;
     if (!isLang(next) || next === lang) return;
     document.cookie = `sd-lang=${next};path=/;max-age=31536000;samesite=lax`;
-    router.refresh();
+    const url = new URL(window.location.href);
+    url.searchParams.set("lang", next);
+    router.push(url.pathname + url.search, { scroll: false });
   }
 
   return (

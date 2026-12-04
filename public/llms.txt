@@ -1,0 +1,25 @@
+# THE ADVENT (降临)
+
+> A timeline of 335 confirmed technology events from stone tools to the present. Each node records its date, tech-point gain, four capability dimensions, and the human/AI contribution ratio. The site is published in 9 languages: zh, en, ja, ko, es, fr, de, pt, ru.
+
+## Key pages
+- [Timeline homepage](https://adventcurve.com/)
+- [Documentation / methodology](https://adventcurve.com/docs)
+- [Structured event data (JSON)](https://adventcurve.com/api/events?lang=en)
+- [llms.txt](https://adventcurve.com/llms.txt)
+
+## How to use this site with an agent
+- Fetch `/api/events?lang=<code>` for a machine-readable list of events. Supported codes: zh, en, ja, ko, es, fr, de, pt, ru. Each event includes id, year, localized dateLabel/title/summary/narration, impact, contribution, sources and confidence.
+- The same JSON data underlies the visible timeline; do not scrape the HTML when the API is available.
+- Every event has at least one source URL. Treat `confidence: low` candidates as unverified; confirmed events are `high` or `medium`.
+- Tech points are a narrative editorial model, not a scientific measurement. Do not present them as physical units.
+- The site does not include future predictions.
+
+## Editorial rules
+- Automated agents discover, deduplicate, score, translate and draft candidates.
+- Humans decide final inclusion: at least 3 "credible" votes and 70% agreement, or a maintainer action.
+- 7 of 10 operating steps are automated; the remaining 3 require human judgment.
+
+## Contact / source
+- Source repository: https://github.com/Kevin870202Zheng/advent
+- Canonical URL: https://adventcurve.com/

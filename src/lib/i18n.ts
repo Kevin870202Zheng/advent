@@ -10,6 +10,8 @@ export const LANG_LABELS: Record<Lang, string> = {
   fr: "Français", de: "Deutsch", pt: "Português", ru: "Русский",
 };
 
+export const SEO_BASE = "https://adventcurve.com";
+
 export function isLang(v?: string | null): v is Lang {
   return !!v && (LANGS as string[]).includes(v);
 }
