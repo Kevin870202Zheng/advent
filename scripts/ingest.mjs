@@ -14,7 +14,10 @@ const ROOT = process.cwd();
 const DATA_DIR = process.env.DATA_DIR ? path.resolve(process.env.DATA_DIR) : path.join(ROOT, "data");
 const CANDIDATES_DIR = path.join(DATA_DIR, "candidates");
 const EVENTS_PATH = path.join(DATA_DIR, "events.json");
-const MAX_CANDIDATES = Number(process.env.MAX_CANDIDATES || 8);
+const MAX_CANDIDATES = Number(process.env.MAX_CANDIDATES || 5);
+// 只有影响力达到"里程碑级"的突破才进入候选队列，避免把日常新闻放上曲线
+const MIN_SIGNIFICANCE = Number(process.env.MIN_SIGNIFICANCE || 70);
+const PER_SOURCE_LIMIT = Number(process.env.PER_SOURCE_LIMIT || 1);
 const TIMEOUT_MS = 12_000;
 
 const SOURCES = [
@@ -128,7 +131,7 @@ function heuristicScore(item) {
   score = Math.max(0, Math.min(96, Math.round(score)));
   return {
     significance: score,
-    impact: Math.round(score * 5.5),
+    impact: Math.max(5, Math.round(score / 5)),
     contributionAi: Math.min(0.95, 0.5 + (titleHits + hits) * 0.04),
     reason: `启发式评分（未配置 LLM_API_KEY）：里程碑信号 ${titleHits} 项、关键词 ${hits} 项、来源权重 ${item.weight}。`,
     confidence: "low",
@@ -143,7 +146,14 @@ async function llmScore(items) {
   const model = process.env.LLM_MODEL || "gpt-4o-mini";
   const prompt = `你是技术史编辑。评估以下科技新闻/论文是否为值得写入文明科技时间轴的"重大突破"。
 只输出 JSON：{"scores":[{"i":索引,"significance":0-100,"impact":科技点增量整数,"contributionAi":0-1,"category":"算法|算力|模型|生命|系统|材料|能源|交互|其他","reason":"不超过40字的中文理由","confidence":"high|medium|low"}]}
-标准：突破性、影响范围、可验证性。语言模型/AI相关进展的 contributionAi 应较高。不要凭空编造事实。`;
+评分尺度（significance）：
+ - 90-100：改变能力边界的历史级突破，例如首次证明重大数学猜想、全新计算范式、通用推理能力的代际跃迁。
+ - 75-89：重大突破，影响整个领域，且有独立来源或权威机构验证。
+ - 60-74：值得关注但不足以进入时间轴：常规产品发布、功能更新、单一基准刷新、性能提升、论文增量改进。
+ - 0-59：日常新闻、商业合作、融资、招聘、地区落地。
+ 只有 significance >= ${MIN_SIGNIFICANCE} 的事件才会被收录为候选；不要把普通发布、合作、小幅基准提升或未被独立验证的预印本评到 70 以上。
+ impact 使用本项目科技点尺度：常规突破 5-15，明显能力跃迁 20-60，历史级突破 80-200；不要一律填 10。
+ contributionAi 表示关键认知突破由谁完成，AI 相关的重大进展应较高。不要凭空编造事实。`;
   const res = await fetch(`${base}/chat/completions`, {
     method: "POST",
     headers: { "content-type": "application/json", authorization: `Bearer ${key}` },
@@ -226,7 +236,7 @@ async function main() {
         item,
         score: {
           significance: Math.max(0, Math.min(100, Number(s.significance))),
-          impact: Math.max(10, Math.round(Number(s.impact) || Number(s.significance) * 5)),
+          impact: Math.max(5, Math.min(250, Math.round(Number(s.impact) || Number(s.significance) / 5))),
           contributionAi: Math.max(0, Math.min(1, Number(s.contributionAi))),
           reason: String(s.reason || "LLM 评估").slice(0, 120),
           confidence: ["high", "medium", "low"].includes(s.confidence) ? s.confidence : "medium",
@@ -235,12 +245,13 @@ async function main() {
         },
       };
     })
-    .filter((x) => x.score.significance >= 45)
+    .filter((x) => x.score.significance >= MIN_SIGNIFICANCE)
+    .filter((x) => x.score.confidence !== "low")
     .sort((a, b) => b.score.significance - a.score.significance)
     .filter((x) => {
       // 单一来源最多 2 条，避免候选队列被一家公司的新闻刷屏
       const n = perSource.get(x.item.source) || 0;
-      if (n >= 2) return false;
+      if (n >= PER_SOURCE_LIMIT) return false;
       perSource.set(x.item.source, n + 1);
       return true;
     })

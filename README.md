@@ -76,7 +76,7 @@ src/app/api/candidates/...  候选列表
 cron（每日 02:00，见 vercel.json）
   → arXiv / Hugging Face / OpenAI / MIT TR / The Verge / TechCrunch / 量子位
   → 归一化 + 去重（标题相似度）
-  → 启发式预排序 → LLM 评分（可选）
+  → 启发式预排序 → LLM 影响力评估（保守阈值：significance ≥ 70、置信度非 low、每来源最多 1 条、总量最多 5 条）
   → data/candidates/*.json（status: review）
   → /review 人工审核
   → 通过后写入 data/events.json → 站点增量重建
@@ -124,7 +124,7 @@ Vercel Cron 可另设 `CRON_SECRET`（两者任一均可）。
 - 服务器为腾讯云轻量应用服务器 Ubuntu 24.04。站点独立部署在 `/home/ubuntu/advent/standalone`，使用 Next.js standalone 输出， systemd 服务名 `advent`，监听 `127.0.0.1:3000`（对外由 nginx `/etc/nginx/sites-available/advent` 反代）。服务器上的其他项目未改动。
 - 更新流程：本地 `npm run build` 后，同步 `.next/standalone/` 到服务器同名目录，再同步 `.next/static/` 到 `standalone/.next/static/`，最后 `sudo systemctl restart advent`。
 - 部署用 SSH 私钥在部署机 `~/.ssh/advent_deploy`，公钥已加入服务器 `ubuntu` 用户的 `authorized_keys`。
-- LLM 评分走内网千问模型：本机 macOS LaunchAgent `com.advent.qwen-tunnel` 建立反向 SSH 隧道，把服务器 `127.0.0.1:38081` 转发到本机局域网 `192.168.80.81:3001`。服务器 `/etc/advent.env`（仅 root 可读）配置 `LLM_BASE_URL=http://127.0.0.1:38081/v1`、`LLM_MODEL=qwen3.8-flash-next-nvfp4`、`LLM_API_KEY`、`ADMIN_TOKEN`。本机离线时隧道断开，抓取会自动回退到启发式评分，不影响站点浏览。
+- LLM 评分走内网千问模型：本机 macOS LaunchAgent `com.advent.qwen-tunnel` 建立反向 SSH 隧道，把服务器 `127.0.0.1:38081` 转发到本机局域网 `192.168.80.81:3001`。服务器 `/etc/advent.env`（仅 root 可读）配置 `LLM_BASE_URL=http://127.0.0.1:38081/v1`、`LLM_MODEL=qwen3.8-flash-next-nvfp4`、`LLM_API_KEY`、`ADMIN_TOKEN`。本机离线时隧道断开，抓取会回退到启发式评分，但这类候选标记为 low，不会进入待确认队列，不影响站点浏览。
 
 ### 自动运营 agent（草稿模式）
 

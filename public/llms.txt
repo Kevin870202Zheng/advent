@@ -16,7 +16,7 @@
 - The site does not include future predictions.
 
 ## Editorial rules
-- Automated agents discover, deduplicate, score, translate and draft candidates.
+- Automated agents discover, deduplicate, score, translate and draft candidates. Candidates require a significance score >= 70 (milestone-level impact), non-low confidence, at most one candidate per source and at most five per run; routine releases and minor benchmark gains are excluded.
 - Humans decide final inclusion: at least 3 "credible" votes and 70% agreement, or a maintainer action.
 - 7 of 10 operating steps are automated; the remaining 3 require human judgment.
 
