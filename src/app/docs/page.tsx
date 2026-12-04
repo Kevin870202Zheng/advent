@@ -38,7 +38,7 @@ export default async function DocsPage() {
           <Link className="brand" href="/">
             <span className="brand-en">THE ADVENT</span>
           </Link>
-          <div className="topbar-right"><SoundToggle /><Link className="nav-link" href="/">← {translate(lang, "nav.back")}</Link><LanguageSwitcher /></div>
+          <div className="topbar-right"><SoundToggle /><Link className="nav-link" href="/">← {translate(lang, "nav.back")}</Link><Link className="nav-link" href="/feedback">{translate(lang, "nav.feedback")}</Link><LanguageSwitcher /></div>
         </header>
         <div className="docs-layout">
           <nav className="docs-nav" aria-label="Docs">
@@ -75,6 +75,7 @@ export default async function DocsPage() {
         <div className="topbar-right">
           <SoundToggle />
           <Link className="nav-link" href="/">← 返回时间轴</Link>
+          <Link className="nav-link" href="/feedback">建议</Link>
           <LanguageSwitcher />
         </div>
       </header>

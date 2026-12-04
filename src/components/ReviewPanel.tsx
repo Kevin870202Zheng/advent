@@ -80,6 +80,7 @@ export default function ReviewPanel({ initial }: { initial: Candidate[] }) {
         <input className="btn" style={{ minWidth: 220 }} placeholder={t("review.author")} value={author}
           onChange={(e) => { setAuthor(e.target.value); window.localStorage.setItem("silicon-dawn-author", e.target.value); }} />
         <Link className="btn" href="/">← {t("nav.timeline")}</Link>
+        <Link className="btn" href="/feedback">{t("nav.feedback")}</Link>
         <span className="token-note">{items.length} · {t("header.pending")}</span>
         <SoundToggle />
         <LanguageSwitcher />

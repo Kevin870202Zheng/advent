@@ -73,6 +73,22 @@ export interface ReviewComment {
   createdAt: string;
 }
 
+export type SuggestionStatus = "review" | "accepted" | "rejected";
+
+export interface Suggestion {
+  id: string;
+  title: string;
+  detail: string;
+  author: string;
+  source?: string;
+  visitorId: string;
+  createdAt: string;
+  status: SuggestionStatus;
+  aiScore?: number;
+  aiReason?: string;
+  tags?: string[];
+}
+
 export interface EventComment {
   id: string;
   eventId: string;

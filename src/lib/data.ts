@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { z } from "zod";
-import type { Candidate, EventComment, TechEvent } from "./types";
+import type { Candidate, EventComment, Suggestion, TechEvent } from "./types";
 import { computeTechPoints } from "./timeline";
 
 const ROOT = process.cwd();
@@ -92,6 +92,20 @@ const eventCommentSchema = z.object({
   helpful: z.array(z.string()).default([]),
 });
 
+const suggestionSchema = z.object({
+  id: z.string(),
+  title: z.string(),
+  detail: z.string(),
+  author: z.string().default("Anonymous"),
+  source: z.string().optional(),
+  visitorId: z.string(),
+  createdAt: z.string(),
+  status: z.enum(["review", "accepted", "rejected"]).default("review"),
+  aiScore: z.number().optional(),
+  aiReason: z.string().optional(),
+  tags: z.array(z.string()).default([]),
+});
+
 export function readEvents(): TechEvent[] {
   const raw = JSON.parse(fs.readFileSync(EVENTS_PATH, "utf8"));
   return computeTechPoints(z.array(eventSchema).parse(raw) as TechEvent[]);
@@ -156,4 +170,43 @@ export function readAllComments(): Record<string, EventComment[]> {
     out[id] = readComments(id);
   }
   return out;
+}
+
+const SUGGESTIONS_DIR = path.join(DATA_DIR, "suggestions");
+export const SUGGESTIONS_PATH = SUGGESTIONS_DIR;
+
+function suggestionPath(id: string): string {
+  return path.join(SUGGESTIONS_DIR, `${id.replace(/[^a-zA-Z0-9_-]/g, "_")}.json`);
+}
+
+export function readSuggestions(): Suggestion[] {
+  if (!fs.existsSync(SUGGESTIONS_DIR)) return [];
+  return fs
+    .readdirSync(SUGGESTIONS_DIR)
+    .filter((f) => f.endsWith(".json"))
+    .map((f) => {
+      try {
+        return suggestionSchema.parse(JSON.parse(fs.readFileSync(path.join(SUGGESTIONS_DIR, f), "utf8"))) as Suggestion;
+      } catch {
+        return null;
+      }
+    })
+    .filter((x): x is Suggestion => x !== null)
+    .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+}
+
+export function writeSuggestion(suggestion: Suggestion): void {
+  fs.mkdirSync(SUGGESTIONS_DIR, { recursive: true, mode: 0o775 });
+  const file = suggestionPath(suggestion.id);
+  fs.writeFileSync(file, JSON.stringify(suggestion, null, 2) + "\n", { encoding: "utf8", mode: 0o664 });
+  try {
+    fs.chmodSync(file, 0o664);
+  } catch {
+    // 某些文件系统不支持 chmod，忽略
+  }
+}
+
+export function writeSuggestions(all: Suggestion[]): void {
+  fs.mkdirSync(SUGGESTIONS_DIR, { recursive: true });
+  for (const s of all) writeSuggestion(s);
 }

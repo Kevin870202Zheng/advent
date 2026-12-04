@@ -6,6 +6,7 @@
 - [Timeline homepage](https://adventcurve.com/)
 - [Documentation / methodology](https://adventcurve.com/docs)
 - [Structured event data (JSON)](https://adventcurve.com/api/events?lang=en)
+- [Suggestion box](https://adventcurve.com/feedback) and [accepted suggestions (JSON)](https://adventcurve.com/api/suggestions)
 - [llms.txt](https://adventcurve.com/llms.txt)
 
 ## How to use this site with an agent
@@ -18,6 +19,7 @@
 ## Editorial rules
 - Automated agents discover, deduplicate, score, translate and draft candidates. Candidates require a significance score >= 70 (milestone-level impact), non-low confidence, at most one candidate per source and at most five per run; routine releases and minor benchmark gains are excluded.
 - Humans decide final inclusion: at least 3 "credible" votes and 70% agreement, or a maintainer action.
+- Visitors can submit improvement suggestions at /feedback; AI reviews them daily and keeps only specific, actionable, non-duplicate suggestions scoring >= 70 in server storage at data/suggestions/.
 - 7 of 10 operating steps are automated; the remaining 3 require human judgment.
 
 ## Contact / source

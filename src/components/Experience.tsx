@@ -119,6 +119,7 @@ export default function Experience({
             <b>{AI_OPS_PERCENT}%</b> {t("ops.badge")}
           </a>
           <a className="nav-link" href="/docs">{t("nav.docs")}</a>
+          <a className="nav-link" href="/feedback">{t("nav.feedback")}</a>
           <LanguageSwitcher />
         </div>
       </header>

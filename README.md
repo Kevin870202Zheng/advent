@@ -126,6 +126,13 @@ Vercel Cron 可另设 `CRON_SECRET`（两者任一均可）。
 - 部署用 SSH 私钥在部署机 `~/.ssh/advent_deploy`，公钥已加入服务器 `ubuntu` 用户的 `authorized_keys`。
 - LLM 评分走内网千问模型：本机 macOS LaunchAgent `com.advent.qwen-tunnel` 建立反向 SSH 隧道，把服务器 `127.0.0.1:38081` 转发到本机局域网 `192.168.80.81:3001`。服务器 `/etc/advent.env`（仅 root 可读）配置 `LLM_BASE_URL=http://127.0.0.1:38081/v1`、`LLM_MODEL=qwen3.8-flash-next-nvfp4`、`LLM_API_KEY`、`ADMIN_TOKEN`。本机离线时隧道断开，抓取会回退到启发式评分，但这类候选标记为 low，不会进入待确认队列，不影响站点浏览。
 
+### 访客建议与 AI 筛选
+
+- `/feedback` 提供公开建议框，访客可提交标题、具体建议、署名和来源链接；同一访客最多保留 3 条待审建议。
+- 建议存入 `data/suggestions/*.json`，状态为 `review`。
+- 每日 agent 调用 `scripts/review-suggestions.mjs`，用 LLM 按「具体、可执行、有价值、不重复、不违反项目原则」评估；评分 ≥ 70 且判定 accept 的写入 `accepted` 并公开在 `/feedback` 与 `/api/suggestions`，其余标记 `rejected` 并记录原因。拒绝项不对外展示。
+- AI 不直接修改 `events.json`；建议只用于改进网站本身。
+
 ### 自动运营 agent（草稿模式）
 
 - 独立系统用户 `advent-agent`，工作区 `/srv/advent-agent`，与站点通过 `advent-data` 组共享 `data/`；该用户无法访问服务器上的其他项目。
