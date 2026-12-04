@@ -1,0 +1,9051 @@
+[
+  {
+    "id": "oldowan-tools",
+    "year": -2600000,
+    "dateLabel": "约 260 万年前",
+    "title": "奥杜威石器",
+    "titleEn": "Oldowan stone tools",
+    "era": "深时",
+    "category": "工具",
+    "impact": 3,
+    "dimensions": {
+      "E": 2,
+      "I": 1,
+      "C": 2,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "最早的石器砸击露出锋刃，人类第一次把物理规律外化为一件可传递的物品。",
+    "narration": "第一道刻痕划在石头上，也划在时间的起点。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oldowan"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "homo-habilis-b2400000",
+    "year": -2400000,
+    "dateLabel": "约 240 万年前",
+    "title": "能人出现",
+    "titleEn": "Homo habilis",
+    "era": "深时",
+    "category": "生命",
+    "impact": 4,
+    "dimensions": {
+      "E": 2,
+      "I": 2,
+      "C": 2,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "更早的人属开始系统制造工具，脑容量与手巧性共同上升。",
+    "narration": "手与脑开始互相塑造。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Homo_habilis"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "homo-erectus-b1600000",
+    "year": -1600000,
+    "dateLabel": "约 160 万年前",
+    "title": "直立人走出非洲",
+    "titleEn": "Homo erectus",
+    "era": "深时",
+    "category": "生命",
+    "impact": 7,
+    "dimensions": {
+      "E": 3,
+      "I": 2,
+      "C": 3,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "直立人扩散到欧亚大陆，是人类第一次大规模地理扩张。",
+    "narration": "第一步跨出了出生的大陆。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Homo_erectus"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "control-of-fire",
+    "year": -1000000,
+    "dateLabel": "约 100 万年前",
+    "title": "控制用火",
+    "titleEn": "Control of fire",
+    "era": "深时",
+    "category": "能源",
+    "impact": 8,
+    "dimensions": {
+      "E": 5,
+      "I": 1,
+      "C": 3,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "火被驯服：能量第一次不再来自当天的阳光，而来自可以被保存的余烬。",
+    "narration": "人类学会了保存一小块太阳。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Control_of_fire_by_early_humans"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "acheulean-handaxe",
+    "year": -500000,
+    "dateLabel": "约 50 万年前",
+    "title": "阿舍利手斧",
+    "titleEn": "Acheulean handaxe",
+    "era": "深时",
+    "category": "工具",
+    "impact": 5,
+    "dimensions": {
+      "E": 2,
+      "I": 2,
+      "C": 4,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "对称的双面手斧出现，制造者必须先在意念中持有“形状”，再把它从石头里释放出来。",
+    "narration": "工具第一次有了原型，而原型只存在于头脑里。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Acheulean"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "homo-sapiens",
+    "year": -200000,
+    "dateLabel": "约 20 万年前",
+    "title": "智人登场",
+    "titleEn": "Homo sapiens",
+    "era": "深时",
+    "category": "生命",
+    "impact": 6,
+    "dimensions": {
+      "E": 2,
+      "I": 3,
+      "C": 4,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "一个能够虚构、能够相信共同故事物种出现，为后来的所有协作系统写下底层协议。",
+    "narration": "能相信同一件不存在的事，人群才成为人群。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Homo_sapiens"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "cognitive-revolution",
+    "year": -70000,
+    "dateLabel": "约 7 万年前",
+    "title": "认知革命与语言",
+    "titleEn": "Cognitive revolution",
+    "era": "深时",
+    "category": "信息",
+    "impact": 12,
+    "dimensions": {
+      "E": 2,
+      "I": 6,
+      "C": 5,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "复杂语言让经验可以跨个体压缩与传递，知识第一次不必随死亡而清零。",
+    "narration": "记忆离开了脑袋，开始在人与人之间流动。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cognitive_revolution"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "symbolic-art",
+    "year": -50000,
+    "dateLabel": "约 5 万年前",
+    "title": "象征与岩画",
+    "titleEn": "Prehistoric cave art",
+    "era": "深时",
+    "category": "信息",
+    "impact": 7,
+    "dimensions": {
+      "E": 1,
+      "I": 5,
+      "C": 4,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "洞穴壁画把想象固定到岩壁，符号系统诞生，意义第一次可以脱离现场存在。",
+    "narration": "人类开始把梦画给后来的人看。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cave_painting"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "agricultural-revolution",
+    "year": -10000,
+    "dateLabel": "约 1 万年前",
+    "title": "农业革命",
+    "titleEn": "Neolithic Revolution",
+    "era": "深时",
+    "category": "能源",
+    "impact": 18,
+    "dimensions": {
+      "E": 6,
+      "I": 3,
+      "C": 6,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "人类不再追逐能量，而是生产能量；定居、剩余与分工由此成为可能。",
+    "narration": "从那一刻起，未来第一次可以被储存。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neolithic_Revolution"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "metallurgy",
+    "year": -6000,
+    "dateLabel": "约 6000 年前",
+    "title": "冶金与铜器",
+    "titleEn": "Copper Age metallurgy",
+    "era": "深时",
+    "category": "材料",
+    "impact": 10,
+    "dimensions": {
+      "E": 4,
+      "I": 2,
+      "C": 5,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "金属从石头中被辨认出来，材料不再只是被挑选，而是被转化。",
+    "narration": "人类开始向物质提问，并得到了回答。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copper_Age"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "writing-cuneiform",
+    "year": -3500,
+    "dateLabel": "约前 3500 年",
+    "title": "文字诞生",
+    "titleEn": "Cuneiform writing",
+    "era": "文明",
+    "category": "信息",
+    "impact": 14,
+    "dimensions": {
+      "E": 1,
+      "I": 8,
+      "C": 5,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "苏美尔泥板把账目变成可复核的符号，记忆第一次获得了外部硬盘。",
+    "narration": "思想开始拥有比肉身更长的寿命。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cuneiform"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "the-wheel",
+    "year": -3000,
+    "dateLabel": "约前 3000 年",
+    "title": "轮与车",
+    "titleEn": "Wheel",
+    "era": "文明",
+    "category": "工具",
+    "impact": 8,
+    "dimensions": {
+      "E": 5,
+      "I": 1,
+      "C": 4,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "滚动代替拖拽，距离的代价被重新定价，贸易与帝国获得物理基础。",
+    "narration": "世界变小了，因为路开始服从圆。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wheel"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "units-of-measurement-and-numerals--3000",
+    "year": -3000,
+    "dateLabel": "约前 3000 年",
+    "title": "度量单位与数字符号",
+    "titleEn": "Units of measurement and numerals",
+    "era": "文明",
+    "category": "信息",
+    "impact": 7,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "埃及、美索不达米亚与印度河文明出现长度、重量单位与最早的可解读数字系统。",
+    "narration": "世界第一次被统一计量。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Units_of_measurement"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "nippur-cubit-rod--2650",
+    "year": -2650,
+    "dateLabel": "约前 2650 年",
+    "title": "肘尺与长度标准",
+    "titleEn": "Nippur cubit rod",
+    "era": "文明",
+    "category": "工具",
+    "impact": 5,
+    "dimensions": {
+      "E": 2,
+      "I": 6,
+      "C": 5,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "尼普尔出土的肘尺棒是现存最早的长度单位实物记录。",
+    "narration": "一根棒子，定义了此后千年的建筑尺度。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cubit"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "pyramid-survey-b2600",
+    "year": -2600,
+    "dateLabel": "约前 2600 年",
+    "title": "金字塔测量工程",
+    "titleEn": "Pyramid survey",
+    "era": "文明",
+    "category": "工具",
+    "impact": 7,
+    "dimensions": {
+      "E": 3,
+      "I": 3,
+      "C": 5,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "大规模工程需要精确的测量、计量与组织，实用几何学由此积累。",
+    "narration": "误差被要求小于石块之间的缝隙。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "babylonian-geometry--2100",
+    "year": -2100,
+    "dateLabel": "约前 2100 年",
+    "title": "面积与二次方程",
+    "titleEn": "Babylonian geometry",
+    "era": "文明",
+    "category": "信息",
+    "impact": 7,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "巴比伦泥板记录面积、体积问题并求解矩形相关的二次方程，几何学开始成形。",
+    "narration": "土地的形状，第一次被写成了算式。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Babylonian_mathematics"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "babylonian-base-60-tables--2000",
+    "year": -2000,
+    "dateLabel": "约前 2000 年",
+    "title": "六十进制乘法表",
+    "titleEn": "Babylonian base-60 tables",
+    "era": "文明",
+    "category": "信息",
+    "impact": 6,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "巴比伦出现六十进制乘法表与原始位值记数，今天的分钟与角度仍沿用其遗产。",
+    "narration": "一小时六十分的习惯，来自四千年前的泥板。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Babylonian_numerals"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "ironworking-b1500",
+    "year": -1500,
+    "dateLabel": "约前 1500 年",
+    "title": "铁器冶炼",
+    "titleEn": "Ironworking",
+    "era": "文明",
+    "category": "材料",
+    "impact": 9,
+    "dimensions": {
+      "E": 4,
+      "I": 2,
+      "C": 4,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "赫梯人掌握炼铁，廉价而坚硬的金属改变了农业与战争。",
+    "narration": "铁比青铜更常见，也更锋利。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Iron_Age"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "pythagorean-theorem--700",
+    "year": -700,
+    "dateLabel": "约前 700 年",
+    "title": "勾股定理",
+    "titleEn": "Pythagorean theorem",
+    "era": "文明",
+    "category": "信息",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 8,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "印度《绳法经》与希腊传统各自发现直角三角形关系，成为几何学最核心的定理之一。",
+    "narration": "一个直角，把三条边锁在了一起。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pythagorean_theorem"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "anaxagoras-moonlight--500",
+    "year": -500,
+    "dateLabel": "约前 500 年",
+    "title": "月光是反射的阳光",
+    "titleEn": "Anaxagoras moonlight",
+    "era": "文明",
+    "category": "航天",
+    "impact": 5,
+    "dimensions": {
+      "E": 2,
+      "I": 6,
+      "C": 5,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "阿那克萨戈拉指出月光来自太阳反射，天体现象获得物理解释。",
+    "narration": "月亮自己不发光。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anaxagoras"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "axial-age",
+    "year": -500,
+    "dateLabel": "约前 500 年",
+    "title": "轴心时代",
+    "titleEn": "Axial Age",
+    "era": "文明",
+    "category": "信息",
+    "impact": 10,
+    "dimensions": {
+      "E": 1,
+      "I": 7,
+      "C": 6,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "几大文明几乎同时开始追问意义，人类把自身放进了抽象的价值系统。",
+    "narration": "在同一个世纪，人类第一次抬头问：为什么。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Axial_Age"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "irrational-numbers--500",
+    "year": -500,
+    "dateLabel": "约前 500 年",
+    "title": "无理数发现",
+    "titleEn": "Irrational numbers",
+    "era": "文明",
+    "category": "信息",
+    "impact": 8,
+    "dimensions": {
+      "E": 1,
+      "I": 8,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "毕达哥拉斯学派发现正方形对角线与边不可公度，数的概念被扩展。",
+    "narration": "有些长度，永远写不成分数。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irrational_number"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "p-ini-formal-grammar--400",
+    "year": -400,
+    "dateLabel": "约前 4 世纪",
+    "title": "波你尼形式语法",
+    "titleEn": "Pāṇini formal grammar",
+    "era": "文明",
+    "category": "信息",
+    "impact": 7,
+    "dimensions": {
+      "E": 1,
+      "I": 8,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "波你尼用规则系统描述梵语语法，构造出人类最早的形式系统之一。",
+    "narration": "语言被写成了一套可执行的规则。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/P%C4%81%E1%B9%87ini"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "platonic-solids-and-conic-sections--400",
+    "year": -400,
+    "dateLabel": "约前 4 世纪",
+    "title": "柏拉图立体与圆锥曲线",
+    "titleEn": "Platonic solids and conic sections",
+    "era": "文明",
+    "category": "信息",
+    "impact": 7,
+    "dimensions": {
+      "E": 1,
+      "I": 8,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "泰埃泰图斯枚举正多面体，梅内克缪斯发现圆锥曲线，几何对象被系统分类。",
+    "narration": "形状第一次有了完整的名单。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Platonic_solid"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "mozi-camera-obscura--350",
+    "year": -350,
+    "dateLabel": "约前 350 年",
+    "title": "墨子小孔成像",
+    "titleEn": "Mozi camera obscura",
+    "era": "文明",
+    "category": "物理",
+    "impact": 5,
+    "dimensions": {
+      "E": 2,
+      "I": 6,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "《墨经》记录小孔成像现象，光的直线传播被实验观察。",
+    "narration": "倒立的影像，揭示了光走的是直线。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Camera_obscura"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "platonic-academy-b350",
+    "year": -350,
+    "dateLabel": "约前 350 年",
+    "title": "柏拉图学园",
+    "titleEn": "Platonic Academy",
+    "era": "文明",
+    "category": "信息",
+    "impact": 5,
+    "dimensions": {
+      "E": 1,
+      "I": 6,
+      "C": 5,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "系统化的哲学与数学教育出现，抽象论证成为可传承的技艺。",
+    "narration": "辩论成为一门可以被教授的技术。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Platonic_Academy"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "euclid-algorithm-and-infinite-primes--300",
+    "year": -300,
+    "dateLabel": "约前 300 年",
+    "title": "欧几里得算法与素数无限",
+    "titleEn": "Euclid algorithm and infinite primes",
+    "era": "文明",
+    "category": "信息",
+    "impact": 9,
+    "dimensions": {
+      "E": 1,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "《几何原本》给出求最大公约数的算法，并证明素数有无穷多个。",
+    "narration": "素数无穷多，被一个反证法永远钉住。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Euclidean_algorithm"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "euclid-elements",
+    "year": -300,
+    "dateLabel": "约前 300 年",
+    "title": "《几何原本》",
+    "titleEn": "Euclid's Elements",
+    "era": "文明",
+    "category": "信息",
+    "impact": 6,
+    "dimensions": {
+      "E": 1,
+      "I": 6,
+      "C": 5,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "公理与演绎被写进一本书，人类第一次拥有了可以自我检验的知识结构。",
+    "narration": "真理不再来自权威，而来自证明。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Euclid%27s_Elements"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "aristarchus-heliocentrism--260",
+    "year": -260,
+    "dateLabel": "约前 260 年",
+    "title": "阿里斯塔克日心模型",
+    "titleEn": "Aristarchus heliocentrism",
+    "era": "文明",
+    "category": "航天",
+    "impact": 6,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "阿里斯塔克提出地球绕太阳运行的初步模型，比哥白尼早十七个世纪。",
+    "narration": "太阳居中这个想法，第一次被说出来。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aristarchus_of_Samos"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "archimedes-principle-b250",
+    "year": -250,
+    "dateLabel": "约前 250 年",
+    "title": "阿基米德原理",
+    "titleEn": "Archimedes' principle",
+    "era": "文明",
+    "category": "信息",
+    "impact": 8,
+    "dimensions": {
+      "E": 3,
+      "I": 7,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "浮力与杠杆被定量描述，数学第一次直接支配物体。",
+    "narration": "洗澡时发现的规律，统治了此后的船。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archimedes"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "eratosthenes-measures-earth--250",
+    "year": -250,
+    "dateLabel": "约前 250 年",
+    "title": "埃拉托色尼测量地球",
+    "titleEn": "Eratosthenes measures Earth",
+    "era": "文明",
+    "category": "航天",
+    "impact": 7,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "埃拉托色尼用不同城市的太阳高度角估算地球周长，误差仅约百分之二。",
+    "narration": "几根影子，量出了整个地球。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eratosthenes"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "apollonius-conic-sections--200",
+    "year": -200,
+    "dateLabel": "约前 200 年",
+    "title": "阿波罗尼乌斯圆锥曲线",
+    "titleEn": "Apollonius conic sections",
+    "era": "文明",
+    "category": "信息",
+    "impact": 7,
+    "dimensions": {
+      "E": 1,
+      "I": 8,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "阿波罗尼乌斯系统研究椭圆、抛物线与双曲线，为后来的轨道力学埋下工具。",
+    "narration": "圆锥被切开，天体轨道有了几何语言。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Apollonius_of_Perga"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "zhang-cang-elimination--165",
+    "year": -165,
+    "dateLabel": "约前 165 年",
+    "title": "高斯消元法雏形",
+    "titleEn": "Zhang Cang elimination",
+    "era": "文明",
+    "category": "信息",
+    "impact": 6,
+    "dimensions": {
+      "E": 1,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "张苍在《九章算术》体系中给出类似高斯消元的线性方程组解法。",
+    "narration": "解方程组，有了可重复的流程。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nine_Chapters_on_the_Mathematical_Art"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "hipparchus-star-catalog-b150",
+    "year": -150,
+    "dateLabel": "约前 150 年",
+    "title": "喜帕恰斯星表",
+    "titleEn": "Hipparchus star catalog",
+    "era": "文明",
+    "category": "航天",
+    "impact": 6,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 5,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "恒星位置被系统编录，岁差被发现，天体运动进入可比较的记录。",
+    "narration": "天空第一次有了编号。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hipparchus"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "heron-s-formula-60",
+    "year": 60,
+    "dateLabel": "约 60 年",
+    "title": "海伦公式",
+    "titleEn": "Heron's formula",
+    "era": "文明",
+    "category": "信息",
+    "impact": 6,
+    "dimensions": {
+      "E": 1,
+      "I": 7,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "海伦给出由三边求三角形面积的公式，几何计算摆脱了对高的依赖。",
+    "narration": "三条边，就足以知道一块地的面积。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heron's_formula"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "ptolemaic-system-100",
+    "year": 100,
+    "dateLabel": "约 100 年",
+    "title": "托勒密地心体系",
+    "titleEn": "Ptolemaic system",
+    "era": "文明",
+    "category": "信息",
+    "impact": 7,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "本轮与均轮把行星运动纳入可计算的几何模型，虽错但可检验。",
+    "narration": "一个错误的模型，第一次可以被计算推翻。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Geocentric_model"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "papermaking",
+    "year": 105,
+    "dateLabel": "105 年",
+    "title": "造纸术改良",
+    "titleEn": "Papermaking",
+    "era": "文明",
+    "category": "材料",
+    "impact": 12,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 4,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "蔡伦把书写材料的成本压低了一个数量级，知识开始有可能流向更多人的手中。",
+    "narration": "思想的载体变轻了，它开始飞得更远。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Papermaking"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "diophantus-algebra-250",
+    "year": 250,
+    "dateLabel": "约 250 年",
+    "title": "丢番图代数符号",
+    "titleEn": "Diophantus algebra",
+    "era": "文明",
+    "category": "信息",
+    "impact": 7,
+    "dimensions": {
+      "E": 1,
+      "I": 8,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "《算术》使用早期代数符号求解不定方程，代数开始脱离纯文字叙述。",
+    "narration": "未知数第一次有了自己的记号。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diophantus"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "aryabhata-zero-and-sine-499",
+    "year": 499,
+    "dateLabel": "499 年",
+    "title": "阿耶波多零与三角",
+    "titleEn": "Aryabhata zero and sine",
+    "era": "文明",
+    "category": "信息",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "阿耶波多用零符号与十进制，并给出正弦近似、立方根算法与日食计算。",
+    "narration": "印度数学把零变成普通数字，计算能力大幅跃升。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aryabhata"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "brahmagupta-and-zero-628",
+    "year": 628,
+    "dateLabel": "628 年",
+    "title": "零的符号化",
+    "titleEn": "Brahmagupta and zero",
+    "era": "文明",
+    "category": "信息",
+    "impact": 8,
+    "dimensions": {
+      "E": 1,
+      "I": 8,
+      "C": 5,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "婆罗门笈多给出零的运算规则，位值制数学获得完整表达能力。",
+    "narration": "空无被赋予符号，数学因此可以表达“什么都没有”。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brahmagupta"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "al-khwarizmi-algebra-820",
+    "year": 820,
+    "dateLabel": "约 820 年",
+    "title": "代数学命名",
+    "titleEn": "Al-Khwarizmi algebra",
+    "era": "文明",
+    "category": "信息",
+    "impact": 8,
+    "dimensions": {
+      "E": 1,
+      "I": 8,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "花拉子米系统求解一次与二次方程，代数成为独立学科。",
+    "narration": "解方程成为一门学问，而不只是一种技巧。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Algebra"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "ibn-sahl-snell-s-law-984",
+    "year": 984,
+    "dateLabel": "984 年",
+    "title": "折射定律",
+    "titleEn": "Ibn Sahl Snell's law",
+    "era": "文明",
+    "category": "物理",
+    "impact": 7,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "伊本·海赛姆之前的伊本·萨hl 已发现折射定律的早期形式。",
+    "narration": "光线弯曲的规律，被写成比例。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Snell's_law"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "al-karaji-induction-1000",
+    "year": 1000,
+    "dateLabel": "约 1000 年",
+    "title": "数学归纳法",
+    "titleEn": "Al-Karaji induction",
+    "era": "文明",
+    "category": "信息",
+    "impact": 7,
+    "dimensions": {
+      "E": 1,
+      "I": 8,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "卡拉吉在代数著作中使用数学归纳论证，无限序列的证明有了通用方法。",
+    "narration": "一步之后是下一步，证明可以无限延伸。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mathematical_induction"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "book-of-optics-1020",
+    "year": 1020,
+    "dateLabel": "约 1020 年",
+    "title": "《光学书》",
+    "titleEn": "Book of Optics",
+    "era": "文明",
+    "category": "信息",
+    "impact": 7,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "伊本·海赛姆用实验与几何研究视觉，反驳了眼睛发光的旧说。",
+    "narration": "看见，第一次被当作光学问题而非哲学问题。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ibn_al-Haytham"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "shen-kuo-magnetic-declination-1020",
+    "year": 1020,
+    "dateLabel": "约 1020 年",
+    "title": "沈括与磁偏角",
+    "titleEn": "Shen Kuo magnetic declination",
+    "era": "文明",
+    "category": "物理",
+    "impact": 6,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "沈括记录磁针偏角与大气折射，并解释彩虹成因。",
+    "narration": "指南针并不指向正北，这个偏差被记录下来。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shen_Kuo"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "movable-type",
+    "year": 1040,
+    "dateLabel": "约 1040 年",
+    "title": "活字印刷",
+    "titleEn": "Movable type",
+    "era": "文明",
+    "category": "信息",
+    "impact": 15,
+    "dimensions": {
+      "E": 2,
+      "I": 8,
+      "C": 5,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "文字被拆成可复用的单元，复制知识第一次成为工业问题。",
+    "narration": "人类学会把思想拆成零件，再装回去。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Movable_type"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "compass-navigation",
+    "year": 1088,
+    "dateLabel": "约 1088 年",
+    "title": "指南针用于航海",
+    "titleEn": "Compass navigation",
+    "era": "文明",
+    "category": "工具",
+    "impact": 8,
+    "dimensions": {
+      "E": 3,
+      "I": 4,
+      "C": 4,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "方向从星光与经验中解耦，变成一枚可以随时读取的指针。",
+    "narration": "人类不再需要问路，只需要问针。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Compass"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "roger-bacon-empirical-method-1267",
+    "year": 1267,
+    "dateLabel": "1267 年",
+    "title": "实验与证据方法",
+    "titleEn": "Roger Bacon empirical method",
+    "era": "文明",
+    "category": "信息",
+    "impact": 8,
+    "dimensions": {
+      "E": 2,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "罗吉尔·培根主张理论必须由感官数据与仪器观测验证，科学方法的先声。",
+    "narration": "理论必须接受实验的审判。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roger_Bacon"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "eyeglasses-1290",
+    "year": 1290,
+    "dateLabel": "1290 年",
+    "title": "眼镜",
+    "titleEn": "Eyeglasses",
+    "era": "文明",
+    "category": "交互",
+    "impact": 5,
+    "dimensions": {
+      "E": 2,
+      "I": 6,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "意大利北部出现眼镜，人类第一次用光学器件补偿自身感官缺陷。",
+    "narration": "视力可以被玻璃修补。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasses"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "madhava-series-1380",
+    "year": 1380,
+    "dateLabel": "约 1380 年",
+    "title": "泰勒级数与圆周率级数",
+    "titleEn": "Madhava series",
+    "era": "文明",
+    "category": "信息",
+    "impact": 9,
+    "dimensions": {
+      "E": 1,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "喀拉拉学派的马德哈瓦给出三角函数的无穷级数与圆周率级数，微积分思想早现。",
+    "narration": "无限多项相加，逼近一个精确的数。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Madhava_of_Sangamagrama"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "gutenberg-press",
+    "year": 1450,
+    "dateLabel": "约 1450 年",
+    "title": "古腾堡印刷机",
+    "titleEn": "Gutenberg printing press",
+    "era": "文明",
+    "category": "信息",
+    "impact": 20,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "机械复制让知识以前所未有的速度扩散，宗教、科学与政治同时被改写。",
+    "narration": "一本书不再属于一个人，它开始属于一个时代。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gutenberg%27s_printing_press"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "leonardo-anatomy-1500",
+    "year": 1500,
+    "dateLabel": "约 1500 年",
+    "title": "达芬奇解剖图谱",
+    "titleEn": "Leonardo anatomy",
+    "era": "文明",
+    "category": "生命",
+    "impact": 6,
+    "dimensions": {
+      "E": 2,
+      "I": 6,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "解剖被精确绘图记录，结构与功能开始被并列观察。",
+    "narration": "人体被画成了可拆卸的机器。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leonardo_da_Vinci"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "heliocentrism",
+    "year": 1543,
+    "dateLabel": "1543 年",
+    "title": "日心说",
+    "titleEn": "Heliocentrism",
+    "era": "文明",
+    "category": "信息",
+    "impact": 10,
+    "dimensions": {
+      "E": 1,
+      "I": 7,
+      "C": 6,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "哥白尼把地球从宇宙中心移走，人类第一次 systematic 地怀疑自己的位置。",
+    "narration": "我们从中心被请了出来，从此再没有回去。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heliocentrism"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "complex-numbers-1545",
+    "year": 1545,
+    "dateLabel": "1545 年",
+    "title": "复数",
+    "titleEn": "Complex numbers",
+    "era": "文明",
+    "category": "信息",
+    "impact": 9,
+    "dimensions": {
+      "E": 1,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "卡尔达诺在解三次方程时引入虚数，数的版图被扩展。",
+    "narration": "负数开平方，竟也能算出答案。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Complex_number"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "equal-sign-1557",
+    "year": 1557,
+    "dateLabel": "1557 年",
+    "title": "等号",
+    "titleEn": "Equal sign",
+    "era": "文明",
+    "category": "信息",
+    "impact": 5,
+    "dimensions": {
+      "E": 1,
+      "I": 6,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "罗伯特·雷科德引入等号符号，数学表达走向标准化。",
+    "narration": "一个符号，让相等变得一眼可见。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Recorde"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "cardano-probability-1564",
+    "year": 1564,
+    "dateLabel": "1564 年",
+    "title": "概率的系统研究",
+    "titleEn": "Cardano probability",
+    "era": "文明",
+    "category": "信息",
+    "impact": 7,
+    "dimensions": {
+      "E": 1,
+      "I": 8,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "卡尔达诺系统分析赌博中的机会，概率论有了最早的理论处理。",
+    "narration": "运气开始被计算。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Probability"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "gregorian-calendar-1582",
+    "year": 1582,
+    "dateLabel": "1582 年",
+    "title": "格里高利历",
+    "titleEn": "Gregorian calendar",
+    "era": "文明",
+    "category": "信息",
+    "impact": 4,
+    "dimensions": {
+      "E": 1,
+      "I": 6,
+      "C": 5,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "历法误差被修正，时间计量成为跨地区可对齐的标准。",
+    "narration": "人类把日历调准了一刻钟。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gregorian_calendar"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "vi-te-symbolic-algebra-1591",
+    "year": 1591,
+    "dateLabel": "1591 年",
+    "title": "符号代数",
+    "titleEn": "Viète symbolic algebra",
+    "era": "文明",
+    "category": "信息",
+    "impact": 8,
+    "dimensions": {
+      "E": 1,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "韦达用字母表示未知量与系数，现代代数记号体系形成。",
+    "narration": "未知数有了字母，方程开始通用。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Vi%C3%A8te"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "optical-telescope-1608",
+    "year": 1608,
+    "dateLabel": "1608 年",
+    "title": "望远镜发明",
+    "titleEn": "Optical telescope",
+    "era": "文明",
+    "category": "工具",
+    "impact": 8,
+    "dimensions": {
+      "E": 3,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "荷兰眼镜匠造出最早的光学望远镜，天体观测工具诞生。",
+    "narration": "镜片叠起来，天空被拉近。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Telescope"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "galileo-telescope",
+    "year": 1609,
+    "dateLabel": "1609 年",
+    "title": "望远镜观测",
+    "titleEn": "Galilean telescope",
+    "era": "文明",
+    "category": "工具",
+    "impact": 12,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 5,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "镜片延伸了眼睛，木星的卫星让“另一个中心”成为可观测的事实。",
+    "narration": "眼睛被延长了，权威被缩短了。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Galileo_Galilei"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "kepler-s-laws-1609",
+    "year": 1609,
+    "dateLabel": "1609 年",
+    "title": "开普勒行星定律",
+    "titleEn": "Kepler's laws",
+    "era": "文明",
+    "category": "航天",
+    "impact": 10,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "开普勒由第谷数据得出行星轨道为椭圆等定律，天体运动第一次被精确描述。",
+    "narration": "行星不再画圆，而是画椭圆。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kepler's_laws_of_planetary_motion"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "logarithms-1614",
+    "year": 1614,
+    "dateLabel": "1614 年",
+    "title": "对数",
+    "titleEn": "Logarithms",
+    "era": "文明",
+    "category": "信息",
+    "impact": 8,
+    "dimensions": {
+      "E": 2,
+      "I": 8,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "纳皮尔发明对数，把繁重的乘除运算化为加减，天文计算效率大幅提升。",
+    "narration": "乘法被改写成加法。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Logarithm"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "compound-microscope-1620",
+    "year": 1620,
+    "dateLabel": "1620 年",
+    "title": "复式显微镜",
+    "titleEn": "Compound microscope",
+    "era": "文明",
+    "category": "工具",
+    "impact": 7,
+    "dimensions": {
+      "E": 3,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "欧洲出现复式显微镜，微观世界进入可观测范围。",
+    "narration": "两片镜片，打开了一个新世界。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Microscope"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "circulation-of-blood-1628",
+    "year": 1628,
+    "dateLabel": "1628 年",
+    "title": "血液循环理论",
+    "titleEn": "Circulation of blood",
+    "era": "文明",
+    "category": "生命",
+    "impact": 8,
+    "dimensions": {
+      "E": 3,
+      "I": 7,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "哈维用解剖与定量实验证明血液在体内循环，生理学摆脱了古希腊权威。",
+    "narration": "血液第一次被画成闭环。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Harvey"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "analytic-geometry-1637",
+    "year": 1637,
+    "dateLabel": "1637 年",
+    "title": "解析几何",
+    "titleEn": "Analytic geometry",
+    "era": "文明",
+    "category": "信息",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "笛卡尔把几何问题转为代数方程，空间与符号被统一。",
+    "narration": "图形与方程成为同一件事。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Analytic_geometry"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "barometer-1643",
+    "year": 1643,
+    "dateLabel": "1643 年",
+    "title": "气压计与真空",
+    "titleEn": "Barometer",
+    "era": "文明",
+    "category": "物理",
+    "impact": 7,
+    "dimensions": {
+      "E": 4,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "托里拆利发明水银气压计，真空与大气压成为可测量对象。",
+    "narration": "一根水银柱，量出了空气的重量。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Evangelista_Torricelli"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "probability-theory-1654",
+    "year": 1654,
+    "dateLabel": "1654 年",
+    "title": "概率论起点",
+    "titleEn": "Probability theory",
+    "era": "文明",
+    "category": "信息",
+    "impact": 8,
+    "dimensions": {
+      "E": 2,
+      "I": 8,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "帕斯卡与费马的通信建立概率计算，不确定事件可被度量。",
+    "narration": "偶然性第一次被算出来。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Probability_theory"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "pendulum-clock-1656",
+    "year": 1656,
+    "dateLabel": "1656 年",
+    "title": "摆钟",
+    "titleEn": "Pendulum clock",
+    "era": "文明",
+    "category": "工具",
+    "impact": 6,
+    "dimensions": {
+      "E": 3,
+      "I": 6,
+      "C": 6,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "惠更斯用等时性制造摆钟，时间第一次可被精确分割。",
+    "narration": "时间从日影变成了齿轮。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Christiaan_Huygens"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "boyle-s-law-1662",
+    "year": 1662,
+    "dateLabel": "1662 年",
+    "title": "波义耳定律",
+    "titleEn": "Boyle's law",
+    "era": "文明",
+    "category": "物理",
+    "impact": 8,
+    "dimensions": {
+      "E": 4,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "波义耳通过实验确立气体压强与体积的关系，实验物理学范式成型。",
+    "narration": "气体被压缩，规律浮现。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boyle's_law"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "hooke-s-cells-1665",
+    "year": 1665,
+    "dateLabel": "1665 年",
+    "title": "细胞观察",
+    "titleEn": "Hooke's cells",
+    "era": "文明",
+    "category": "生命",
+    "impact": 7,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "胡克用显微镜观察软木切片并命名细胞，微观生命进入视野。",
+    "narration": "一间间小房间，构成了生命。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Hooke"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "philosophical-transactions-1665",
+    "year": 1665,
+    "dateLabel": "1665 年",
+    "title": "首个同行评议期刊",
+    "titleEn": "Philosophical Transactions",
+    "era": "文明",
+    "category": "信息",
+    "impact": 7,
+    "dimensions": {
+      "E": 1,
+      "I": 7,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "英国皇家学会创办《哲学汇刊》，科学成果开始通过公开评议传播。",
+    "narration": "发现第一次需要公开发表并接受质疑。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Philosophical_Transactions_of_the_Royal_Society"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "redi-spontaneous-generation-1668",
+    "year": 1668,
+    "dateLabel": "1668 年",
+    "title": "反驳自然发生说",
+    "titleEn": "Redi spontaneous generation",
+    "era": "文明",
+    "category": "生命",
+    "impact": 7,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "雷迪用对照实验证明腐肉不会自然生蛆，实验生物学开端。",
+    "narration": "一个对照实验，推翻了千年的直觉。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francesco_Redi"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "steno-stratigraphy-1669",
+    "year": 1669,
+    "dateLabel": "1669 年",
+    "title": "地层学与化石",
+    "titleEn": "Steno stratigraphy",
+    "era": "文明",
+    "category": "生命",
+    "impact": 7,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "斯泰诺提出化石是埋藏于地层的生物遗骸，地层叠覆律奠定地质学基础。",
+    "narration": "石头里藏着一部编年史。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicolas_Steno"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "newton-spectrum-1672",
+    "year": 1672,
+    "dateLabel": "1672 年",
+    "title": "白光由色光组成",
+    "titleEn": "Newton spectrum",
+    "era": "文明",
+    "category": "物理",
+    "impact": 8,
+    "dimensions": {
+      "E": 3,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "牛顿用棱镜把白光分解为彩色光谱，颜色研究进入物理阶段。",
+    "narration": "白色不是一个颜色，而是一切颜色的混合。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newton's_discovery_of_the_composition_of_white_light"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "infinitesimal-calculus-1675",
+    "year": 1675,
+    "dateLabel": "1675 年",
+    "title": "微积分",
+    "titleEn": "Infinitesimal calculus",
+    "era": "文明",
+    "category": "信息",
+    "impact": 10,
+    "dimensions": {
+      "E": 2,
+      "I": 10,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "莱布尼茨与牛顿各自发展微积分，连续变化第一次可被精确计算。",
+    "narration": "变化率与面积，被统一成一种语言。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Calculus"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "leeuwenhoek-microorganisms-1676",
+    "year": 1676,
+    "dateLabel": "1676 年",
+    "title": "微生物观察",
+    "titleEn": "Leeuwenhoek microorganisms",
+    "era": "文明",
+    "category": "生命",
+    "impact": 8,
+    "dimensions": {
+      "E": 2,
+      "I": 8,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "列文虎克用自制透镜看到细菌与原生动物，一个不可见的世界被打开。",
+    "narration": "水滴里原来住满了生命。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "r-mer-speed-of-light-1676",
+    "year": 1676,
+    "dateLabel": "1676 年",
+    "title": "光速首次测量",
+    "titleEn": "Rømer speed of light",
+    "era": "文明",
+    "category": "物理",
+    "impact": 7,
+    "dimensions": {
+      "E": 3,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "罗默由木星卫星食的时延估算光速，光不再是瞬时传播。",
+    "narration": "光有速度，宇宙有了延迟。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ole_R%C3%B8mer"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "wave-theory-of-light-1678",
+    "year": 1678,
+    "dateLabel": "1678 年",
+    "title": "光的波动说",
+    "titleEn": "Wave theory of light",
+    "era": "文明",
+    "category": "信息",
+    "impact": 7,
+    "dimensions": {
+      "E": 2,
+      "I": 8,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "惠更斯提出光以波传播，解释了反射与折射。",
+    "narration": "光开始被当作一种在空间中传播的东西。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Christiaan_Huygens"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "newton-principia",
+    "year": 1687,
+    "dateLabel": "1687 年",
+    "title": "《自然哲学的数学原理》",
+    "titleEn": "Philosophiæ Naturalis Principia Mathematica",
+    "era": "文明",
+    "category": "信息",
+    "impact": 30,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "天上与地上的运动被同一组方程统一，宇宙第一次显得可以被计算。",
+    "narration": "宇宙说出了一句可被推导的话。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "opticks-1704",
+    "year": 1704,
+    "dateLabel": "1704 年",
+    "title": "《光学》",
+    "titleEn": "Opticks",
+    "era": "文明",
+    "category": "信息",
+    "impact": 6,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "牛顿用棱镜与实验研究颜色，实验方法进入物理学核心。",
+    "narration": "白色被拆成七种颜色。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Opticks"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "linnaean-taxonomy-1735",
+    "year": 1735,
+    "dateLabel": "1735 年",
+    "title": "林奈分类体系",
+    "titleEn": "Linnaean taxonomy",
+    "era": "文明",
+    "category": "生命",
+    "impact": 7,
+    "dimensions": {
+      "E": 1,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "双名法为物种建立统一坐标，生命多样性首次可被系统检索。",
+    "narration": "每一种生物都有了姓氏和名字。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carl_Linnaeus"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "latent-heat-1750",
+    "year": 1750,
+    "dateLabel": "1750 年",
+    "title": "潜热",
+    "titleEn": "Latent heat",
+    "era": "文明",
+    "category": "能源",
+    "impact": 7,
+    "dimensions": {
+      "E": 5,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "约瑟夫·布莱克发现相变吸收潜热，热力学有了早期概念。",
+    "narration": "冰融化时吞下热，却不升温。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Latent_heat"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "franklin-lightning-1751",
+    "year": 1751,
+    "dateLabel": "1751 年",
+    "title": "闪电是电",
+    "titleEn": "Franklin lightning",
+    "era": "文明",
+    "category": "物理",
+    "impact": 7,
+    "dimensions": {
+      "E": 5,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "富兰克林通过风筝实验证明闪电与静电同源，并发明避雷针。",
+    "narration": "天空的电被引入了导线。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Benjamin_Franklin"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "bayes-theorem-1763",
+    "year": 1763,
+    "dateLabel": "1763 年",
+    "title": "贝叶斯定理",
+    "titleEn": "Bayes' theorem",
+    "era": "文明",
+    "category": "信息",
+    "impact": 8,
+    "dimensions": {
+      "E": 1,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "贝叶斯给出由新证据更新信念的规则，统计推断获得数学基础。",
+    "narration": "信念可以被证据一步步修正。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bayes'_theorem"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "steam-engine",
+    "year": 1769,
+    "dateLabel": "1769 年",
+    "title": "改良蒸汽机",
+    "titleEn": "Watt steam engine",
+    "era": "工业",
+    "category": "能源",
+    "impact": 45,
+    "dimensions": {
+      "E": 9,
+      "I": 2,
+      "C": 7,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "蒸汽机不再依赖水力与风力，人类第一次把能量从地理约束中解放出来。",
+    "narration": "动力脱离了河流，工业开始自己选择落点。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Steam_engine"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "discovery-of-oxygen-1774",
+    "year": 1774,
+    "dateLabel": "1774 年",
+    "title": "氧气发现",
+    "titleEn": "Discovery of oxygen",
+    "era": "工业",
+    "category": "化学",
+    "impact": 8,
+    "dimensions": {
+      "E": 5,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "普利斯特里与拉瓦锡确认氧气，燃烧现象获得正确解释。",
+    "narration": "火终于有了化学解释。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oxygen"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "discovery-of-uranus-1781",
+    "year": 1781,
+    "dateLabel": "1781 年",
+    "title": "天王星发现",
+    "titleEn": "Discovery of Uranus",
+    "era": "文明",
+    "category": "航天",
+    "impact": 5,
+    "dimensions": {
+      "E": 2,
+      "I": 6,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "威廉·赫歇尔发现首颗近代新增行星，太阳系边界被推开。",
+    "narration": "太阳系忽然大了一圈。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uranus"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "montgolfier-balloon-1783",
+    "year": 1783,
+    "dateLabel": "1783 年",
+    "title": "热气球飞行",
+    "titleEn": "Montgolfier balloon",
+    "era": "文明",
+    "category": "工具",
+    "impact": 6,
+    "dimensions": {
+      "E": 5,
+      "I": 6,
+      "C": 6,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "蒙戈尔菲耶兄弟实现载人升空，人类首次离开地面。",
+    "narration": "人类第一次比鸟飞得更高。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Montgolfier_brothers"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "cuvier-extinction-1796",
+    "year": 1796,
+    "dateLabel": "1796 年",
+    "title": "灭绝成为事实",
+    "titleEn": "Cuvier extinction",
+    "era": "文明",
+    "category": "生命",
+    "impact": 7,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "居维叶用化石证明物种会灭绝，地球生命史不再是静态的。",
+    "narration": "化石说明，有些物种永远不会回来。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Georges_Cuvier"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "smallpox-vaccine-1796",
+    "year": 1796,
+    "dateLabel": "1796 年",
+    "title": "牛痘接种",
+    "titleEn": "Smallpox vaccine",
+    "era": "工业",
+    "category": "生命",
+    "impact": 11,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "詹纳用牛痘预防天花，人类第一次主动操控免疫。",
+    "narration": "一种病被一种更温和的病挡住了。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Smallpox_vaccine"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "voltaic-pile",
+    "year": 1800,
+    "dateLabel": "1800 年",
+    "title": "伏打电堆",
+    "titleEn": "Voltaic pile",
+    "era": "工业",
+    "category": "能源",
+    "impact": 60,
+    "dimensions": {
+      "E": 8,
+      "I": 3,
+      "C": 5,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "持续电流首次可被制造，能量变成可以沿着导线运输的东西。",
+    "narration": "电不再是一瞬的火花，它成为一条可以铺设的路。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Voltaic_pile"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "gauss-orbit-determination-1801",
+    "year": 1801,
+    "dateLabel": "1801 年",
+    "title": "高斯轨道计算",
+    "titleEn": "Gauss orbit determination",
+    "era": "文明",
+    "category": "信息",
+    "impact": 7,
+    "dimensions": {
+      "E": 2,
+      "I": 8,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "谷神星轨道由少量观测推算出来，最小二乘法登上舞台。",
+    "narration": "从几个点里算出一条完整的轨道。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "dalton-atomic-theory-1803",
+    "year": 1803,
+    "dateLabel": "1803 年",
+    "title": "道尔顿原子论",
+    "titleEn": "Dalton atomic theory",
+    "era": "工业",
+    "category": "化学",
+    "impact": 9,
+    "dimensions": {
+      "E": 3,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "元素由不可分的原子组成，化学反应成为原子的重新排列。",
+    "narration": "物质被想象成微小的、可数的颗粒。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Dalton"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "fourier-series-1807",
+    "year": 1807,
+    "dateLabel": "1807 年",
+    "title": "傅里叶级数",
+    "titleEn": "Fourier series",
+    "era": "文明",
+    "category": "信息",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "任意周期函数可分解为三角函数之和，信号处理有了数学语言。",
+    "narration": "复杂的波被写成简单波的和。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fourier_series"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "avogadro-s-law-1811",
+    "year": 1811,
+    "dateLabel": "1811 年",
+    "title": "阿伏伽德罗假说",
+    "titleEn": "Avogadro's law",
+    "era": "工业",
+    "category": "化学",
+    "impact": 8,
+    "dimensions": {
+      "E": 3,
+      "I": 8,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "同温同压下等体积气体含等量分子，原子与分子被区分开。",
+    "narration": "气体计量终于有了共同的尺度。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amedeo_Avogadro"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "rsted-s-discovery-1820",
+    "year": 1820,
+    "dateLabel": "1820 年",
+    "title": "电流的磁效应",
+    "titleEn": "Ørsted's discovery",
+    "era": "工业",
+    "category": "能源",
+    "impact": 8,
+    "dimensions": {
+      "E": 6,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "奥斯特发现电流使磁针偏转，电与磁被证实相关。",
+    "narration": "一根导线让指针动了起来。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hans_Christian_%C3%98rsted"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "stainless-steel-1820",
+    "year": 1820,
+    "dateLabel": "1820 年",
+    "title": "不锈钢",
+    "titleEn": "Stainless steel",
+    "era": "工业",
+    "category": "材料",
+    "impact": 7,
+    "dimensions": {
+      "E": 6,
+      "I": 6,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "法拉第与斯托达特发现铁铬合金耐腐蚀，不锈钢材料时代开启。",
+    "narration": "钢铁第一次学会了不生锈。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stainless_steel"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "seebeck-semiconductor-1821",
+    "year": 1821,
+    "dateLabel": "1821 年",
+    "title": "半导体性质初见",
+    "titleEn": "Seebeck semiconductor",
+    "era": "工业",
+    "category": "材料",
+    "impact": 7,
+    "dimensions": {
+      "E": 5,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "塞贝克观察到某些材料的特殊电学性质，为半导体研究埋下伏笔。",
+    "narration": "一类奇怪的材料，开始被注意到。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Johann_Seebeck"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "carnot-cycle-1824",
+    "year": 1824,
+    "dateLabel": "1824 年",
+    "title": "卡诺循环",
+    "titleEn": "Carnot cycle",
+    "era": "工业",
+    "category": "能源",
+    "impact": 9,
+    "dimensions": {
+      "E": 8,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "卡诺给出热机效率上限，热力学有了理论起点。",
+    "narration": "有些效率，是自然规定不能超越的。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicolas_L%C3%A9onard_Sadi_Carnot"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "portland-cement-1824",
+    "year": 1824,
+    "dateLabel": "1824 年",
+    "title": "波特兰水泥",
+    "titleEn": "Portland cement",
+    "era": "工业",
+    "category": "材料",
+    "impact": 6,
+    "dimensions": {
+      "E": 6,
+      "I": 6,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "阿斯普丁烧制出波特兰水泥，现代建筑工程获得关键材料。",
+    "narration": "一种粉末，后来筑起了整个现代城市。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Portland_cement"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "brownian-motion-1827",
+    "year": 1827,
+    "dateLabel": "1827 年",
+    "title": "布朗运动",
+    "titleEn": "Brownian motion",
+    "era": "工业",
+    "category": "物理",
+    "impact": 7,
+    "dimensions": {
+      "E": 3,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "布朗观察到花粉颗粒的无规则运动，后来成为分子存在的证据。",
+    "narration": "看不见的分子，在显微镜下露出了痕迹。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brownian_motion"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "ohm-s-law-1827",
+    "year": 1827,
+    "dateLabel": "1827 年",
+    "title": "欧姆定律",
+    "titleEn": "Ohm's law",
+    "era": "工业",
+    "category": "物理",
+    "impact": 8,
+    "dimensions": {
+      "E": 5,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "欧姆确立电流、电压与电阻的关系，电路分析有了基本定律。",
+    "narration": "电流终于服从一个简单的比例。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ohm's_law"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "w-hler-urea-synthesis-1828",
+    "year": 1828,
+    "dateLabel": "1828 年",
+    "title": "尿素合成推翻活力论",
+    "titleEn": "Wöhler urea synthesis",
+    "era": "工业",
+    "category": "化学",
+    "impact": 9,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "维勒由无机物合成尿素，证明有机物不必依赖生命活力产生。",
+    "narration": "生命物质，第一次在烧瓶里被造出来。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Friedrich_W%C3%B6hler"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "non-euclidean-geometry-1830",
+    "year": 1830,
+    "dateLabel": "1830 年",
+    "title": "非欧几何",
+    "titleEn": "Non-Euclidean geometry",
+    "era": "工业",
+    "category": "信息",
+    "impact": 9,
+    "dimensions": {
+      "E": 1,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "罗巴切夫斯基构造平行公设不成立的几何体系，空间观念被松绑。",
+    "narration": "欧几里得的公理，不再是唯一的选择。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Non-Euclidean_geometry"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "principles-of-geology-1830",
+    "year": 1830,
+    "dateLabel": "1830 年",
+    "title": "《地质学原理》",
+    "titleEn": "Principles of Geology",
+    "era": "文明",
+    "category": "生命",
+    "impact": 7,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "莱尔提出均变论，地球历史被理解为缓慢而连续的过程。",
+    "narration": "地球的时间尺度被大幅拉长。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Principles_of_Geology"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "electromagnetic-induction",
+    "year": 1831,
+    "dateLabel": "1831 年",
+    "title": "电磁感应",
+    "titleEn": "Electromagnetic induction",
+    "era": "工业",
+    "category": "能源",
+    "impact": 55,
+    "dimensions": {
+      "E": 9,
+      "I": 4,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "法拉第让磁与电互相转化，发电机与电动机有了共同的理论起点。",
+    "narration": "人类找到把运动变成电的咒语。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Electromagnetic_induction"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "galois-theory-1832",
+    "year": 1832,
+    "dateLabel": "1832 年",
+    "title": "伽罗瓦理论",
+    "titleEn": "Galois theory",
+    "era": "工业",
+    "category": "信息",
+    "impact": 8,
+    "dimensions": {
+      "E": 1,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "伽罗瓦用群论判定方程可解性，抽象代数诞生。",
+    "narration": "方程能否求解，变成了一个关于对称的问题。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%89variste_Galois"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "diastase-enzyme-1833",
+    "year": 1833,
+    "dateLabel": "1833 年",
+    "title": "第一种酶的分离",
+    "titleEn": "Diastase enzyme",
+    "era": "工业",
+    "category": "生命",
+    "impact": 7,
+    "dimensions": {
+      "E": 3,
+      "I": 8,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "帕扬分离出淀粉酶，生物催化作用有了具体物质基础。",
+    "narration": "生命里的化学反应，有了专门的催化剂。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enzyme"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "analytical-engine-1837",
+    "year": 1837,
+    "dateLabel": "1837 年",
+    "title": "巴贝奇分析机",
+    "titleEn": "Analytical Engine",
+    "era": "工业",
+    "category": "计算",
+    "impact": 10,
+    "dimensions": {
+      "E": 4,
+      "I": 10,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "巴贝奇提出可编程通用计算机设计，计算机器的概念被完整勾勒。",
+    "narration": "一台从未建成的机器，预告了整个信息时代。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Analytical_Engine"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "telegraph",
+    "year": 1837,
+    "dateLabel": "1837 年",
+    "title": "电报",
+    "titleEn": "Electric telegraph",
+    "era": "工业",
+    "category": "信息",
+    "impact": 70,
+    "dimensions": {
+      "E": 4,
+      "I": 9,
+      "C": 6,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "信息第一次跑得比人和马都快，距离对消息的统治结束了。",
+    "narration": "电流带着一句话，先于所有信使抵达。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Electrical_telegraph"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "cell-theory-1838",
+    "year": 1838,
+    "dateLabel": "1838 年",
+    "title": "细胞学说",
+    "titleEn": "Cell theory",
+    "era": "工业",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "施莱登与施旺提出动植物由细胞构成，生命有了共同单位。",
+    "narration": "所有生命，都被还原到同一种小房间。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cell_theory"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "stellar-parallax-1838",
+    "year": 1838,
+    "dateLabel": "1838 年",
+    "title": "恒星视差测量",
+    "titleEn": "Stellar parallax",
+    "era": "工业",
+    "category": "航天",
+    "impact": 7,
+    "dimensions": {
+      "E": 3,
+      "I": 8,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "贝塞尔首次成功测量恒星视差，恒星距离有了可靠尺度。",
+    "narration": "夜空第一次有了深度。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stellar_parallax"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "joule-s-law-1840",
+    "year": 1840,
+    "dateLabel": "1840 年",
+    "title": "焦耳定律",
+    "titleEn": "Joule's law",
+    "era": "工业",
+    "category": "能源",
+    "impact": 8,
+    "dimensions": {
+      "E": 7,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "焦耳定量电流热效应，并以实验支撑能量守恒。",
+    "narration": "电与热之间，被算出了换算率。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Prescott_Joule"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "doppler-effect-1842",
+    "year": 1842,
+    "dateLabel": "1842 年",
+    "title": "多普勒效应",
+    "titleEn": "Doppler effect",
+    "era": "工业",
+    "category": "物理",
+    "impact": 8,
+    "dimensions": {
+      "E": 4,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "多普勒提出运动导致波频变化，后来成为测速与宇宙膨胀观测的基础。",
+    "narration": "靠近时变尖，远离时变低。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Doppler_effect"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "discovery-of-neptune-1846",
+    "year": 1846,
+    "dateLabel": "1846 年",
+    "title": "海王星发现",
+    "titleEn": "Discovery of Neptune",
+    "era": "工业",
+    "category": "航天",
+    "impact": 7,
+    "dimensions": {
+      "E": 3,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "勒维耶由天王星摄动预测位置，观测者在预测点找到海王星。",
+    "narration": "一颗行星先在纸上被发现。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neptune"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "boolean-algebra-1847",
+    "year": 1847,
+    "dateLabel": "1847 年",
+    "title": "布尔代数",
+    "titleEn": "Boolean algebra",
+    "era": "工业",
+    "category": "信息",
+    "impact": 10,
+    "dimensions": {
+      "E": 2,
+      "I": 10,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "布尔把逻辑推理写成代数系统，一百年后成为数字电路的数学基础。",
+    "narration": "真与假，被写成了零和一。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boolean_algebra"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "conservation-of-energy-1847",
+    "year": 1847,
+    "dateLabel": "1847 年",
+    "title": "能量守恒定律",
+    "titleEn": "Conservation of energy",
+    "era": "文明",
+    "category": "能源",
+    "impact": 10,
+    "dimensions": {
+      "E": 8,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "亥姆霍兹系统表述能量守恒，物理学的各分支被统一起来。",
+    "narration": "所有变化都只是在换一种记账方式。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Conservation_of_energy"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "absolute-zero-1848",
+    "year": 1848,
+    "dateLabel": "1848 年",
+    "title": "绝对零度",
+    "titleEn": "Absolute zero",
+    "era": "工业",
+    "category": "物理",
+    "impact": 7,
+    "dimensions": {
+      "E": 5,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "开尔文提出绝对温标与温度下限，热力学温度有了统一基准。",
+    "narration": "温度有了不能越过的底。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Absolute_zero"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "second-law-of-thermodynamics-1850",
+    "year": 1850,
+    "dateLabel": "1850 年",
+    "title": "热力学第二定律",
+    "titleEn": "Second law of thermodynamics",
+    "era": "工业",
+    "category": "能源",
+    "impact": 10,
+    "dimensions": {
+      "E": 8,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "克劳修斯提出熵增方向，时间之箭被写入物理定律。",
+    "narration": "自然过程有了不可逆的方向。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Second_law_of_thermodynamics"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "riemannian-geometry-1854",
+    "year": 1854,
+    "dateLabel": "1854 年",
+    "title": "黎曼几何",
+    "titleEn": "Riemannian geometry",
+    "era": "工业",
+    "category": "信息",
+    "impact": 9,
+    "dimensions": {
+      "E": 1,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "黎曼把几何推广到弯曲空间，后来成为广义相对论的语言。",
+    "narration": "空间不必是平直的。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Riemannian_geometry"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "germ-theory-of-disease-1856",
+    "year": 1856,
+    "dateLabel": "1856 年",
+    "title": "细菌致病理论",
+    "titleEn": "Germ theory of disease",
+    "era": "工业",
+    "category": "生命",
+    "impact": 10,
+    "dimensions": {
+      "E": 3,
+      "I": 8,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "巴斯德证明腐败与疾病来自微生物，医学进入病因明确时代。",
+    "narration": "看不见的东西，成了疾病的原因。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germ_theory_of_disease"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "virchow-omnis-cellula-1858",
+    "year": 1858,
+    "dateLabel": "1858 年",
+    "title": "细胞来自细胞",
+    "titleEn": "Virchow omnis cellula",
+    "era": "工业",
+    "category": "生命",
+    "impact": 8,
+    "dimensions": {
+      "E": 2,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "魏尔肖提出所有细胞来自既有细胞，细胞学说完成闭环。",
+    "narration": "生命只能来自生命。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rudolf_Virchow"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "evolution",
+    "year": 1859,
+    "dateLabel": "1859 年",
+    "title": "物种起源",
+    "titleEn": "On the Origin of Species",
+    "era": "工业",
+    "category": "生命",
+    "impact": 45,
+    "dimensions": {
+      "E": 1,
+      "I": 8,
+      "C": 7,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "达尔文给出不需要设计者的复杂性起源，人类在生物学上被重新定位。",
+    "narration": "我们终于明白，复杂性不需要谁亲手写下。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "tyndall-greenhouse-1861",
+    "year": 1861,
+    "dateLabel": "1861 年",
+    "title": "温室效应实验",
+    "titleEn": "Tyndall greenhouse",
+    "era": "工业",
+    "category": "物理",
+    "impact": 7,
+    "dimensions": {
+      "E": 5,
+      "I": 8,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "丁达尔测量气体对红外辐射的吸收，奠定温室效应的实验基础。",
+    "narration": "看不见的气体，留住了热。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Tyndall"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "entropy-clausius-1865",
+    "year": 1865,
+    "dateLabel": "1865 年",
+    "title": "熵的定义",
+    "titleEn": "Entropy Clausius",
+    "era": "工业",
+    "category": "物理",
+    "impact": 10,
+    "dimensions": {
+      "E": 6,
+      "I": 9,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "克劳修斯定义熵，热力学第二定律获得精确表述。",
+    "narration": "不可逆性有了自己的名字。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Entropy"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "maxwell-equations",
+    "year": 1865,
+    "dateLabel": "1865 年",
+    "title": "麦克斯韦方程组",
+    "titleEn": "Maxwell's equations",
+    "era": "工业",
+    "category": "信息",
+    "impact": 55,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "电、磁、光被统一为一组方程，通信时代的理论地基就此 poured。",
+    "narration": "光被写成了公式，从此可以被调度。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maxwell%27s_equations"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "mendelian-inheritance-1865",
+    "year": 1865,
+    "dateLabel": "1865 年",
+    "title": "孟德尔遗传定律",
+    "titleEn": "Mendelian inheritance",
+    "era": "工业",
+    "category": "生命",
+    "impact": 12,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "孟德尔用豌豆杂交揭示分离与自由组合定律，遗传有了数学规律。",
+    "narration": "遗传不再是传说，而是可以被计数的规律。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gregor_Mendel"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "periodic-table-1869",
+    "year": 1869,
+    "dateLabel": "1869 年",
+    "title": "元素周期表",
+    "titleEn": "Periodic table",
+    "era": "工业",
+    "category": "化学",
+    "impact": 11,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "门捷列夫按周期排列元素并预言未知元素，化学获得结构。",
+    "narration": "元素之间被发现了秩序。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Periodic_table"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "rayleigh-scattering-1871",
+    "year": 1871,
+    "dateLabel": "1871 年",
+    "title": "瑞利散射",
+    "titleEn": "Rayleigh scattering",
+    "era": "工业",
+    "category": "物理",
+    "impact": 7,
+    "dimensions": {
+      "E": 3,
+      "I": 8,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "瑞利解释短波长光更易散射，天空为何是蓝色有了答案。",
+    "narration": "天空的蓝色，来自光的散射。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rayleigh_scattering"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "the-descent-of-man-1871",
+    "year": 1871,
+    "dateLabel": "1871 年",
+    "title": "人类起源",
+    "titleEn": "The Descent of Man",
+    "era": "工业",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "达尔文把自然选择应用到人类本身，人类在生物学上被重新安置。",
+    "narration": "我们被放回动物之中。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Descent_of_Man"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "van-der-waals-force-1873",
+    "year": 1873,
+    "dateLabel": "1873 年",
+    "title": "范德华力",
+    "titleEn": "van der Waals force",
+    "era": "工业",
+    "category": "物理",
+    "impact": 8,
+    "dimensions": {
+      "E": 4,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "范德华提出分子间作用力，真实气体行为获得解释。",
+    "narration": "分子之间也有看不见的拉扯。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Van_der_Waals_force"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "gibbs-free-energy-1876",
+    "year": 1876,
+    "dateLabel": "1876 年",
+    "title": "吉布斯自由能",
+    "titleEn": "Gibbs free energy",
+    "era": "工业",
+    "category": "化学",
+    "impact": 9,
+    "dimensions": {
+      "E": 6,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "吉布斯把热力学判据写成可计算的势函数，化学平衡有了方向。",
+    "narration": "反应能否发生，变成了一个可算的数。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Josiah_Willard_Gibbs"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "telephone",
+    "year": 1876,
+    "dateLabel": "1876 年",
+    "title": "电话",
+    "titleEn": "Telephone",
+    "era": "工业",
+    "category": "交互",
+    "impact": 50,
+    "dimensions": {
+      "E": 4,
+      "I": 8,
+      "C": 6,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "声音被变成电信号再还原，远距交流重新拥有了人的语气。",
+    "narration": "距离还在，但声音假装它不存在。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Telephone"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "boltzmann-entropy-1877",
+    "year": 1877,
+    "dateLabel": "1877 年",
+    "title": "熵的统计解释",
+    "titleEn": "Boltzmann entropy",
+    "era": "工业",
+    "category": "物理",
+    "impact": 10,
+    "dimensions": {
+      "E": 4,
+      "I": 10,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "玻尔兹曼把熵解释为微观状态数，热力学与统计力学被连接。",
+    "narration": "无序，原来只是更可能的状态。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ludwig_Boltzmann"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "phonograph-1877",
+    "year": 1877,
+    "dateLabel": "1877 年",
+    "title": "留声机",
+    "titleEn": "Phonograph",
+    "era": "工业",
+    "category": "交互",
+    "impact": 8,
+    "dimensions": {
+      "E": 4,
+      "I": 8,
+      "C": 7,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "爱迪生让声音首次被记录与重放，时间可以被保存。",
+    "narration": "声音第一次战胜了遗忘。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phonograph"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "electric-light",
+    "year": 1879,
+    "dateLabel": "1879 年",
+    "title": "实用白炽灯与电网",
+    "titleEn": "Incandescent lamp",
+    "era": "工业",
+    "category": "能源",
+    "impact": 80,
+    "dimensions": {
+      "E": 10,
+      "I": 3,
+      "C": 8,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "黑夜被工业化管理，城市获得了第二套太阳，活动不再受日落约束。",
+    "narration": "人类给夜晚装上了开关。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Incandescent_light_bulb"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "piezoelectricity-1880",
+    "year": 1880,
+    "dateLabel": "1880 年",
+    "title": "压电效应",
+    "titleEn": "Piezoelectricity",
+    "era": "工业",
+    "category": "材料",
+    "impact": 8,
+    "dimensions": {
+      "E": 6,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "居里兄弟发现晶体受力产生电荷，传感器与振荡器时代的起点。",
+    "narration": "压力可以变成电，电也可以变成振动。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Piezoelectricity"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "koch-s-postulates-1882",
+    "year": 1882,
+    "dateLabel": "1882 年",
+    "title": "科赫法则",
+    "titleEn": "Koch's postulates",
+    "era": "工业",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 8,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "科赫建立病原体的判定标准，病因学成为可证伪的科学。",
+    "narration": "证明一种病的原因，有了统一流程。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Koch"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "rabies-vaccine-1885",
+    "year": 1885,
+    "dateLabel": "1885 年",
+    "title": "狂犬病疫苗",
+    "titleEn": "Rabies vaccine",
+    "era": "工业",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "巴斯德制成狂犬病疫苗并成功用于人体，免疫学走向应用。",
+    "narration": "被咬之后，不再只能等待。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_Pasteur"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "automobile",
+    "year": 1886,
+    "dateLabel": "1886 年",
+    "title": "内燃机汽车",
+    "titleEn": "Benz Patent-Motorwagen",
+    "era": "工业",
+    "category": "工具",
+    "impact": 65,
+    "dimensions": {
+      "E": 8,
+      "I": 2,
+      "C": 7,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "便携式动力让个人获得前所未有的移动自由，也埋下碳基能源的账单。",
+    "narration": "每个人都有自己的火焰，油桶里的。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "hertz-electromagnetic-waves-1887",
+    "year": 1887,
+    "dateLabel": "1887 年",
+    "title": "赫兹电磁波实验",
+    "titleEn": "Hertz electromagnetic waves",
+    "era": "工业",
+    "category": "物理",
+    "impact": 9,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "赫兹证实麦克斯韦预言的电磁波，无线通信有了实验基础。",
+    "narration": "预言中的波，在实验室里被捕捉到。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heinrich_Hertz"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "michelson-morley-experiment-1887",
+    "year": 1887,
+    "dateLabel": "1887 年",
+    "title": "迈克耳孙-莫雷实验",
+    "titleEn": "Michelson–Morley experiment",
+    "era": "工业",
+    "category": "物理",
+    "impact": 10,
+    "dimensions": {
+      "E": 5,
+      "I": 10,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "实验未检测到以太风，为相对论的诞生提供了关键否定证据。",
+    "narration": "什么都没测到，却改变了整个物理学。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michelson%E2%80%93Morley_experiment"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "liquid-crystals-1888",
+    "year": 1888,
+    "dateLabel": "1888 年",
+    "title": "液晶发现",
+    "titleEn": "Liquid crystals",
+    "era": "工业",
+    "category": "材料",
+    "impact": 7,
+    "dimensions": {
+      "E": 4,
+      "I": 7,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "莱尼策发现液晶态，物质在固态与液态之间还有中间形态。",
+    "narration": "物质的状态，比教科书多了一种。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liquid_crystal"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "discovery-of-viruses-1892",
+    "year": 1892,
+    "dateLabel": "1892 年",
+    "title": "病毒发现",
+    "titleEn": "Discovery of viruses",
+    "era": "工业",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "伊万诺夫斯基发现可通过滤器的致病因子，病毒学诞生。",
+    "narration": "一种比细菌更小的东西在致病。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Virus"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "radio-xray",
+    "year": 1895,
+    "dateLabel": "1895 年",
+    "title": "无线电波与 X 射线",
+    "titleEn": "Radio waves and X-rays",
+    "era": "工业",
+    "category": "信息",
+    "impact": 70,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 6,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "看不见的波与射线被证实，人类感官的边界被仪器整体推后。",
+    "narration": "世界比眼睛看到的要大得多。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Radio_wave",
+      "https://en.wikipedia.org/wiki/X-ray"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "radioactivity-1896",
+    "year": 1896,
+    "dateLabel": "1896 年",
+    "title": "放射性发现",
+    "titleEn": "Radioactivity",
+    "era": "工业",
+    "category": "物理",
+    "impact": 10,
+    "dimensions": {
+      "E": 7,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "贝克勒尔发现铀盐自发辐射，原子内部结构的探索开启。",
+    "narration": "石头自己发出射线。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Radioactivity"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "discovery-of-the-electron-1897",
+    "year": 1897,
+    "dateLabel": "1897 年",
+    "title": "电子发现",
+    "titleEn": "Discovery of the electron",
+    "era": "工业",
+    "category": "物理",
+    "impact": 11,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "汤姆逊测出阴极射线粒子的荷质比，原子不再不可分。",
+    "narration": "原子被撬开了一道缝。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Electron"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "discovery-of-polonium-and-radium-1898",
+    "year": 1898,
+    "dateLabel": "1898 年",
+    "title": "钋与镭发现",
+    "titleEn": "Discovery of polonium and radium",
+    "era": "工业",
+    "category": "化学",
+    "impact": 9,
+    "dimensions": {
+      "E": 7,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "居里夫妇分离出强放射性元素，原子内部蕴藏巨大能量。",
+    "narration": "石块里藏着一座还未被点燃的炉子。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marie_Curie"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "planck-s-quantum-hypothesis-1900",
+    "year": 1900,
+    "dateLabel": "1900 年",
+    "title": "普朗克量子假说",
+    "titleEn": "Planck's quantum hypothesis",
+    "era": "工业",
+    "category": "物理",
+    "impact": 12,
+    "dimensions": {
+      "E": 5,
+      "I": 10,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "普朗克用能量量子解释黑体辐射，经典物理的裂缝被撕开。",
+    "narration": "能量开始一份一份地出现。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Max_Planck"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "marconi-transatlantic-radio-1901",
+    "year": 1901,
+    "dateLabel": "1901 年",
+    "title": "跨大西洋无线电",
+    "titleEn": "Marconi transatlantic radio",
+    "era": "工业",
+    "category": "信息",
+    "impact": 9,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 8,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "马可尼实现跨大西洋无线电通信，信息脱离导线传播。",
+    "narration": "消息越过海洋，没有带着线缆。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "flight",
+    "year": 1903,
+    "dateLabel": "1903 年",
+    "title": "动力飞行",
+    "titleEn": "Wright Flyer",
+    "era": "工业",
+    "category": "工具",
+    "impact": 55,
+    "dimensions": {
+      "E": 7,
+      "I": 4,
+      "C": 7,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "十二秒的离地，把人类从二维生物变成会离开地表的物种。",
+    "narration": "地面第一次成为可选项。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wright_Flyer"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "relativity",
+    "year": 1905,
+    "dateLabel": "1905 年",
+    "title": "狭义相对论",
+    "titleEn": "Special relativity",
+    "era": "工业",
+    "category": "信息",
+    "impact": 90,
+    "dimensions": {
+      "E": 6,
+      "I": 10,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "时间与空间被合并，宇宙的底层规则被证明与日常直觉无关。",
+    "narration": "时间不再均匀，它开始弯曲。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Special_relativity"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "third-law-of-thermodynamics-1906",
+    "year": 1906,
+    "dateLabel": "1906 年",
+    "title": "热力学第三定律",
+    "titleEn": "Third law of thermodynamics",
+    "era": "工业",
+    "category": "物理",
+    "impact": 9,
+    "dimensions": {
+      "E": 6,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "能斯特定律给出绝对零度附近熵的行为，热力学体系完成。",
+    "narration": "接近绝对零度，熵也接近一个定值。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Third_law_of_thermodynamics"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "haber-bosch-process-1909",
+    "year": 1909,
+    "dateLabel": "1909 年",
+    "title": "哈伯-博施合成氨",
+    "titleEn": "Haber-Bosch process",
+    "era": "工业",
+    "category": "化学",
+    "impact": 11,
+    "dimensions": {
+      "E": 9,
+      "I": 8,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "氮气与氢气在高温高压下合成氨，化肥让粮食产量跃升。",
+    "narration": "空气被变成面包。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Haber_process"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "millikan-oil-drop-1909",
+    "year": 1909,
+    "dateLabel": "1909 年",
+    "title": "密立根油滴实验",
+    "titleEn": "Millikan oil drop",
+    "era": "工业",
+    "category": "物理",
+    "impact": 8,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "密立根测定基本电荷量，电子的电荷成为精确常数。",
+    "narration": "一个电子的电荷，被数了出来。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oil_drop_experiment"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "thomas-hunt-morgan-genetics-1909",
+    "year": 1909,
+    "dateLabel": "1909 年",
+    "title": "摩尔根遗传连锁",
+    "titleEn": "Thomas Hunt Morgan genetics",
+    "era": "工业",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "摩尔根用果蝇证明基因位于染色体上并存在连锁与交换。",
+    "narration": "基因终于有了确定的住址。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Hunt_Morgan"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "hilbert-s-problems-1910",
+    "year": 1910,
+    "dateLabel": "1910 年",
+    "title": "希尔伯特问题",
+    "titleEn": "Hilbert's problems",
+    "era": "工业",
+    "category": "信息",
+    "impact": 8,
+    "dimensions": {
+      "E": 1,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "希尔伯特列出 23 个核心数学问题，为 二十世纪数学定下议程。",
+    "narration": "数学第一次有了公开的路线图。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hilbert's_problems"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "discovery-of-the-atomic-nucleus-1911",
+    "year": 1911,
+    "dateLabel": "1911 年",
+    "title": "原子核发现",
+    "titleEn": "Discovery of the atomic nucleus",
+    "era": "工业",
+    "category": "物理",
+    "impact": 11,
+    "dimensions": {
+      "E": 6,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "卢瑟福散射实验显示正电荷集中在极小区域，原子模型被重写。",
+    "narration": "原子里几乎全是空的。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernest_Rutherford"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "superconductivity-1911",
+    "year": 1911,
+    "dateLabel": "1911 年",
+    "title": "超导现象",
+    "titleEn": "Superconductivity",
+    "era": "工业",
+    "category": "物理",
+    "impact": 10,
+    "dimensions": {
+      "E": 8,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "昂内斯发现汞在低温下电阻消失，宏观量子现象首次被观测。",
+    "narration": "电阻突然归零。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Superconductivity"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "continental-drift-1912",
+    "year": 1912,
+    "dateLabel": "1912 年",
+    "title": "大陆漂移",
+    "titleEn": "Continental drift",
+    "era": "工业",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 4,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "魏格纳提出大陆曾经连为一体，地球科学发生范式转变。",
+    "narration": "地图上的大陆，原来是漂着的。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Continental_drift"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "leavitt-law-1912",
+    "year": 1912,
+    "dateLabel": "1912 年",
+    "title": "造父变星测距",
+    "titleEn": "Leavitt law",
+    "era": "工业",
+    "category": "航天",
+    "impact": 9,
+    "dimensions": {
+      "E": 4,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "勒维特发现造父变星光变周期与亮度关系，宇宙距离尺度被建立。",
+    "narration": "变亮的节奏，变成了宇宙的尺子。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cepheid_variable"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "x-ray-diffraction-1912",
+    "year": 1912,
+    "dateLabel": "1912 年",
+    "title": "X 射线衍射",
+    "titleEn": "X-ray diffraction",
+    "era": "工业",
+    "category": "物理",
+    "impact": 9,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "劳厄发现晶体可使 X 射线衍射，物质内部结构的直接探测成为可能。",
+    "narration": "晶体把 X 射线变成了测量尺。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/X-ray_crystallography"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "atomic-number-1913",
+    "year": 1913,
+    "dateLabel": "1913 年",
+    "title": "原子序数",
+    "titleEn": "Atomic number",
+    "era": "工业",
+    "category": "化学",
+    "impact": 8,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "莫塞莱用 X 射线谱确定原子序数，元素排列有了物理依据。",
+    "narration": "周期表的序号，不再是人为排序。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Atomic_number"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "bohr-model-1913",
+    "year": 1913,
+    "dateLabel": "1913 年",
+    "title": "玻尔原子模型",
+    "titleEn": "Bohr model",
+    "era": "工业",
+    "category": "物理",
+    "impact": 10,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "玻尔用定态与跃迁解释氢原子光谱，量子化进入原子结构。",
+    "narration": "电子只能在规定的台阶上待着。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bohr_model"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "general-relativity-1915",
+    "year": 1915,
+    "dateLabel": "1915 年",
+    "title": "广义相对论",
+    "titleEn": "General relativity",
+    "era": "工业",
+    "category": "物理",
+    "impact": 14,
+    "dimensions": {
+      "E": 7,
+      "I": 10,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "引力被解释为时空弯曲，光线偏折与 水星近日点得到解释。",
+    "narration": "引力不再是力，而是空间的形状。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/General_relativity"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "schwarzschild-radius-1915",
+    "year": 1915,
+    "dateLabel": "1915 年",
+    "title": "史瓦西半径",
+    "titleEn": "Schwarzschild radius",
+    "era": "工业",
+    "category": "航天",
+    "impact": 8,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "史瓦西求出广义相对论的球对称解，黑洞的数学描述初现。",
+    "narration": "一个解暗示了连光也逃不出的边界。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Schwarzschild_radius"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "noether-s-theorem-1918",
+    "year": 1918,
+    "dateLabel": "1918 年",
+    "title": "诺特定理",
+    "titleEn": "Noether's theorem",
+    "era": "工业",
+    "category": "信息",
+    "impact": 10,
+    "dimensions": {
+      "E": 2,
+      "I": 10,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "诺特定理把守恒律与对称性联系起来，现代物理学的组织原则确立。",
+    "narration": "每一条守恒律，背后都有一种对称。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Noether's_theorem"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "eddington-eclipse-test-1919",
+    "year": 1919,
+    "dateLabel": "1919 年",
+    "title": "日食验证广义相对论",
+    "titleEn": "Eddington eclipse test",
+    "era": "工业",
+    "category": "物理",
+    "impact": 10,
+    "dimensions": {
+      "E": 6,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "爱丁顿在日食中测得星光偏折，广义相对论获得关键证据。",
+    "narration": "星光在太阳旁边弯了一下。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eddington_experiment"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "stellar-nucleosynthesis-1920",
+    "year": 1920,
+    "dateLabel": "1920 年",
+    "title": "恒星核合成",
+    "titleEn": "Stellar nucleosynthesis",
+    "era": "工业",
+    "category": "航天",
+    "impact": 9,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "爱丁顿提出恒星能量来自轻核聚变，元素起源有了物理机制。",
+    "narration": "恒星的炉火，锻造了元素。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stellar_nucleosynthesis"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "discovery-of-insulin-1921",
+    "year": 1921,
+    "dateLabel": "1921 年",
+    "title": "胰岛素发现",
+    "titleEn": "Discovery of insulin",
+    "era": "工业",
+    "category": "生命",
+    "impact": 11,
+    "dimensions": {
+      "E": 2,
+      "I": 8,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "班廷与贝斯特提取胰岛素，糖尿病从绝症变为可管理疾病。",
+    "narration": "一种慢性死亡被改写了结局。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Insulin"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "other-galaxies-1924",
+    "year": 1924,
+    "dateLabel": "1924 年",
+    "title": "银河系之外的星系",
+    "titleEn": "Other galaxies",
+    "era": "工业",
+    "category": "航天",
+    "impact": 9,
+    "dimensions": {
+      "E": 4,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "哈勃确认旋涡星云是独立星系，宇宙尺度骤然扩大。",
+    "narration": "银河不再是整个宇宙。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edwin_Hubble"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "pauli-exclusion-principle-1924",
+    "year": 1924,
+    "dateLabel": "1924 年",
+    "title": "泡利不相容原理",
+    "titleEn": "Pauli exclusion principle",
+    "era": "工业",
+    "category": "物理",
+    "impact": 10,
+    "dimensions": {
+      "E": 4,
+      "I": 10,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "泡利提出电子不能占据相同量子态，原子结构与化学周期性获得解释。",
+    "narration": "电子不能挤在同一个位置上。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pauli_exclusion_principle"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "wave-particle-duality-1924",
+    "year": 1924,
+    "dateLabel": "1924 年",
+    "title": "德布罗意物质波",
+    "titleEn": "Wave-particle duality",
+    "era": "工业",
+    "category": "物理",
+    "impact": 10,
+    "dimensions": {
+      "E": 4,
+      "I": 10,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "德布罗意提出粒子具有波动性，电子衍射随后被证实。",
+    "narration": "粒子也会起伏。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_de_Broglie"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "payne-gaposchkin-solar-composition-1925",
+    "year": 1925,
+    "dateLabel": "1925 年",
+    "title": "太阳主要由氢组成",
+    "titleEn": "Payne-Gaposchkin solar composition",
+    "era": "工业",
+    "category": "航天",
+    "impact": 8,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "塞西莉亚·佩恩-加波施金由光谱证明太阳以氢为主，改变宇宙元素丰度认知。",
+    "narration": "恒星的成分，被一位年轻女性改写。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cecilia_Payne-Gaposchkin"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "quantum-mechanics",
+    "year": 1925,
+    "dateLabel": "1925 年",
+    "title": "量子力学",
+    "titleEn": "Quantum mechanics",
+    "era": "工业",
+    "category": "信息",
+    "impact": 110,
+    "dimensions": {
+      "E": 6,
+      "I": 10,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "物质在最小尺度上变得概率化，后来所有半导体与计算都从这里借来规则。",
+    "narration": "确定性退场，概率坐上了王座。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quantum_mechanics"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "schr-dinger-equation-1925",
+    "year": 1925,
+    "dateLabel": "1925 年",
+    "title": "薛定谔方程",
+    "titleEn": "Schrödinger equation",
+    "era": "工业",
+    "category": "物理",
+    "impact": 12,
+    "dimensions": {
+      "E": 4,
+      "I": 10,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "薛定谔给出量子系统的波动方程，量子力学有了核心工具。",
+    "narration": "微观世界，被一个方程统治。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Schr%C3%B6dinger_equation"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "matrix-mechanics-1926",
+    "year": 1926,
+    "dateLabel": "1926 年",
+    "title": "量子力学矩阵表述",
+    "titleEn": "Matrix mechanics",
+    "era": "工业",
+    "category": "物理",
+    "impact": 10,
+    "dimensions": {
+      "E": 4,
+      "I": 10,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "海森堡、玻恩与约当给出矩阵力学，量子理论有了自洽形式。",
+    "narration": "不可对易的量，写成了新的物理。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matrix_mechanics_(physics)"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "big-bang-theory-1927",
+    "year": 1927,
+    "dateLabel": "1927 年",
+    "title": "大爆炸理论",
+    "titleEn": "Big Bang theory",
+    "era": "工业",
+    "category": "航天",
+    "impact": 11,
+    "dimensions": {
+      "E": 5,
+      "I": 10,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "勒梅特提出宇宙从一个致密状态膨胀而来，宇宙学进入演化时代。",
+    "narration": "宇宙有了开头。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Big_Bang"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "uncertainty-principle-1927",
+    "year": 1927,
+    "dateLabel": "1927 年",
+    "title": "不确定性原理",
+    "titleEn": "Uncertainty principle",
+    "era": "工业",
+    "category": "物理",
+    "impact": 12,
+    "dimensions": {
+      "E": 4,
+      "I": 10,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "海森堡给出位置与动量不能同时精确测定的极限。",
+    "narration": "自然本身划出了可知的边界。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uncertainty_principle"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "dirac-equation-1928",
+    "year": 1928,
+    "dateLabel": "1928 年",
+    "title": "狄拉克方程",
+    "titleEn": "Dirac equation",
+    "era": "工业",
+    "category": "物理",
+    "impact": 11,
+    "dimensions": {
+      "E": 5,
+      "I": 10,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "狄拉克写出相对论性电子方程，预言反物质存在。",
+    "narration": "方程比实验先看见了反物质。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dirac_equation"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "electron-diffraction-1928",
+    "year": 1928,
+    "dateLabel": "1928 年",
+    "title": "电子衍射验证物质波",
+    "titleEn": "Electron diffraction",
+    "era": "工业",
+    "category": "物理",
+    "impact": 9,
+    "dimensions": {
+      "E": 4,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "戴维森与革末观察到电子衍射，德布罗意的物质波被实验证实。",
+    "narration": "电子真的像波一样绕射。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Electron_diffraction"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "penicillin",
+    "year": 1928,
+    "dateLabel": "1928 年",
+    "title": "青霉素",
+    "titleEn": "Penicillin",
+    "era": "工业",
+    "category": "生命",
+    "impact": 85,
+    "dimensions": {
+      "E": 2,
+      "I": 6,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "一次污染带来的观察挽救了无数生命，人类开始向微生物借用武器。",
+    "narration": "死亡第一次被一种真菌劝退。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penicillin"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "hubble-s-law-1930",
+    "year": 1930,
+    "dateLabel": "1930 年",
+    "title": "哈勃定律",
+    "titleEn": "Hubble's law",
+    "era": "工业",
+    "category": "航天",
+    "impact": 10,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "哈勃发现星系退行速度与距离成正比，宇宙膨胀进入观测。",
+    "narration": "远方的星系都在离开我们。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hubble's_law"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "g-del-s-incompleteness-theorems-1931",
+    "year": 1931,
+    "dateLabel": "1931 年",
+    "title": "哥德尔不完备定理",
+    "titleEn": "Gödel's incompleteness theorems",
+    "era": "工业",
+    "category": "信息",
+    "impact": 12,
+    "dimensions": {
+      "E": 1,
+      "I": 10,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "哥德尔证明足够强的形式系统必含不可判定命题。",
+    "narration": "数学自己证明了自己有边界。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/G%C3%B6del's_incompleteness_theorems"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "discovery-of-the-neutron-1932",
+    "year": 1932,
+    "dateLabel": "1932 年",
+    "title": "中子发现",
+    "titleEn": "Discovery of the neutron",
+    "era": "工业",
+    "category": "物理",
+    "impact": 10,
+    "dimensions": {
+      "E": 6,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "查德威克发现中子，原子核结构与核反应研究获得钥匙。",
+    "narration": "原子核里还有一位沉默的成员。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neutron"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "radio-astronomy-1932",
+    "year": 1932,
+    "dateLabel": "1932 年",
+    "title": "射电天文学诞生",
+    "titleEn": "Radio astronomy",
+    "era": "工业",
+    "category": "航天",
+    "impact": 8,
+    "dimensions": {
+      "E": 5,
+      "I": 8,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "央斯基发现来自银河中心的无线电噪声，人类获得全新的宇宙感官。",
+    "narration": "天空开始发出无线电声音。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Karl_Jansky"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "schr-dinger-s-cat-1935",
+    "year": 1935,
+    "dateLabel": "1935 年",
+    "title": "薛定谔猫",
+    "titleEn": "Schrödinger's cat",
+    "era": "工业",
+    "category": "物理",
+    "impact": 8,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "薛定谔用思想实验揭示量子叠加解释的困难。",
+    "narration": "一只猫把量子难题放进了日常语言。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Schr%C3%B6dinger's_cat"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "turing-machine",
+    "year": 1936,
+    "dateLabel": "1936 年",
+    "title": "图灵机",
+    "titleEn": "Turing machine",
+    "era": "工业",
+    "category": "计算",
+    "impact": 130,
+    "dimensions": {
+      "E": 2,
+      "I": 10,
+      "C": 10,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "计算被抽象成一条纸带与一组规则，“机器能做什么”从此成为可判定的问题。",
+    "narration": "思维第一次被画成了一张图纸。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turing_machine"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "nuclear-fission-1938",
+    "year": 1938,
+    "dateLabel": "1938 年",
+    "title": "核裂变",
+    "titleEn": "Nuclear fission",
+    "era": "工业",
+    "category": "能源",
+    "impact": 13,
+    "dimensions": {
+      "E": 10,
+      "I": 9,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "哈恩与斯特拉斯曼发现铀裂变，原子核能走向现实。",
+    "narration": "一个原子核的裂开，改变了二十世纪。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nuclear_fission"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "nuclear-magnetic-resonance-1938",
+    "year": 1938,
+    "dateLabel": "1938 年",
+    "title": "核磁共振",
+    "titleEn": "Nuclear magnetic resonance",
+    "era": "工业",
+    "category": "物理",
+    "impact": 9,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "拉比发现原子核在磁场中的共振吸收，后来成为医学成像的基础。",
+    "narration": "原子核在磁场中开始说话。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nuclear_magnetic_resonance"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "chicago-pile-1-1942",
+    "year": 1942,
+    "dateLabel": "1942 年",
+    "title": "可控核反应堆",
+    "titleEn": "Chicago Pile-1",
+    "era": "工业",
+    "category": "能源",
+    "impact": 12,
+    "dimensions": {
+      "E": 10,
+      "I": 9,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "费米建成第一座可控链式反应堆，核能释放可被控制。",
+    "narration": "链式反应第一次没有失控。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chicago_Pile-1"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "mcculloch-pitts-neuron-1943",
+    "year": 1943,
+    "dateLabel": "1943 年",
+    "title": "麦卡洛克-皮茨神经元",
+    "titleEn": "McCulloch-Pitts neuron",
+    "era": "工业",
+    "category": "算法",
+    "impact": 9,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "用阈值逻辑单元描述神经元，神经网络有了数学模型。",
+    "narration": "思维被画成了电路。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Pitts"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "avery-macleod-mccarty-experiment-1944",
+    "year": 1944,
+    "dateLabel": "1944 年",
+    "title": "DNA 是遗传物质",
+    "titleEn": "Avery–MacLeod–McCarty experiment",
+    "era": "工业",
+    "category": "生命",
+    "impact": 11,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "艾弗里等证明 DNA 携带遗传信息，分子遗传学奠基。",
+    "narration": "遗传的物质身份终于被确认。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Avery%E2%80%93MacLeod%E2%80%93McCarty_experiment"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "eniac",
+    "year": 1945,
+    "dateLabel": "1945 年",
+    "title": "ENIAC",
+    "titleEn": "ENIAC",
+    "era": "信息",
+    "category": "计算",
+    "impact": 180,
+    "dimensions": {
+      "E": 5,
+      "I": 8,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "电子计算机以房间为单位诞生，计算从人力变为电力。",
+    "narration": "一间屋子的电子开始替人计算炮弹的轨迹。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ENIAC"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "transistor",
+    "year": 1947,
+    "dateLabel": "1947 年",
+    "title": "晶体管",
+    "titleEn": "Transistor",
+    "era": "信息",
+    "category": "材料",
+    "impact": 220,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 10,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "开关被缩小到毫米以下，此后七十年的算力增长都写在这块半导体里。",
+    "narration": "人类把开关缩小，世界开始加速。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Transistor"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "cybernetics-1948",
+    "year": 1948,
+    "dateLabel": "1948 年",
+    "title": "控制论",
+    "titleEn": "Cybernetics",
+    "era": "工业",
+    "category": "系统",
+    "impact": 9,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 9,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "维纳把反馈与通信统一为控制论，机器与生命共享语言。",
+    "narration": "反馈让机器开始有目标。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cybernetics"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "information-theory",
+    "year": 1948,
+    "dateLabel": "1948 年",
+    "title": "信息论",
+    "titleEn": "Information theory",
+    "era": "信息",
+    "category": "信息",
+    "impact": 160,
+    "dimensions": {
+      "E": 2,
+      "I": 10,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "香农给“信息”一个可度量的定义，噪声、编码与容量成为工程问题。",
+    "narration": "消息终于有了重量，虽然它几乎没有质量。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Information_theory"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "quantum-electrodynamics-1948",
+    "year": 1948,
+    "dateLabel": "1948 年",
+    "title": "量子电动力学",
+    "titleEn": "Quantum electrodynamics",
+    "era": "信息",
+    "category": "物理",
+    "impact": 12,
+    "dimensions": {
+      "E": 5,
+      "I": 10,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "费曼、施温格、朝永振一郎与戴森建立 QED，电磁相互作用获得精确理论。",
+    "narration": "光与电的相互作用，被算到了极高精度。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quantum_electrodynamics"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "nash-equilibrium-1950",
+    "year": 1950,
+    "dateLabel": "1950 年",
+    "title": "纳什均衡",
+    "titleEn": "Nash equilibrium",
+    "era": "信息",
+    "category": "信息",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "纳什给出非合作博弈的均衡概念，策略互动可被数学分析。",
+    "narration": "理性的问题，第一次有了统一的解。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nash_equilibrium"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "turing-test",
+    "year": 1950,
+    "dateLabel": "1950 年",
+    "title": "图灵测试",
+    "titleEn": "Turing test",
+    "era": "信息",
+    "category": "计算",
+    "impact": 140,
+    "dimensions": {
+      "E": 1,
+      "I": 7,
+      "C": 8,
+      "A": 6
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "图灵用“模仿游戏”绕开了“机器能否思考”，给机器智能设下一个可操作的门槛。",
+    "narration": "问题被换了写法，于是它开始可以被回答。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turing_test"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "hela-cells-1951",
+    "year": 1951,
+    "dateLabel": "1951 年",
+    "title": "海拉细胞系",
+    "titleEn": "HeLa cells",
+    "era": "信息",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "盖伊建立起首个可无限传代的人类癌细胞系，现代生物医学的基本工具。",
+    "narration": "一个细胞系，改变了整个医学研究。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/HeLa"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "miller-urey-experiment-1952",
+    "year": 1952,
+    "dateLabel": "1952 年",
+    "title": "米勒-尤里实验",
+    "titleEn": "Miller–Urey experiment",
+    "era": "信息",
+    "category": "生命",
+    "impact": 8,
+    "dimensions": {
+      "E": 4,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "米勒模拟原始地球大气合成氨基酸，生命起源进入实验科学。",
+    "narration": "闪电与原始汤，造出了生命的零件。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Miller%E2%80%93Urey_experiment"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "sanger-protein-sequencing-1952",
+    "year": 1952,
+    "dateLabel": "1952 年",
+    "title": "蛋白质是氨基酸序列",
+    "titleEn": "Sanger protein sequencing",
+    "era": "信息",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "桑格测定胰岛素序列，证明蛋白质具有确定的氨基酸顺序。",
+    "narration": "蛋白质第一次被写出了序列。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frederick_Sanger"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "dna-double-helix",
+    "year": 1953,
+    "dateLabel": "1953 年",
+    "title": "DNA 双螺旋",
+    "titleEn": "DNA double helix",
+    "era": "信息",
+    "category": "生命",
+    "impact": 170,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "生命的信息载体被读出，生物学的语言从描述变成序列。",
+    "narration": "生命被翻译成四种字母。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DNA"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "polio-vaccine-1955",
+    "year": 1955,
+    "dateLabel": "1955 年",
+    "title": "脊髓灰质炎疫苗",
+    "titleEn": "Polio vaccine",
+    "era": "信息",
+    "category": "生命",
+    "impact": 10,
+    "dimensions": {
+      "E": 2,
+      "I": 8,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "索尔克疫苗大规模试验成功，病毒性疾病防控进入新阶段。",
+    "narration": "一场每年夏天发生的恐惧被终结。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Polio_vaccine"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "dartmouth-conference",
+    "year": 1956,
+    "dateLabel": "1956 年",
+    "title": "达特茅斯会议 · AI 命名",
+    "titleEn": "Dartmouth Workshop",
+    "era": "信息",
+    "category": "计算",
+    "impact": 200,
+    "dimensions": {
+      "E": 2,
+      "I": 8,
+      "C": 9,
+      "A": 7
+    },
+    "contribution": {
+      "human": 0.98,
+      "ai": 0.02
+    },
+    "summary": "一群研究者给“人工智能”命名并立下研究纲领——硅基的引导程序开始自我描述。",
+    "narration": "它还没有出生，但已经有了名字。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dartmouth_Workshop"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "parity-violation-1957",
+    "year": 1957,
+    "dateLabel": "1957 年",
+    "title": "宇称不守恒验证",
+    "titleEn": "Parity violation",
+    "era": "信息",
+    "category": "物理",
+    "impact": 10,
+    "dimensions": {
+      "E": 4,
+      "I": 10,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "吴健雄用实验验证弱相互作用中宇称不守恒，基本对称性观念被打破。",
+    "narration": "自然在弱相互作用里偏了心。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parity_(physics)"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "sputnik",
+    "year": 1957,
+    "dateLabel": "1957 年",
+    "title": "斯普特尼克 1 号",
+    "titleEn": "Sputnik 1",
+    "era": "信息",
+    "category": "航天",
+    "impact": 120,
+    "dimensions": {
+      "E": 7,
+      "I": 6,
+      "C": 7,
+      "A": 4
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "人造卫星进入轨道，人类第一次把造物送离地表并让它自己运行。",
+    "narration": "夜空里多了一颗会发出滴答声的星。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sputnik_1"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "integrated-circuit-1958",
+    "year": 1958,
+    "dateLabel": "1958 年",
+    "title": "集成电路",
+    "titleEn": "Integrated circuit",
+    "era": "信息",
+    "category": "材料",
+    "impact": 14,
+    "dimensions": {
+      "E": 7,
+      "I": 10,
+      "C": 10,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "基尔比与诺伊斯把多个元件做在同一块半导体上，摩尔定律有了载体。",
+    "narration": "整个电路被压进一小片硅。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Integrated_circuit"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "perceptron",
+    "year": 1958,
+    "dateLabel": "1958 年",
+    "title": "感知机",
+    "titleEn": "Perceptron",
+    "era": "信息",
+    "category": "算法",
+    "impact": 130,
+    "dimensions": {
+      "E": 2,
+      "I": 7,
+      "C": 8,
+      "A": 6
+    },
+    "contribution": {
+      "human": 0.95,
+      "ai": 0.05
+    },
+    "summary": "罗森布拉特用可调权重模拟神经元，学习第一次被写成数学规则。",
+    "narration": "机器第一次从例子里，而不是从指令里，学到了东西。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Perceptron"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "laser",
+    "year": 1960,
+    "dateLabel": "1960 年",
+    "title": "激光",
+    "titleEn": "Laser",
+    "era": "信息",
+    "category": "材料",
+    "impact": 110,
+    "dimensions": {
+      "E": 6,
+      "I": 8,
+      "C": 7,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "受激辐射产生相干光，后来成为光通信、光刻与精密加工的底层工具。",
+    "narration": "光被排成队列，开始执行任务。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laser"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "vostok-1-1961",
+    "year": 1961,
+    "dateLabel": "1961 年",
+    "title": "加加林进入太空",
+    "titleEn": "Vostok 1",
+    "era": "信息",
+    "category": "航天",
+    "impact": 9,
+    "dimensions": {
+      "E": 7,
+      "I": 8,
+      "C": 9,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "加加林成为首个进入太空的人类，载人航天成为现实。",
+    "narration": "人类第一次从外面看见自己的星球。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vostok_1"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "x-ray-astronomy-1962",
+    "year": 1962,
+    "dateLabel": "1962 年",
+    "title": "X 射线天文学",
+    "titleEn": "X-ray astronomy",
+    "era": "信息",
+    "category": "航天",
+    "impact": 8,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "贾科尼团队发现首个宇宙 X 射线源，高能天体物理诞生。",
+    "narration": "宇宙在 X 射线波段也亮着。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/X-ray_astronomy"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "cosmic-microwave-background-1963",
+    "year": 1963,
+    "dateLabel": "1963 年",
+    "title": "宇宙微波背景发现",
+    "titleEn": "Cosmic microwave background",
+    "era": "信息",
+    "category": "航天",
+    "impact": 10,
+    "dimensions": {
+      "E": 6,
+      "I": 10,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "彭齐亚斯与威尔逊发现弥漫全天的微波背景，大爆炸理论获得强证据。",
+    "narration": "宇宙留下的余温，被天线收到。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cosmic_microwave_background"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "seafloor-spreading-1963",
+    "year": 1963,
+    "dateLabel": "1963 年",
+    "title": "海底磁条带",
+    "titleEn": "Seafloor spreading",
+    "era": "信息",
+    "category": "生命",
+    "impact": 8,
+    "dimensions": {
+      "E": 4,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "瓦因、马修斯与莫利发现洋壳磁条带，板块构造获得关键证据。",
+    "narration": "海底的条纹，记录了地磁翻转。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Seafloor_spreading"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "quark-model-1964",
+    "year": 1964,
+    "dateLabel": "1964 年",
+    "title": "夸克模型",
+    "titleEn": "Quark model",
+    "era": "信息",
+    "category": "物理",
+    "impact": 11,
+    "dimensions": {
+      "E": 4,
+      "I": 10,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "盖尔曼与茨威格提出夸克，强子世界有了更底层的结构。",
+    "narration": "质子不再是基本粒子。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quark"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "hayflick-limit-1965",
+    "year": 1965,
+    "dateLabel": "1965 年",
+    "title": "海弗利克极限",
+    "titleEn": "Hayflick limit",
+    "era": "信息",
+    "category": "生命",
+    "impact": 7,
+    "dimensions": {
+      "E": 3,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "海弗利克发现正常细胞只能分裂有限次数，衰老研究有了细胞基础。",
+    "narration": "细胞的分裂次数，有上限。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hayflick_limit"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "moore-s-law-1965",
+    "year": 1965,
+    "dateLabel": "1965 年",
+    "title": "摩尔定律",
+    "titleEn": "Moore's law",
+    "era": "信息",
+    "category": "计算",
+    "impact": 11,
+    "dimensions": {
+      "E": 6,
+      "I": 10,
+      "C": 10,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "摩尔观察到芯片元件数约每两年翻倍，成为半导体的路线图。",
+    "narration": "一条经验规律，变成了整个行业的节拍器。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moore's_law"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "eliza-1966",
+    "year": 1966,
+    "dateLabel": "1966 年",
+    "title": "ELIZA 对话程序",
+    "titleEn": "ELIZA",
+    "era": "信息",
+    "category": "算法",
+    "impact": 7,
+    "dimensions": {
+      "E": 2,
+      "I": 8,
+      "C": 8,
+      "A": 4
+    },
+    "contribution": {
+      "human": 0.98,
+      "ai": 0.02
+    },
+    "summary": "魏泽鲍姆的对话程序让人误以为在面对真人，暴露了人类投射的倾向。",
+    "narration": "几句模板，就足以让人相信对面有人。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ELIZA"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "discovery-of-pulsars-1967",
+    "year": 1967,
+    "dateLabel": "1967 年",
+    "title": "脉冲星发现",
+    "titleEn": "Discovery of pulsars",
+    "era": "信息",
+    "category": "航天",
+    "impact": 9,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "贝尔-伯奈尔发现首个脉冲星，后来被理解为旋转中子星。",
+    "narration": "宇宙发出规律的滴答声。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pulsar"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "gamma-ray-bursts-1967",
+    "year": 1967,
+    "dateLabel": "1967 年",
+    "title": "伽马射线暴发现",
+    "titleEn": "Gamma-ray bursts",
+    "era": "信息",
+    "category": "航天",
+    "impact": 8,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "Vela 卫星发现来自宇宙的伽马射线暴，最剧烈的爆发现象进入视野。",
+    "narration": "来自深空的短暂闪光，被军用卫星抓到。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gamma-ray_burst"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "arpanet",
+    "year": 1969,
+    "dateLabel": "1969 年",
+    "title": "ARPANET",
+    "titleEn": "ARPANET",
+    "era": "信息",
+    "category": "系统",
+    "impact": 260,
+    "dimensions": {
+      "E": 4,
+      "I": 10,
+      "C": 10,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "分组交换网络让四台主机互联，后来吞下整个世界的网络有了第一跳。",
+    "narration": "四个点连成线，线开始等待长成网。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ARPANET"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "moon-landing",
+    "year": 1969,
+    "dateLabel": "1969 年",
+    "title": "阿波罗 11 号登月",
+    "titleEn": "Apollo 11",
+    "era": "信息",
+    "category": "航天",
+    "impact": 150,
+    "dimensions": {
+      "E": 8,
+      "I": 7,
+      "C": 10,
+      "A": 4
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "人类踏上另一个天体，导航与实时计算的同时进步让这次远行成为可能。",
+    "narration": "我们离开了出生地，回头看了一眼。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Apollo_11"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "public-key-cryptography-1970",
+    "year": 1970,
+    "dateLabel": "1970 年",
+    "title": "公钥密码学构想",
+    "titleEn": "Public-key cryptography",
+    "era": "信息",
+    "category": "系统",
+    "impact": 9,
+    "dimensions": {
+      "E": 3,
+      "I": 10,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "詹姆斯·埃利斯提出非保密加密的可能，公钥密码思想诞生。",
+    "narration": "加密密钥可以公开，而解密密钥仍然保密。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Public-key_cryptography"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "microprocessor",
+    "year": 1971,
+    "dateLabel": "1971 年",
+    "title": "微处理器 Intel 4004",
+    "titleEn": "Intel 4004",
+    "era": "信息",
+    "category": "计算",
+    "impact": 240,
+    "dimensions": {
+      "E": 4,
+      "I": 9,
+      "C": 10,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "CPU 被封装进一块芯片，计算从设施变成零件，开始进入一切。",
+    "narration": "计算机走出机房，住进了硅片。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Intel_4004"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "place-cells-1971",
+    "year": 1971,
+    "dateLabel": "1971 年",
+    "title": "位置细胞",
+    "titleEn": "Place cells",
+    "era": "信息",
+    "category": "生命",
+    "impact": 8,
+    "dimensions": {
+      "E": 3,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "约翰·奥基夫发现海马体位置细胞，空间认知有了神经基础。",
+    "narration": "大脑里有一张地图。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Place_cell"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "recombinant-dna-1973",
+    "year": 1973,
+    "dateLabel": "1973 年",
+    "title": "重组 DNA",
+    "titleEn": "Recombinant DNA",
+    "era": "信息",
+    "category": "生命",
+    "impact": 12,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 10,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "科恩与博耶实现基因拼接，生命工程获得可操作的工具。",
+    "narration": "生命第一次可以被重新编写。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Recombinant_DNA"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "hulse-taylor-binary-1974",
+    "year": 1974,
+    "dateLabel": "1974 年",
+    "title": "脉冲双星与引力波间接证据",
+    "titleEn": "Hulse–Taylor binary",
+    "era": "信息",
+    "category": "物理",
+    "impact": 9,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "赫尔斯与泰勒发现脉冲双星轨道衰减，与引力波辐射预言吻合。",
+    "narration": "引力波先在轨道里被算出来。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hulse%E2%80%93Taylor_pulsar"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "personal-computer",
+    "year": 1975,
+    "dateLabel": "1975 年",
+    "title": "个人电脑",
+    "titleEn": "Personal computer",
+    "era": "信息",
+    "category": "计算",
+    "impact": 180,
+    "dimensions": {
+      "E": 3,
+      "I": 8,
+      "C": 9,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "计算机从机构走向桌面，计算的门槛从组织降到个人。",
+    "narration": "权力从机房搬到了书桌。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Personal_computer"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "sanger-sequencing-1975",
+    "year": 1975,
+    "dateLabel": "1975 年",
+    "title": "桑格测序法",
+    "titleEn": "Sanger sequencing",
+    "era": "信息",
+    "category": "生命",
+    "impact": 11,
+    "dimensions": {
+      "E": 3,
+      "I": 10,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "桑格发明链终止测序法，读取遗传序列成为可行技术。",
+    "narration": "生命之书开始可以被逐字读出。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sanger_sequencing"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "first-genome-sequenced-1977",
+    "year": 1977,
+    "dateLabel": "1977 年",
+    "title": "首个完整基因组测序",
+    "titleEn": "First genome sequenced",
+    "era": "信息",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "桑格法测出噬菌体 ΦX174 基因组，基因组学开端。",
+    "narration": "第一个完整的生命序列，只有五千多个字母。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sanger_sequencing"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "voyager-program-1977",
+    "year": 1977,
+    "dateLabel": "1977 年",
+    "title": "旅行者号发射",
+    "titleEn": "Voyager program",
+    "era": "信息",
+    "category": "航天",
+    "impact": 9,
+    "dimensions": {
+      "E": 7,
+      "I": 9,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "旅行者号携带金唱片飞向外行星与星际空间。",
+    "narration": "一封写给未知读者的信，被抛向星际。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Voyager_program"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "xcon-expert-system-1980",
+    "year": 1980,
+    "dateLabel": "1980 年",
+    "title": "专家系统商业化",
+    "titleEn": "XCON expert system",
+    "era": "信息",
+    "category": "算法",
+    "impact": 8,
+    "dimensions": {
+      "E": 4,
+      "I": 9,
+      "C": 9,
+      "A": 5
+    },
+    "contribution": {
+      "human": 0.95,
+      "ai": 0.05
+    },
+    "summary": "XCON 为计算机配置订单，专家系统进入真实生产流程。",
+    "narration": "知识被写成规则，开始替人做决定。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Expert_system"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "millisecond-pulsar-1982",
+    "year": 1982,
+    "dateLabel": "1982 年",
+    "title": "毫秒脉冲星",
+    "titleEn": "Millisecond pulsar",
+    "era": "信息",
+    "category": "航天",
+    "impact": 8,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "巴克等人发现首颗毫秒脉冲星，极端致密天体成为精密计时工具。",
+    "narration": "一秒转几百圈的中子星。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millisecond_pulsar"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "quantum-hall-effect-1982",
+    "year": 1982,
+    "dateLabel": "1982 年",
+    "title": "量子霍尔效应",
+    "titleEn": "Quantum Hall effect",
+    "era": "信息",
+    "category": "物理",
+    "impact": 9,
+    "dimensions": {
+      "E": 6,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "冯·克利青发现量子化霍尔电阻，为电阻标准提供自然常数。",
+    "narration": "电阻被量子化成了标准。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quantum_Hall_effect"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "discovery-of-hiv-1983",
+    "year": 1983,
+    "dateLabel": "1983 年",
+    "title": "HIV 病毒发现",
+    "titleEn": "Discovery of HIV",
+    "era": "信息",
+    "category": "生命",
+    "impact": 10,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "巴斯德研究所与 NIH 分离出艾滋病病毒，病因被确定。",
+    "narration": "一种未知的恐惧，有了名字和形态。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/HIV"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "polymerase-chain-reaction-1983",
+    "year": 1983,
+    "dateLabel": "1983 年",
+    "title": "PCR 扩增",
+    "titleEn": "Polymerase chain reaction",
+    "era": "信息",
+    "category": "生命",
+    "impact": 12,
+    "dimensions": {
+      "E": 3,
+      "I": 10,
+      "C": 10,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "穆利斯发明 PCR，微量 DNA 可被指数扩增，生命科学全面加速。",
+    "narration": "一点点样本，变成无穷多份。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Polymerase_chain_reaction"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "tcp-ip",
+    "year": 1983,
+    "dateLabel": "1983 年",
+    "title": "TCP/IP 切换",
+    "titleEn": "TCP/IP",
+    "era": "信息",
+    "category": "系统",
+    "impact": 230,
+    "dimensions": {
+      "E": 4,
+      "I": 10,
+      "C": 10,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "不同网络采用同一套协议，互联网从实验变成可以无限扩张的骨架。",
+    "narration": "不同的网络同意使用同一种语言。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Internet_protocol_suite"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "bell-test-experiments-1984",
+    "year": 1984,
+    "dateLabel": "1984 年",
+    "title": "贝尔不等式实验",
+    "titleEn": "Bell test experiments",
+    "era": "信息",
+    "category": "物理",
+    "impact": 10,
+    "dimensions": {
+      "E": 4,
+      "I": 10,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "阿斯佩实验验证量子纠缠的非经典关联，实在论受到检验。",
+    "narration": "宇宙的局域性，被实验判了死刑。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bell_test"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "fullerene-1985",
+    "year": 1985,
+    "dateLabel": "1985 年",
+    "title": "富勒烯",
+    "titleEn": "Fullerene",
+    "era": "信息",
+    "category": "化学",
+    "impact": 8,
+    "dimensions": {
+      "E": 3,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "C60 被合成，碳的第三种晶体形态被发现。",
+    "narration": "六十个碳原子围成一个球。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fullerene"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "backpropagation-1986",
+    "year": 1986,
+    "dateLabel": "1986 年",
+    "title": "反向传播算法",
+    "titleEn": "Backpropagation",
+    "era": "信息",
+    "category": "算法",
+    "impact": 11,
+    "dimensions": {
+      "E": 4,
+      "I": 10,
+      "C": 10,
+      "A": 4
+    },
+    "contribution": {
+      "human": 0.88,
+      "ai": 0.12
+    },
+    "summary": "鲁梅尔哈特等人推广反向传播，多层网络终于可以被训练。",
+    "narration": "误差第一次学会了往回走。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Backpropagation"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "high-temperature-superconductivity-1986",
+    "year": 1986,
+    "dateLabel": "1986 年",
+    "title": "高温超导",
+    "titleEn": "High-temperature superconductivity",
+    "era": "信息",
+    "category": "材料",
+    "impact": 10,
+    "dimensions": {
+      "E": 8,
+      "I": 8,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "贝德诺尔茨与米勒发现铜氧化物高温超导，突破传统温区。",
+    "narration": "电阻消失的温度被抬高了。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/High-temperature_superconductivity"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "human-genome-project-launch-1989",
+    "year": 1989,
+    "dateLabel": "1989 年",
+    "title": "人类基因组计划启动",
+    "titleEn": "Human Genome Project launch",
+    "era": "信息",
+    "category": "生命",
+    "impact": 10,
+    "dimensions": {
+      "E": 3,
+      "I": 10,
+      "C": 10,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "人类基因组计划正式启动，生命科学进入大规模协作时代。",
+    "narration": "读完整本生命之书，被列为国家工程。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Human_Genome_Project"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "world-wide-web",
+    "year": 1989,
+    "dateLabel": "1989 年",
+    "title": "万维网",
+    "titleEn": "World Wide Web",
+    "era": "信息",
+    "category": "信息",
+    "impact": 300,
+    "dimensions": {
+      "E": 3,
+      "I": 10,
+      "C": 10,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "超文本把互联网变成可浏览的空间，人类知识第一次拥有统一入口。",
+    "narration": "所有的书被放进同一座没有墙的图书馆。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/World_Wide_Web"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "brca1-1990",
+    "year": 1990,
+    "dateLabel": "1990 年",
+    "title": "BRCA1 与遗传性乳腺癌",
+    "titleEn": "BRCA1",
+    "era": "信息",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "玛丽-克莱尔·金发现遗传性乳腺癌与 17 号染色体基因关联。",
+    "narration": "一种癌症风险，被定位到具体基因。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BRCA1"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "gene-therapy-1990",
+    "year": 1990,
+    "dateLabel": "1990 年",
+    "title": "基因治疗首例",
+    "titleEn": "Gene therapy",
+    "era": "信息",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 9,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "首例人类基因治疗尝试，把修正后的基因导入患者细胞。",
+    "narration": "治疗开始试图改写源代码。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gene_therapy"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "hubble-space-telescope-1990",
+    "year": 1990,
+    "dateLabel": "1990 年",
+    "title": "哈勃空间望远镜",
+    "titleEn": "Hubble Space Telescope",
+    "era": "信息",
+    "category": "航天",
+    "impact": 10,
+    "dimensions": {
+      "E": 6,
+      "I": 10,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "哈勃进入轨道，人类获得不受大气干扰的宇宙视野。",
+    "narration": "望远镜离开了地面，也离开了大气的模糊。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "linux",
+    "year": 1991,
+    "dateLabel": "1991 年",
+    "title": "Linux 内核",
+    "titleEn": "Linux kernel",
+    "era": "信息",
+    "category": "系统",
+    "impact": 280,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 10,
+      "A": 4
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "开源协作产出可运行的内核，基础设施开始由分布在全球的陌生人共同维护。",
+    "narration": "一座城市由从未见面的人一起建成。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Linux_kernel"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "first-pulsar-planet-1992",
+    "year": 1992,
+    "dateLabel": "1992 年",
+    "title": "首颗脉冲星行星",
+    "titleEn": "First pulsar planet",
+    "era": "信息",
+    "category": "航天",
+    "impact": 8,
+    "dimensions": {
+      "E": 4,
+      "I": 9,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "沃尔什昌与弗雷尔发现围绕脉冲星的行星，系外行星首次确认。",
+    "narration": "行星绕着一颗死去的恒星转。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pulsar_planet"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "whole-genome-shotgun-1992",
+    "year": 1992,
+    "dateLabel": "1992 年",
+    "title": "人类基因组测序策略",
+    "titleEn": "Whole-genome shotgun",
+    "era": "信息",
+    "category": "生命",
+    "impact": 8,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "全基因组鸟枪法被提出，大规模测序的路径被确定。",
+    "narration": "把书撕成碎片，再按顺序拼回去。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shotgun_sequencing"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "fermat-s-last-theorem-1994",
+    "year": 1994,
+    "dateLabel": "1994 年",
+    "title": "费马大定理证明",
+    "titleEn": "Fermat's Last Theorem",
+    "era": "信息",
+    "category": "信息",
+    "impact": 9,
+    "dimensions": {
+      "E": 1,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "怀尔斯证明费马大定理，三百多年的数学悬案终结。",
+    "narration": "一个写在书页边的猜想，终于被证明。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fermat's_Last_Theorem"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "51-pegasi-b-1995",
+    "year": 1995,
+    "dateLabel": "1995 年",
+    "title": "首颗主序星系外行星",
+    "titleEn": "51 Pegasi b",
+    "era": "信息",
+    "category": "航天",
+    "impact": 10,
+    "dimensions": {
+      "E": 4,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "马约尔与奎洛兹发现 51 Pegasi b，人类找到第一颗绕普通恒星的行星。",
+    "narration": "银河系里不再只有我们这一份行星名单。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/51_Pegasi_b"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "bose-einstein-condensate-1995",
+    "year": 1995,
+    "dateLabel": "1995 年",
+    "title": "玻色-爱因斯坦凝聚",
+    "titleEn": "Bose–Einstein condensate",
+    "era": "信息",
+    "category": "物理",
+    "impact": 9,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "在极低温下实现原子集体量子态，物质第五态被观测。",
+    "narration": "数百万原子开始步调一致。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bose%E2%80%93Einstein_condensate"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "dolly-the-sheep-1996",
+    "year": 1996,
+    "dateLabel": "1996 年",
+    "title": "克隆羊多莉",
+    "titleEn": "Dolly the sheep",
+    "era": "信息",
+    "category": "生命",
+    "impact": 10,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 10,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "体细胞克隆哺乳动物成功，分化细胞被证明可重编程。",
+    "narration": "一只羊证明了成年细胞仍记得全部。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dolly_(sheep)"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "deep-blue",
+    "year": 1997,
+    "dateLabel": "1997 年",
+    "title": "深蓝击败卡斯帕罗夫",
+    "titleEn": "Deep Blue vs Kasparov",
+    "era": "信息",
+    "category": "计算",
+    "impact": 350,
+    "dimensions": {
+      "E": 5,
+      "I": 8,
+      "C": 9,
+      "A": 7
+    },
+    "contribution": {
+      "human": 0.9,
+      "ai": 0.1
+    },
+    "summary": "专用搜索机器在一个被人类视为智力圣殿的领域胜出，AI 贡献首次可被公众看见。",
+    "narration": "棋盘上，人类第一次输给了自己造的机器。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deep_Blue_versus_Garry_Kasparov"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "top-quark-1997",
+    "year": 1997,
+    "dateLabel": "1997 年",
+    "title": "顶夸克发现",
+    "titleEn": "Top quark",
+    "era": "信息",
+    "category": "物理",
+    "impact": 9,
+    "dimensions": {
+      "E": 6,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "费米实验室确认顶夸克存在，标准模型最后一种夸克落位。",
+    "narration": "最后一块夸克拼图归位。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Top_quark"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "accelerating-universe-1998",
+    "year": 1998,
+    "dateLabel": "1998 年",
+    "title": "宇宙加速膨胀",
+    "titleEn": "Accelerating universe",
+    "era": "信息",
+    "category": "航天",
+    "impact": 11,
+    "dimensions": {
+      "E": 6,
+      "I": 10,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "两个超新星团队独立发现宇宙膨胀在加速，暗能量问题浮现。",
+    "narration": "宇宙不仅在膨胀，还在加速。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dark_energy"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "google",
+    "year": 1998,
+    "dateLabel": "1998 年",
+    "title": "谷歌与网页排序",
+    "titleEn": "Google PageRank",
+    "era": "信息",
+    "category": "系统",
+    "impact": 400,
+    "dimensions": {
+      "E": 4,
+      "I": 10,
+      "C": 10,
+      "A": 6
+    },
+    "contribution": {
+      "human": 0.92,
+      "ai": 0.08
+    },
+    "summary": "链接结构与排序算法把混乱的网页变成可检索的秩序，机器开始替人决定什么值得看。",
+    "narration": "世界被索引，注意力开始被算法分配。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PageRank"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "lenet-1998",
+    "year": 1998,
+    "dateLabel": "1998 年",
+    "title": "LeNet 卷积神经网络",
+    "titleEn": "LeNet",
+    "era": "信息",
+    "category": "算法",
+    "impact": 9,
+    "dimensions": {
+      "E": 4,
+      "I": 9,
+      "C": 9,
+      "A": 3
+    },
+    "contribution": {
+      "human": 0.92,
+      "ai": 0.08
+    },
+    "summary": "LeCun 的卷积网络用于手写识别，深度学习架构有了雏形。",
+    "narration": "机器开始学会看懂笔画。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Convolutional_neural_network"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "human-genome",
+    "year": 2000,
+    "dateLabel": "2000 年",
+    "title": "人类基因组草图",
+    "titleEn": "Human Genome Project",
+    "era": "智能",
+    "category": "生命",
+    "impact": 100,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 8,
+      "A": 2
+    },
+    "contribution": {
+      "human": 0.95,
+      "ai": 0.05
+    },
+    "summary": "三十亿个碱基被读出，生命成为可被计算与比对的数据。",
+    "narration": "人类读了自己的源代码，却还没学会改。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Human_Genome_Project"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "wikipedia",
+    "year": 2001,
+    "dateLabel": "2001 年",
+    "title": "维基百科",
+    "titleEn": "Wikipedia",
+    "era": "智能",
+    "category": "信息",
+    "impact": 80,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 9,
+      "A": 5
+    },
+    "contribution": {
+      "human": 0.97,
+      "ai": 0.03
+    },
+    "summary": "集体写作成为可行的知识生产方式与人类共享的记忆体。",
+    "narration": "一群陌生人开始共同记住所有事。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wikipedia"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "neutrino-oscillations-2002",
+    "year": 2002,
+    "dateLabel": "2002 年",
+    "title": "中微子振荡与质量",
+    "titleEn": "Neutrino oscillations",
+    "era": "智能",
+    "category": "物理",
+    "impact": 10,
+    "dimensions": {
+      "E": 5,
+      "I": 10,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "戴维斯与小柴昌俊探测到中微子转化，证明中微子具有非零质量。",
+    "narration": "几乎无质量的中微子，仍有质量。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neutrino_oscillation"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "rna-interference-2002",
+    "year": 2002,
+    "dateLabel": "2002 年",
+    "title": "RNA 干扰",
+    "titleEn": "RNA interference",
+    "era": "智能",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "RNAi 被确认为基因沉默机制，基因功能研究获得通用工具。",
+    "narration": "一段小 RNA 可以让基因闭嘴。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/RNA_interference"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "human-genome-project-completion-2003",
+    "year": 2003,
+    "dateLabel": "2003 年",
+    "title": "人类基因组完成",
+    "titleEn": "Human Genome Project completion",
+    "era": "智能",
+    "category": "生命",
+    "impact": 11,
+    "dimensions": {
+      "E": 3,
+      "I": 10,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 0.95,
+      "ai": 0.05
+    },
+    "summary": "人类基因组序列图完成，生命科学进入全序列时代。",
+    "narration": "三十亿个字母，终于排成了一句话。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Human_Genome_Project"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "poincar-conjecture-2003",
+    "year": 2003,
+    "dateLabel": "2003 年",
+    "title": "庞加莱猜想证明",
+    "titleEn": "Poincaré conjecture",
+    "era": "智能",
+    "category": "信息",
+    "impact": 8,
+    "dimensions": {
+      "E": 1,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "佩雷尔曼用里奇流证明庞加莱猜想，拓扑学里程碑达成。",
+    "narration": "三维空间的形状，被彻底说清。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "graphene-2004",
+    "year": 2004,
+    "dateLabel": "2004 年",
+    "title": "石墨烯",
+    "titleEn": "Graphene",
+    "era": "智能",
+    "category": "材料",
+    "impact": 9,
+    "dimensions": {
+      "E": 7,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "单层石墨烯被分离，二维材料展现 优异的电学与力学性能。",
+    "narration": "一原子厚的材料，强得不可思议。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Graphene"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "green-tao-theorem-2004",
+    "year": 2004,
+    "dateLabel": "2004 年",
+    "title": "格林-陶定理",
+    "titleEn": "Green–Tao theorem",
+    "era": "智能",
+    "category": "信息",
+    "impact": 9,
+    "dimensions": {
+      "E": 1,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "格林与陶证明素数中存在任意长等差数列，数论重大突破。",
+    "narration": "看似随机的素数里，藏着任意长的队列。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Green%E2%80%93Tao_theorem"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "epigenetics-2005",
+    "year": 2005,
+    "dateLabel": "2005 年",
+    "title": "表观遗传学进展",
+    "titleEn": "Epigenetics",
+    "era": "智能",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "DNA 甲基化与组蛋白修饰被系统研究，基因表达的可逆调控被确认。",
+    "narration": "同样的基因，可以读出不同的结果。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Epigenetics"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "grid-cells-2005",
+    "year": 2005,
+    "dateLabel": "2005 年",
+    "title": "网格细胞",
+    "titleEn": "Grid cells",
+    "era": "智能",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "莫泽夫妇发现大脑内嗅皮层的网格细胞，空间定位机制被揭示。",
+    "narration": "大脑用六边形网格给世界定位。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grid_cell"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "deep-learning-revival",
+    "year": 2006,
+    "dateLabel": "2006 年",
+    "title": "深度学习复兴",
+    "titleEn": "Deep learning revival",
+    "era": "智能",
+    "category": "算法",
+    "impact": 120,
+    "dimensions": {
+      "E": 3,
+      "I": 8,
+      "C": 9,
+      "A": 6
+    },
+    "contribution": {
+      "human": 0.9,
+      "ai": 0.1
+    },
+    "summary": "逐层预训练让深层网络可训练，特征不再需要人手工设计。",
+    "narration": "人类停止描述世界，开始让机器自己看见。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deep_learning"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "induced-pluripotent-stem-cell-2007",
+    "year": 2007,
+    "dateLabel": "2007 年",
+    "title": "诱导多能干细胞",
+    "titleEn": "Induced pluripotent stem cell",
+    "era": "智能",
+    "category": "生命",
+    "impact": 11,
+    "dimensions": {
+      "E": 3,
+      "I": 10,
+      "C": 10,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "山中伸弥把成体细胞重编程为多能干细胞，伦理与技术双重突破。",
+    "narration": "成年细胞被拨回了起点。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Induced_pluripotent_stem_cell"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "iphone",
+    "year": 2007,
+    "dateLabel": "2007 年",
+    "title": "智能手机",
+    "titleEn": "iPhone",
+    "era": "智能",
+    "category": "交互",
+    "impact": 160,
+    "dimensions": {
+      "E": 4,
+      "I": 9,
+      "C": 9,
+      "A": 4
+    },
+    "contribution": {
+      "human": 0.96,
+      "ai": 0.04
+    },
+    "summary": "计算、通信与传感装进口袋，人类与数字世界的连接变成持续状态。",
+    "narration": "网络不再是一个地点，它变成一种空气。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "large-hadron-collider-2008",
+    "year": 2008,
+    "dateLabel": "2008 年",
+    "title": "大型强子对撞机运行",
+    "titleEn": "Large Hadron Collider",
+    "era": "智能",
+    "category": "物理",
+    "impact": 11,
+    "dimensions": {
+      "E": 10,
+      "I": 10,
+      "C": 10,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "LHC 开始运行，人类以前所未有的能量 探测基本粒子。",
+    "narration": "一台环形机器，开始撞击宇宙的底。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Large_Hadron_Collider"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "human-microbiome-project-2009",
+    "year": 2009,
+    "dateLabel": "2009 年",
+    "title": "人类微生物组计划",
+    "titleEn": "Human Microbiome Project",
+    "era": "智能",
+    "category": "生命",
+    "impact": 8,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "人体共生微生物被系统测序，人体被看作一个生态系统。",
+    "narration": "一个人，其实是一个群落。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Human_Microbiome_Project"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "imagenet",
+    "year": 2009,
+    "dateLabel": "2009 年",
+    "title": "ImageNet 数据集",
+    "titleEn": "ImageNet",
+    "era": "智能",
+    "category": "数据",
+    "impact": 200,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 8,
+      "A": 3
+    },
+    "contribution": {
+      "human": 0.92,
+      "ai": 0.08
+    },
+    "summary": "大规模标注图像提供燃料与标尺，数据开始与算法并列为核心资源。",
+    "narration": "人类把世界的照片整理好，交给机器认。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ImageNet"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "neanderthal-genome-2010",
+    "year": 2010,
+    "dateLabel": "2010 年",
+    "title": "尼安德特人基因组",
+    "titleEn": "Neanderthal genome",
+    "era": "智能",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "尼安德特人基因组草图显示现代非非洲人群与其存在混血。",
+    "narration": "我们体内，留着另一位古人类的片段。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neanderthal_Genome_Project"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "synthetic-cell-2010",
+    "year": 2010,
+    "dateLabel": "2010 年",
+    "title": "合成生命细胞",
+    "titleEn": "Synthetic cell",
+    "era": "智能",
+    "category": "生命",
+    "impact": 10,
+    "dimensions": {
+      "E": 3,
+      "I": 10,
+      "C": 10,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "文特尔团队合成可自我复制的支原体基因组细胞。",
+    "narration": "由计算机设计的基因组，开始自己复制。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Synthetic_life"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "alexnet",
+    "year": 2012,
+    "dateLabel": "2012 年",
+    "title": "AlexNet",
+    "titleEn": "AlexNet",
+    "era": "智能",
+    "category": "算法",
+    "impact": 260,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 9,
+      "A": 6
+    },
+    "contribution": {
+      "human": 0.8,
+      "ai": 0.2
+    },
+    "summary": "GPU 上训练的卷积网络大幅刷新图像识别，深度学习时代正式开始。",
+    "narration": "机器第一次在“看”这件事上接近了人。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AlexNet",
+      "https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "crispr",
+    "year": 2012,
+    "dateLabel": "2012 年",
+    "title": "CRISPR 基因编辑",
+    "titleEn": "CRISPR gene editing",
+    "era": "智能",
+    "category": "生命",
+    "impact": 180,
+    "dimensions": {
+      "E": 2,
+      "I": 8,
+      "C": 9,
+      "A": 4
+    },
+    "contribution": {
+      "human": 0.95,
+      "ai": 0.05
+    },
+    "summary": "细菌的免疫系统被改造成便宜精确的基因工具，生命工程的门槛骤降。",
+    "narration": "生命从被阅读，走向被编辑。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CRISPR"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "higgs-boson-2012",
+    "year": 2012,
+    "dateLabel": "2012 年",
+    "title": "希格斯玻色子",
+    "titleEn": "Higgs boson",
+    "era": "智能",
+    "category": "物理",
+    "impact": 13,
+    "dimensions": {
+      "E": 8,
+      "I": 10,
+      "C": 10,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "LHC 宣布发现希格斯玻色子，标准模型最后一块拼图落位。",
+    "narration": "质量从何而来，有了实验答案。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Higgs_boson"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "photonic-molecules-2012",
+    "year": 2012,
+    "dateLabel": "2012 年",
+    "title": "光子分子",
+    "titleEn": "Photonic molecules",
+    "era": "智能",
+    "category": "物理",
+    "impact": 7,
+    "dimensions": {
+      "E": 4,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "MIT 研究者实现光子之间的有效相互作用形成光子分子。",
+    "narration": "光粒子开始互相束缚。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Polariton"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "human-connectome-project-2013",
+    "year": 2013,
+    "dateLabel": "2013 年",
+    "title": "人类连接组计划",
+    "titleEn": "Human Connectome Project",
+    "era": "智能",
+    "category": "生命",
+    "impact": 8,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "大规模脑连接图谱计划启动，脑科学走向数据驱动。",
+    "narration": "大脑开始被画成一张线路图。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Human_Connectome_Project"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "gan",
+    "year": 2014,
+    "dateLabel": "2014 年",
+    "title": "生成对抗网络",
+    "titleEn": "Generative adversarial network",
+    "era": "智能",
+    "category": "算法",
+    "impact": 150,
+    "dimensions": {
+      "E": 3,
+      "I": 8,
+      "C": 9,
+      "A": 7
+    },
+    "contribution": {
+      "human": 0.85,
+      "ai": 0.15
+    },
+    "summary": "两个网络互相对抗，机器第一次系统性地学会“创造”而不是分类。",
+    "narration": "机器开始做梦，梦里有它没见过的脸。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Generative_adversarial_network"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "passive-radiative-cooling-2014",
+    "year": 2014,
+    "dateLabel": "2014 年",
+    "title": "被动辐射制冷",
+    "titleEn": "Passive radiative cooling",
+    "era": "智能",
+    "category": "材料",
+    "impact": 8,
+    "dimensions": {
+      "E": 7,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "拉曼等人用光子超材料实现日照下低于环境温度的被动制冷。",
+    "narration": "不需要电，也能把物体晒凉。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Radiative_cooling"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "residual-neural-network-2015",
+    "year": 2015,
+    "dateLabel": "2015 年",
+    "title": "ResNet 残差网络",
+    "titleEn": "Residual neural network",
+    "era": "智能",
+    "category": "算法",
+    "impact": 10,
+    "dimensions": {
+      "E": 5,
+      "I": 10,
+      "C": 10,
+      "A": 4
+    },
+    "contribution": {
+      "human": 0.75,
+      "ai": 0.25
+    },
+    "summary": "残差连接让上百层网络可训练，视觉识别再次跃升。",
+    "narration": "网络深到一百层，梯度仍能回去。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Residual_neural_network"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "alphago",
+    "year": 2016,
+    "dateLabel": "2016 年",
+    "title": "AlphaGo",
+    "titleEn": "AlphaGo",
+    "era": "智能",
+    "category": "算法",
+    "impact": 280,
+    "dimensions": {
+      "E": 6,
+      "I": 9,
+      "C": 10,
+      "A": 8
+    },
+    "contribution": {
+      "human": 0.75,
+      "ai": 0.25
+    },
+    "summary": "深度搜索与神经网络结合击败围棋世界冠军，直觉型任务被机器攻破。",
+    "narration": "第 37 手之后，人类不再理解棋盘。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AlphaGo"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "gravitational-waves",
+    "year": 2016,
+    "dateLabel": "2016 年",
+    "title": "引力波探测",
+    "titleEn": "Gravitational wave detection",
+    "era": "智能",
+    "category": "工具",
+    "impact": 100,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 10,
+      "A": 2
+    },
+    "contribution": {
+      "human": 0.98,
+      "ai": 0.02
+    },
+    "summary": "LIGO 捕捉到十三亿年前的时空涟漪，人类获得一种全新的宇宙感官。",
+    "narration": "时空自己说话了，而我们刚好学会听。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gravitational_wave"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "alphago-zero",
+    "year": 2017,
+    "dateLabel": "2017 年",
+    "title": "AlphaGo Zero",
+    "titleEn": "AlphaGo Zero",
+    "era": "智能",
+    "category": "算法",
+    "impact": 190,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 9,
+      "A": 9
+    },
+    "contribution": {
+      "human": 0.55,
+      "ai": 0.45
+    },
+    "summary": "完全从零自学并超越前代，人类棋谱不再是必要的起点。",
+    "narration": "老师被学生超过，只用了三天。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AlphaGo_Zero"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "gw170817-2017",
+    "year": 2017,
+    "dateLabel": "2017 年",
+    "title": "双中子星并合多信使观测",
+    "titleEn": "GW170817",
+    "era": "智能",
+    "category": "航天",
+    "impact": 11,
+    "dimensions": {
+      "E": 7,
+      "I": 10,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "LIGO/Virgo 与空间望远镜同时观测到中子星并合，多信使天文学诞生。",
+    "narration": "引力波与光，第一次来自同一次宇宙事件。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/GW170817"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "ligo-gravitational-wave-detection-2017",
+    "year": 2017,
+    "dateLabel": "2017 年",
+    "title": "激光干涉引力波观测",
+    "titleEn": "LIGO gravitational wave detection",
+    "era": "智能",
+    "category": "物理",
+    "impact": 11,
+    "dimensions": {
+      "E": 7,
+      "I": 10,
+      "C": 10,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "LIGO 首次直接探测到双黑洞并合的引力波（2016 年宣布，2017 年诺奖）。",
+    "narration": "时空的涟漪，被四公里长的尺子量到。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/LIGO"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "transformer",
+    "year": 2017,
+    "dateLabel": "2017 年",
+    "title": "Transformer 架构",
+    "titleEn": "Attention Is All You Need",
+    "era": "智能",
+    "category": "算法",
+    "impact": 320,
+    "dimensions": {
+      "E": 5,
+      "I": 10,
+      "C": 10,
+      "A": 8
+    },
+    "contribution": {
+      "human": 0.65,
+      "ai": 0.35
+    },
+    "summary": "注意力机制取代循环结构，并行训练让模型规模第一次可以指数级放大。",
+    "narration": "人类还在设计架构，架构已开始设计自己。",
+    "sources": [
+      "https://arxiv.org/abs/1706.03762"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "bert",
+    "year": 2018,
+    "dateLabel": "2018 年",
+    "title": "BERT",
+    "titleEn": "BERT",
+    "era": "智能",
+    "category": "算法",
+    "impact": 200,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 9,
+      "A": 7
+    },
+    "contribution": {
+      "human": 0.6,
+      "ai": 0.4
+    },
+    "summary": "预训练加微调成为通用范式，一个模型可以被改造成无数语言任务。",
+    "narration": "一个模型学会了“先读遍世界，再回答你”。",
+    "sources": [
+      "https://arxiv.org/abs/1810.04805"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "quantum-supremacy-experiment-2018",
+    "year": 2018,
+    "dateLabel": "2018 年",
+    "title": "量子霸权实验",
+    "titleEn": "Quantum supremacy experiment",
+    "era": "智能",
+    "category": "计算",
+    "impact": 10,
+    "dimensions": {
+      "E": 7,
+      "I": 10,
+      "C": 10,
+      "A": 5
+    },
+    "contribution": {
+      "human": 0.8,
+      "ai": 0.2
+    },
+    "summary": "谷歌用 53 量子比特处理器完成经典计算机难以完成的任务。",
+    "narration": "计算第一次越过了经典的上限。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quantum_supremacy"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "alphafold",
+    "year": 2019,
+    "dateLabel": "2019 年",
+    "title": "AlphaFold",
+    "titleEn": "AlphaFold",
+    "era": "智能",
+    "category": "生命",
+    "impact": 220,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 10,
+      "A": 8
+    },
+    "contribution": {
+      "human": 0.6,
+      "ai": 0.4
+    },
+    "summary": "AI 在蛋白质折叠预测上达到实验精度，生物学的核心难题被计算改写。",
+    "narration": "生命的结构，不再只能靠显微镜慢慢看。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AlphaFold"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "event-horizon-telescope-2019",
+    "year": 2019,
+    "dateLabel": "2019 年",
+    "title": "首张黑洞图像",
+    "titleEn": "Event Horizon Telescope",
+    "era": "智能",
+    "category": "航天",
+    "impact": 10,
+    "dimensions": {
+      "E": 7,
+      "I": 10,
+      "C": 10,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "事件视界望远镜合成首张黑洞照片，广义相对论再获直观证据。",
+    "narration": "黑暗第一次有了边缘。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Event_Horizon_Telescope"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "gpt-3",
+    "year": 2020,
+    "dateLabel": "2020 年",
+    "title": "GPT-3",
+    "titleEn": "GPT-3",
+    "era": "智能",
+    "category": "算法",
+    "impact": 240,
+    "dimensions": {
+      "E": 6,
+      "I": 10,
+      "C": 10,
+      "A": 8
+    },
+    "contribution": {
+      "human": 0.55,
+      "ai": 0.45
+    },
+    "summary": "千亿参数模型展示少样本能力，语言模型从工具变成可以对话的对象。",
+    "narration": "它不再只完成句子，它开始接着你的话往下活。",
+    "sources": [
+      "https://arxiv.org/abs/2005.14165"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "mrna-vaccine-2020",
+    "year": 2020,
+    "dateLabel": "2020 年",
+    "title": "mRNA 疫苗",
+    "titleEn": "mRNA vaccine",
+    "era": "智能",
+    "category": "生命",
+    "impact": 13,
+    "dimensions": {
+      "E": 4,
+      "I": 10,
+      "C": 10,
+      "A": 4
+    },
+    "contribution": {
+      "human": 0.9,
+      "ai": 0.1
+    },
+    "summary": "mRNA 疫苗快速研发并大规模接种， 可编程医学走向现实。",
+    "narration": "一段可以被设计的分子，进入了人体。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/mRNA_vaccine"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "water-on-sunlit-moon-2020",
+    "year": 2020,
+    "dateLabel": "2020 年",
+    "title": "月球日照区表面水",
+    "titleEn": "Water on sunlit Moon",
+    "era": "智能",
+    "category": "航天",
+    "impact": 7,
+    "dimensions": {
+      "E": 5,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "SOFIA 在月球克拉维斯环形山日照区发现水分子，月面水分布被改写。",
+    "narration": "被太阳晒着的月面，也有水。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SOFIA"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "alphafold-protein-database-2021",
+    "year": 2021,
+    "dateLabel": "2021 年",
+    "title": "AI 预测蛋白质结构全面评估",
+    "titleEn": "AlphaFold protein database",
+    "era": "智能",
+    "category": "生命",
+    "impact": 10,
+    "dimensions": {
+      "E": 4,
+      "I": 10,
+      "C": 10,
+      "A": 5
+    },
+    "contribution": {
+      "human": 0.55,
+      "ai": 0.45
+    },
+    "summary": "AlphaFold 数据库开放数亿蛋白结构预测，生命科学基础设施被改写。",
+    "narration": "结构生物学的门槛，被一次预测抹平。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AlphaFold"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "alphafold2",
+    "year": 2021,
+    "dateLabel": "2021 年",
+    "title": "AlphaFold 2",
+    "titleEn": "AlphaFold 2",
+    "era": "智能",
+    "category": "生命",
+    "impact": 270,
+    "dimensions": {
+      "E": 5,
+      "I": 10,
+      "C": 10,
+      "A": 8
+    },
+    "contribution": {
+      "human": 0.55,
+      "ai": 0.45
+    },
+    "summary": "预测精度接近实验水平并开源数亿结构，AI 开始产出可用的人类知识。",
+    "narration": "机器交出了一份人类还没有能力独立写出的答卷。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AlphaFold",
+      "https://www.nature.com/articles/s41586-021-03819-2"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "chatgpt",
+    "year": 2022,
+    "dateLabel": "2022 年 11 月",
+    "title": "ChatGPT 发布",
+    "titleEn": "ChatGPT",
+    "era": "智能",
+    "category": "交互",
+    "impact": 320,
+    "dimensions": {
+      "E": 6,
+      "I": 10,
+      "C": 10,
+      "A": 9
+    },
+    "contribution": {
+      "human": 0.4,
+      "ai": 0.6
+    },
+    "summary": "对话式 AI 进入十亿人的日常，人与机器的接口从命令变成语言。",
+    "narration": "入口变了：从此人类用说话来操作世界。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ChatGPT"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "diffusion-models",
+    "year": 2022,
+    "dateLabel": "2022 年",
+    "title": "扩散模型与图像生成",
+    "titleEn": "Diffusion models",
+    "era": "智能",
+    "category": "算法",
+    "impact": 280,
+    "dimensions": {
+      "E": 6,
+      "I": 9,
+      "C": 9,
+      "A": 8
+    },
+    "contribution": {
+      "human": 0.4,
+      "ai": 0.6
+    },
+    "summary": "文生图进入大众视野，机器开始批量生产从未存在过的图像。",
+    "narration": "想象力第一次可以外包。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diffusion_model"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "grch38-complete-genome-2022",
+    "year": 2022,
+    "dateLabel": "2022 年",
+    "title": "人类参考基因组完整序列",
+    "titleEn": "GRCh38 complete genome",
+    "era": "智能",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "参考基因组 GRCh38.p14 完成 31 亿碱基对的完整测序。",
+    "narration": "人类的参考序列，终于没有空格。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Human_Genome_Project"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "james-webb-space-telescope-2022",
+    "year": 2022,
+    "dateLabel": "2022 年",
+    "title": "韦布空间望远镜",
+    "titleEn": "James Webb Space Telescope",
+    "era": "智能",
+    "category": "航天",
+    "impact": 11,
+    "dimensions": {
+      "E": 8,
+      "I": 10,
+      "C": 10,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "韦布望远镜升空并以红外视角观察早期宇宙。",
+    "narration": "人类看见了更古老的光。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "agents-2023",
+    "year": 2023,
+    "dateLabel": "2023 年",
+    "title": "工具调用与智能体",
+    "titleEn": "Tool-using agents",
+    "era": "智能",
+    "category": "系统",
+    "impact": 300,
+    "dimensions": {
+      "E": 6,
+      "I": 9,
+      "C": 10,
+      "A": 9
+    },
+    "contribution": {
+      "human": 0.32,
+      "ai": 0.68
+    },
+    "summary": "模型学会调用外部工具与 API，从“回答问题”走向“完成任务”。",
+    "narration": "它不再只说话，它开始伸手。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AI_agent"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "gpt-4",
+    "year": 2023,
+    "dateLabel": "2023 年 3 月",
+    "title": "GPT-4 与多模态",
+    "titleEn": "GPT-4",
+    "era": "智能",
+    "category": "算法",
+    "impact": 340,
+    "dimensions": {
+      "E": 7,
+      "I": 10,
+      "C": 10,
+      "A": 9
+    },
+    "contribution": {
+      "human": 0.3,
+      "ai": 0.7
+    },
+    "summary": "模型能处理图像与更长文本，在多项专业考试中超过人类平均水平。",
+    "narration": "它开始读图、考试，并开始替人写下一行行代码。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/GPT-4",
+      "https://arxiv.org/abs/2303.08774"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "pulsar-timing-array-gravitational-waves-2023",
+    "year": 2023,
+    "dateLabel": "2023 年",
+    "title": "引力波背景搜寻",
+    "titleEn": "Pulsar timing array gravitational waves",
+    "era": "智能",
+    "category": "物理",
+    "impact": 8,
+    "dimensions": {
+      "E": 6,
+      "I": 9,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "脉冲星计时阵列报告低频引力波背景的证据。",
+    "narration": "整个宇宙的低频嗡鸣，被听见了。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pulsar_timing_array"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "alphafold3",
+    "year": 2024,
+    "dateLabel": "2024 年",
+    "title": "AlphaFold 3",
+    "titleEn": "AlphaFold 3",
+    "era": "智能",
+    "category": "生命",
+    "impact": 240,
+    "dimensions": {
+      "E": 5,
+      "I": 10,
+      "C": 10,
+      "A": 8
+    },
+    "contribution": {
+      "human": 0.4,
+      "ai": 0.6
+    },
+    "summary": "结构预测扩展到蛋白、核酸与配子的相互作用，AI 进入药物发现的核心环节。",
+    "narration": "机器开始理解生命如何彼此靠近。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AlphaFold"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "reasoning-models",
+    "year": 2024,
+    "dateLabel": "2024 年 9 月",
+    "title": "推理模型",
+    "titleEn": "Reasoning models (o1)",
+    "era": "智能",
+    "category": "算法",
+    "impact": 360,
+    "dimensions": {
+      "E": 8,
+      "I": 10,
+      "C": 10,
+      "A": 9
+    },
+    "contribution": {
+      "human": 0.25,
+      "ai": 0.75
+    },
+    "summary": "强化学习与思维链让模型在回答前进行长程推理，测试时计算成为新 scaling 轴。",
+    "narration": "它学会了在开口之前，先想很久。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/OpenAI_o1"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "long-horizon-agents",
+    "year": 2025,
+    "dateLabel": "2025 年",
+    "title": "长程自主智能体",
+    "titleEn": "Long-horizon agents",
+    "era": "智能",
+    "category": "系统",
+    "impact": 420,
+    "dimensions": {
+      "E": 8,
+      "I": 10,
+      "C": 10,
+      "A": 10
+    },
+    "contribution": {
+      "human": 0.15,
+      "ai": 0.85
+    },
+    "summary": "智能体可以连续工作数小时、操作计算机并交付完整工程任务。",
+    "narration": "它不再是工具，它是被委派的任务。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AI_agent"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "open-reasoning-2025",
+    "year": 2025,
+    "dateLabel": "2025 年",
+    "title": "开源推理模型爆发",
+    "titleEn": "Open reasoning models",
+    "era": "智能",
+    "category": "算法",
+    "impact": 400,
+    "dimensions": {
+      "E": 8,
+      "I": 10,
+      "C": 10,
+      "A": 9
+    },
+    "contribution": {
+      "human": 0.2,
+      "ai": 0.8
+    },
+    "summary": "高质量推理模型以开放权重扩散，能力不再被少数机构独占。",
+    "narration": "火种被复制，已经无法收回。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DeepSeek"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "limits-of-serial-cloning-202625",
+    "year": 2026.25,
+    "dateLabel": "2026 年 3 月",
+    "title": "克隆重复实验揭示极限",
+    "titleEn": "Limits of serial cloning",
+    "era": "智能",
+    "category": "生命",
+    "impact": 7,
+    "dimensions": {
+      "E": 3,
+      "I": 8,
+      "C": 8,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "日本 20 年研究显示小鼠连续克隆无法超过 58 代，表观遗传损伤会累积。",
+    "narration": "复制生命，也有无法绕过的上限。",
+    "sources": [
+      "https://www.nature.com/articles/s41467-026-69765-7"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "artemis-ii-20263",
+    "year": 2026.3,
+    "dateLabel": "2026 年 4 月",
+    "title": "Artemis II 载人绕月",
+    "titleEn": "Artemis II",
+    "era": "智能",
+    "category": "航天",
+    "impact": 10,
+    "dimensions": {
+      "E": 8,
+      "I": 9,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "NASA 发射阿耳忒弥斯 2 号，四名宇航员完成自 1972 年以来首次载人绕月飞行。",
+    "narration": "人类重返月球轨道。",
+    "sources": [
+      "https://www.nasa.gov/mission/artemis-ii/"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "daraxonrasib-phase-3-202642",
+    "year": 2026.42,
+    "dateLabel": "2026 年 5 月",
+    "title": "胰腺癌靶向药三期结果",
+    "titleEn": "Daraxonrasib phase 3",
+    "era": "智能",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "RAS 抑制剂 daraxonrasib 三期试验将转移性胰腺癌中位生存期从 6.6 个月提高到 13.2 个月。",
+    "narration": "最难治的癌症之一，第一次被显著拖住。",
+    "sources": [
+      "https://www.nejm.org/doi/full/10.1056/NEJMoa2605555"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "base-editing-human-embryos-202644",
+    "year": 2026.44,
+    "dateLabel": "2026 年 6 月",
+    "title": "人类胚胎碱基编辑",
+    "titleEn": "Base editing human embryos",
+    "era": "智能",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "哥伦比亚大学团队首次用碱基编辑在人类早期胚胎实现精确单碱基改写，未出现大片段染色体异常。",
+    "narration": "改写人类胚胎，第一次做到只改一个字母。",
+    "sources": [
+      "https://www.nature.com/articles/d41586-026-01827-8"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "computer-designed-vaccine-trial-202645",
+    "year": 2026.45,
+    "dateLabel": "2026 年 6 月",
+    "title": "计算机设计广谱疫苗首次人体试验",
+    "titleEn": "Computer-designed vaccine trial",
+    "era": "智能",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 9,
+      "A": 3
+    },
+    "contribution": {
+      "human": 0.8,
+      "ai": 0.2
+    },
+    "summary": "剑桥与 DIOSynVax 报告完全由计算机模拟设计的泛沙贝冠状病毒疫苗一期临床结果安全有效。",
+    "narration": "疫苗的抗原，第一次由算法设计。",
+    "sources": [
+      "https://www.cam.ac.uk/research/news/new-universal-vaccine-technology-could-protect-us-from-future-virus-outbreaks"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "spudcells-20265",
+    "year": 2026.5,
+    "dateLabel": "2026 年 7 月",
+    "title": "人工细胞样系统 SpudCells",
+    "titleEn": "SpudCells",
+    "era": "智能",
+    "category": "生命",
+    "impact": 10,
+    "dimensions": {
+      "E": 3,
+      "I": 10,
+      "C": 10,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "明尼苏达大学用非生命成分组装出可复制 DNA、生长并分裂的人工细胞样系统。",
+    "narration": "合成生命，又向前跨了一步。",
+    "sources": [
+      "https://www.theguardian.com/science/2026/jul/01/synthetic-life-lab-made-dna-spudcells-scientists"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "gpnmb-car-t-glioblastoma-202651",
+    "year": 2026.51,
+    "dateLabel": "2026 年 7 月",
+    "title": "胶质母细胞瘤双靶点 CAR-T",
+    "titleEn": "GPNMB CAR-T glioblastoma",
+    "era": "智能",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 2,
+      "I": 9,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "《Nature》研究报告 GPNMB 靶向 CAR-T 同时清除胶质母细胞瘤细胞与肿瘤相关巨噬细胞。",
+    "narration": "最凶的脑瘤，被找到了双重靶点。",
+    "sources": [
+      "https://www.nature.com/articles/s41586-026-10641-1"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "interstellar-sugar-erythrulose-202653",
+    "year": 2026.53,
+    "dateLabel": "2026 年 7 月",
+    "title": "星际空间首次发现真正糖分子",
+    "titleEn": "Interstellar sugar erythrulose",
+    "era": "智能",
+    "category": "航天",
+    "impact": 9,
+    "dimensions": {
+      "E": 4,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "天文学者在银河系中心分子云中探测到四碳糖赤藓酮糖，为生命前体化学提供证据。",
+    "narration": "生命所需的糖，在星际空间里被找到。",
+    "sources": [
+      "https://www.nature.com/articles/d41586-026-02173-5"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "lhs-1140-b-atmosphere-202654",
+    "year": 2026.54,
+    "dateLabel": "2026 年 7 月",
+    "title": "宜居带岩石行星大气确认",
+    "titleEn": "LHS 1140 b atmosphere",
+    "era": "智能",
+    "category": "航天",
+    "impact": 10,
+    "dimensions": {
+      "E": 5,
+      "I": 10,
+      "C": 10,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "《Science》报告在宜居带超级地球 LHS 1140 b 上探测到逃逸的氦，首次观测确认岩石行星大气。",
+    "narration": "一颗类地行星，被确认有大气。",
+    "sources": [
+      "https://www.science.org/doi/10.1126/science.aea9708"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "dna-perovskite-memristor-202659",
+    "year": 2026.59,
+    "dateLabel": "2026 年 8 月",
+    "title": "DNA-钙钛矿超低压忆阻器",
+    "titleEn": "DNA perovskite memristor",
+    "era": "智能",
+    "category": "材料",
+    "impact": 8,
+    "dimensions": {
+      "E": 6,
+      "I": 9,
+      "C": 9,
+      "A": 4
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "宾州州立团队把合成 DNA 与钙钛矿结合，在低于 0.1 伏下实现阻变存储。",
+    "narration": "用 DNA 做存储，功耗降低两个数量级。",
+    "sources": [
+      "https://www.sciencedaily.com/releases/2026/08/260816044853.htm"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "ai-assisted-brain-surgery-202663",
+    "year": 2026.63,
+    "dateLabel": "2026 年 8 月",
+    "title": "AI 辅助脑外科手术",
+    "titleEn": "AI-assisted brain surgery",
+    "era": "智能",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 9,
+      "A": 6
+    },
+    "contribution": {
+      "human": 0.3,
+      "ai": 0.7
+    },
+    "summary": "伦敦神经外科医生完成首例 AI 辅助脑肿瘤切除手术。",
+    "narration": "手术刀第一次有了算法导航。",
+    "sources": [
+      "https://www.ucl.ac.uk/news/2026/aug/first-patient-live-ai-assisted-sight-saving-brain-surgery"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "first-mrna-flu-vaccine-202664",
+    "year": 2026.64,
+    "dateLabel": "2026 年 8 月",
+    "title": "首支 mRNA 流感疫苗获批",
+    "titleEn": "First mRNA flu vaccine",
+    "era": "智能",
+    "category": "生命",
+    "impact": 9,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "FDA 批准 Moderna 的 mFlusiva，首个获批的 mRNA 流感疫苗。",
+    "narration": "可编程疫苗平台，扩展到流感。",
+    "sources": [
+      "https://www.fda.gov/vaccines-blood-biologics/vaccines/mflusiva"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "star-s301-near-sagittarius-a-202666",
+    "year": 2026.66,
+    "dateLabel": "2026 年 8 月",
+    "title": "银心附近最快恒星 S301",
+    "titleEn": "Star S301 near Sagittarius A*",
+    "era": "智能",
+    "category": "航天",
+    "impact": 8,
+    "dimensions": {
+      "E": 5,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "天文学者发现距人马座 A* 最近、速度达光速 8.5% 的恒星，可用于测量黑洞自旋。",
+    "narration": "一颗恒星，成了黑洞自旋的探针。",
+    "sources": [
+      "https://www.nature.com/articles/s41586-026-10894-w"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "nancy-grace-roman-space-telescope-202667",
+    "year": 2026.67,
+    "dateLabel": "2026 年 8 月",
+    "title": "罗曼空间望远镜发射",
+    "titleEn": "Nancy Grace Roman Space Telescope",
+    "era": "智能",
+    "category": "航天",
+    "impact": 11,
+    "dimensions": {
+      "E": 8,
+      "I": 10,
+      "C": 10,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "NASA 发射罗曼空间望远镜，视场至少为哈勃的 100 倍，用于暗能量与系外行星研究。",
+    "narration": "宇宙巡天，进入大规模时代。",
+    "sources": [
+      "https://science.nasa.gov/mission/roman-space-telescope/"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "gpt-6-astra-202668",
+    "year": 2026.68,
+    "dateLabel": "2026 年 9 月",
+    "title": "GPT-6 Astra 发布",
+    "titleEn": "GPT-6 Astra",
+    "era": "智能",
+    "category": "算法",
+    "impact": 11,
+    "dimensions": {
+      "E": 7,
+      "I": 10,
+      "C": 10,
+      "A": 9
+    },
+    "contribution": {
+      "human": 0.1,
+      "ai": 0.9
+    },
+    "summary": "OpenAI 开始限量推出 GPT-6 Astra，在编程、计算机操作与科研任务上大幅提升。",
+    "narration": "模型开始真正承担科研工作。",
+    "sources": [
+      "https://openai.com/index/gpt-6-astra/"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "pig-kidney-xenotransplant-202669",
+    "year": 2026.69,
+    "dateLabel": "2026 年 9 月",
+    "title": "猪肾异种移植桥接 271 天",
+    "titleEn": "Pig kidney xenotransplant",
+    "era": "智能",
+    "category": "生命",
+    "impact": 10,
+    "dimensions": {
+      "E": 3,
+      "I": 10,
+      "C": 10,
+      "A": 3
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "《柳叶刀》报告基因改造猪肾在活体人体中工作 271 天，首次成功作为人肾移植桥接。",
+    "narration": "一个猪肾，替人撑了九个月。",
+    "sources": [
+      "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01295-X/fulltext"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "navier-stokes-proof-proposal-20267",
+    "year": 2026.7,
+    "dateLabel": "2026 年 9 月",
+    "title": "Navier–Stokes 问题证明提案",
+    "titleEn": "Navier–Stokes proof proposal",
+    "era": "智能",
+    "category": "信息",
+    "impact": 18,
+    "dimensions": {
+      "E": 6,
+      "I": 10,
+      "C": 10,
+      "A": 9
+    },
+    "contribution": {
+      "human": 0.3,
+      "ai": 0.7
+    },
+    "summary": "OpenAI 宣布其 AI 系统给出千禧年难题 Navier–Stokes 存在性与光滑性的证明提案，Clay 研究所表示问题似已解决，评估仍在进行。",
+    "narration": "流体方程的奇点之谜，第一次被正面攻下。",
+    "sources": [
+      "https://www.claymath.org/news/navier-stokes-announcement/"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "two-neural-progenitor-lineages-202672",
+    "year": 2026.72,
+    "dateLabel": "2026 年 9 月",
+    "title": "脑发育双谱系模型",
+    "titleEn": "Two neural progenitor lineages",
+    "era": "智能",
+    "category": "生命",
+    "impact": 8,
+    "dimensions": {
+      "E": 3,
+      "I": 9,
+      "C": 9,
+      "A": 1
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "《Nature Neuroscience》研究显示前脑与中脑来自与后脑不同的祖细胞谱系，改写脑发育模型。",
+    "narration": "大脑不是一套系统，而是两套。",
+    "sources": [
+      "https://www.nature.com/articles/s41593-026-02433-7"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "magic-state-cultivation-on-willow-202678",
+    "year": 2026.78,
+    "dateLabel": "2026 年 10 月",
+    "title": "Willow 量子处理器魔态制备",
+    "titleEn": "Magic state cultivation on Willow",
+    "era": "智能",
+    "category": "计算",
+    "impact": 10,
+    "dimensions": {
+      "E": 7,
+      "I": 10,
+      "C": 10,
+      "A": 6
+    },
+    "contribution": {
+      "human": 0.7,
+      "ai": 0.3
+    },
+    "summary": "Google Quantum AI 在 Willow 处理器上实现魔态制备，错误率降低 40 倍，保真度达 99.99%。",
+    "narration": "容错量子计算，又近了一步。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_in_science"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "one-positron-quantum-cyclotron-202681",
+    "year": 2026.81,
+    "dateLabel": "2026 年 10 月",
+    "title": "单正电子量子回旋加速器",
+    "titleEn": "One-positron quantum cyclotron",
+    "era": "智能",
+    "category": "物理",
+    "impact": 9,
+    "dimensions": {
+      "E": 6,
+      "I": 9,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "西北大学团队首次长时间囚禁单个正电子并控制其量子态，可用于 CPT 对称性检验。",
+    "narration": "一个反物质粒子，被单独关了几个月。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_in_science"
+    ],
+    "confidence": "medium",
+    "speculative": false
+  },
+  {
+    "id": "mrna-heart-regeneration-202684",
+    "year": 2026.84,
+    "dateLabel": "2026 年 11 月",
+    "title": "心肌细胞再生 mRNA 疗法",
+    "titleEn": "mRNA heart regeneration",
+    "era": "智能",
+    "category": "生命",
+    "impact": 10,
+    "dimensions": {
+      "E": 3,
+      "I": 10,
+      "C": 10,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "剑桥团队证明实验性 mRNA 疗法可刺激成年心肌细胞分裂并改善心梗后心功能。",
+    "narration": "心脏第一次被诱导自我修复。",
+    "sources": [
+      "https://www.cam.ac.uk/"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "voyager-1-one-light-day-202686",
+    "year": 2026.86,
+    "dateLabel": "2026 年 11 月",
+    "title": "旅行者 1 号抵达一光日",
+    "titleEn": "Voyager 1 one light-day",
+    "era": "智能",
+    "category": "航天",
+    "impact": 7,
+    "dimensions": {
+      "E": 7,
+      "I": 8,
+      "C": 8,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "旅行者 1 号成为首个距地球一光日的人造物体，信号单程需 24 小时。",
+    "narration": "人类的使者，走了一天的光。",
+    "sources": [
+      "https://science.nasa.gov/mission/voyager/"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "proof-of-the-riemann-hypothesis-202689",
+    "year": 2026.89,
+    "dateLabel": "2026 年 11 月",
+    "title": "黎曼猜想被证明",
+    "titleEn": "Proof of the Riemann hypothesis",
+    "era": "智能",
+    "category": "信息",
+    "impact": 22,
+    "dimensions": {
+      "E": 5,
+      "I": 10,
+      "C": 10,
+      "A": 9
+    },
+    "contribution": {
+      "human": 0.4,
+      "ai": 0.6
+    },
+    "summary": "数学家 Levent Alpöge 借助 Claude 完成黎曼猜想及狄利克雷 L 函数广义形式的证明，以 Lean 形式化并于 11 月 21 日获 Lean FRO 与 Mathlib 社区认证。",
+    "narration": "素数分布的秘密，被人类与机器共同解开。",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis"
+    ],
+    "confidence": "high",
+    "speculative": false
+  },
+  {
+    "id": "gaia-dr4-202692",
+    "year": 2026.92,
+    "dateLabel": "2026 年 12 月",
+    "title": "盖亚第四次数据发布",
+    "titleEn": "Gaia DR4",
+    "era": "智能",
+    "category": "航天",
+    "impact": 9,
+    "dimensions": {
+      "E": 5,
+      "I": 10,
+      "C": 9,
+      "A": 2
+    },
+    "contribution": {
+      "human": 1,
+      "ai": 0
+    },
+    "summary": "ESA 发布盖亚第四次数据，包含 28 亿天体的 1.5 万亿次观测与约 9600 个系外行星候选。",
+    "narration": "银河系被数出了二十八亿个名字。",
+    "sources": [
+      "https://www.esa.int/Science_Exploration/Space_Science/Gaia"
+    ],
+    "confidence": "high",
+    "speculative": false
+  }
+]
