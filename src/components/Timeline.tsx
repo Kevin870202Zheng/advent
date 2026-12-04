@@ -11,7 +11,7 @@ import {
 import type { CandidatePoint } from "@/lib/timeline";
 import type { ColorMode, TimeMode } from "./ControlBar";
 import { useLang, useT } from "./i18n-context";
-import { localizeYear } from "@/lib/i18n";
+import { localizeCandidate, localizeEvent, localizeYear } from "@/lib/i18n";
 
 const W = 1280;
 const H = 680;
@@ -272,13 +272,14 @@ export default function Timeline({
             const color = contributionColor(e.contribution.ai);
             const r = Number((2.4 + Math.min(4.2, Math.log10(e.impact + 1) * 1.7)).toFixed(2));
             const active = hoveredId === e.id || selectedId === e.id || cursorId === e.id;
+            const text = localizeEvent(e, lang);
             return (
               <g
                 key={e.id}
                 className="node-hit"
                 tabIndex={0}
                 role="button"
-                aria-label={`${e.dateLabel} ${e.title}，人类贡献 ${(e.contribution.human * 100).toFixed(0)}%，AI 贡献 ${(e.contribution.ai * 100).toFixed(0)}%`}
+                aria-label={`${text.dateLabel} ${text.title} · ${t("meter.human")} ${(e.contribution.human * 100).toFixed(0)}% · AI ${(e.contribution.ai * 100).toFixed(0)}%`}
                 onMouseEnter={() => onHover(e.id)}
                 onMouseLeave={() => onHover(null)}
                 onFocus={() => onHover(e.id)}
@@ -297,7 +298,7 @@ export default function Timeline({
                     textAnchor={x > W - 210 ? "end" : "start"}
                     fill={active ? color : undefined}
                   >
-                    {lang === "zh" ? e.title : e.titleEn || e.title}
+                    {text.title}
                   </text>
                 )}
               </g>
@@ -309,13 +310,14 @@ export default function Timeline({
             const x = xOf(p.year);
             const y = yOf(p.techPoints);
             const active = selectedCandidateId === p.id;
+            const text = localizeCandidate(p.candidate, lang);
             return (
               <g
                 key={`pending-${p.id}`}
                 className="pending-node"
                 tabIndex={0}
                 role="button"
-                aria-label={`待认领候选 ${p.candidate.title}，AI 信号 ${p.candidate.significance}`}
+                aria-label={`${t("candidate.claim")} ${text.title} · ${t("candidate.signal")} ${p.candidate.significance}`}
                 onClick={() => onSelectCandidate(p.id)}
                 onKeyDown={(ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); onSelectCandidate(p.id); } }}
               >
@@ -324,7 +326,7 @@ export default function Timeline({
                 <circle cx={x} cy={y} r={active ? 6 : 5} fill="rgba(5,7,13,0.85)" stroke="var(--warm)" strokeWidth="1.6" strokeDasharray="2 2" />
                 <circle cx={x} cy={y} r="1.8" fill="var(--warm)" />
                 {(active || pendingVisible.length <= 4) && (
-                  <text className="pending-label" x={x + 11} y={y - 10}>{t("header.pending")} · {(lang === "zh" ? p.candidate.title : p.candidate.titleEn || p.candidate.title).slice(0, 14)}</text>
+                  <text className="pending-label" x={x + 11} y={y - 10}>{t("header.pending")} · {text.title.slice(0, 14)}</text>
                 )}
               </g>
             );

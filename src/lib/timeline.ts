@@ -3,6 +3,11 @@ import type { Candidate, Era, TechEvent } from "./types";
 export const NOW_YEAR = 2026;
 export const MIN_YEAR = -2_600_000;
 
+/** CSS 百分比统一按浏览器 CSSOM 的 6 位有效数字输出，避免 SSR 长小数在 hydration 时被规范化而报错 */
+export function cssPercent(value: number): string {
+  return `${Number(value.toPrecision(6))}%`;
+}
+
 /** 以北京时间（Asia/Shanghai）为准的当前年份小数，例如 2026.925 */
 export function beijingYearFraction(date: Date = new Date()): number {
   const parts = new Intl.DateTimeFormat("en-US", {

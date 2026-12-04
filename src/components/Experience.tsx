@@ -12,8 +12,9 @@ import RangeBrush from "./RangeBrush";
 import FrontierBar from "./FrontierBar";
 import ContributionMeter from "./ContributionMeter";
 import { useLang, useT } from "./i18n-context";
-import { localizeDateLabel } from "@/lib/i18n";
+import { AI_OPS_PERCENT, localizeEvent } from "@/lib/i18n";
 import LanguageSwitcher from "./LanguageSwitcher";
+import SoundToggle from "./SoundToggle";
 
 export default function Experience({
   events,
@@ -58,6 +59,7 @@ export default function Experience({
     const id = hoveredId || cursorId || selectedId;
     return events.find((e) => e.id === id) ?? published[published.length - 1];
   }, [events, published, hoveredId, cursorId, selectedId]);
+  const activeText = active ? localizeEvent(active, lang) : null;
 
   const range =
     rangeKey === "custom" && customRange
@@ -107,12 +109,15 @@ export default function Experience({
     <div className="app">
       <header className="topbar">
         <a className="brand" href="#timeline">
-          <span className="brand-cn">降临</span>
           <span className="brand-en">THE ADVENT</span>
         </a>
         <div className="topbar-right">
           <span className="boot-readout">BOOT LOADER · <b>{progress}%</b></span>
           <span className="nav-link" style={{ color: "#ffd27a" }}>{pendingList.length} · {t("header.pending")}</span>
+          <SoundToggle />
+          <a className="ops-badge" href="/docs#ops" title={t("ops.desc")}>
+            <b>{AI_OPS_PERCENT}%</b> {t("ops.badge")}
+          </a>
           <a className="nav-link" href="/docs">{t("nav.docs")}</a>
           <LanguageSwitcher />
         </div>
@@ -165,10 +170,10 @@ export default function Experience({
 
         {active && (
           <div className="narration-strip">
-            <span className="narration-tag">{t("narration.current")} · {localizeDateLabel(active.dateLabel, lang)}</span>
-            <span className="narration-text">「{active.narration}」</span>
+            <span className="narration-tag">{t("narration.current")} · {activeText?.dateLabel ?? active.dateLabel}</span>
+            <span className="narration-text">「{activeText?.narration ?? active.narration}」</span>
             <span className="narration-meta">
-              {active.title} · {formatPoints(active.techPoints ?? 0)} {t("narration.points")} ·
+              {activeText?.title ?? active.title} · {formatPoints(active.techPoints ?? 0)} {t("narration.points")} ·
               AI {(active.contribution.ai * 100).toFixed(0)}%
             </span>
           </div>

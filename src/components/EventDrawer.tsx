@@ -7,7 +7,7 @@ import type { EventComment, TechEvent } from "@/lib/types";
 import { COLD, WARM, contributionColor, formatPoints } from "@/lib/timeline";
 import { getVisitorId } from "@/lib/client-id";
 import { useLang, useT } from "./i18n-context";
-import { DIMENSION_LABELS, localizeDateLabel } from "@/lib/i18n";
+import { DIMENSION_LABELS, localizeEvent } from "@/lib/i18n";
 
 interface Props {
   event: TechEvent | null;
@@ -23,6 +23,7 @@ export default function EventDrawer({ event, onClose }: Props) {
   const [text, setText] = useState("");
   const [source, setSource] = useState("");
   const [sending, setSending] = useState(false);
+  const localized = event ? localizeEvent(event, lang) : null;
 
   useEffect(() => {
     if (!event) return;
@@ -89,19 +90,25 @@ export default function EventDrawer({ event, onClose }: Props) {
             className="drawer"
             initial={{ x: "100%" }} animate={{ x: 0 }} exit={{ x: "100%" }}
             transition={{ type: "spring", damping: 28, stiffness: 240 }}
-            role="dialog" aria-modal="true" aria-label={event.title}
+            role="dialog" aria-modal="true" aria-label={localized?.title ?? event.title}
           >
             <button className="drawer-close" onClick={onClose} aria-label={t("common.close")}><X size={15} /></button>
-            <div className="drawer-era">{event.era}</div>
-            <div className="drawer-year">{localizeDateLabel(event.dateLabel, lang)} ·  {formatPoints(event.techPoints ?? 0)} {t("drawer.points")}</div>
-            <h2 className="drawer-title">{lang === "zh" ? event.title : event.titleEn || event.title}</h2>
-            <div className="drawer-title-en">{event.titleEn}</div>
+            <div className="drawer-era">{t(`era.${event.era}`)}</div>
+            <div className="drawer-year">{localized?.dateLabel ?? event.dateLabel} ·  {formatPoints(event.techPoints ?? 0)} {t("drawer.points")}</div>
+            <h2 className="drawer-title">{localized?.title ?? event.title}</h2>
+            <div className="drawer-title-en">{lang === "zh" ? event.titleEn : `${t("drawer.original")}: ${event.title}`}</div>
             <span className="drawer-tag">{t(`category.${event.category}`)}</span>
             <span className="drawer-tag">{t("drawer.confidence")} {t(`confidence.${event.confidence}`)}</span>
 
-            <p className="drawer-summary">{event.summary}</p>
-            {lang !== "zh" && <p className="drawer-original">{t("drawer.original")}</p>}
-            <blockquote className="drawer-quote">「{event.narration}」</blockquote>
+            <p className="drawer-summary">{localized?.summary ?? event.summary}</p>
+            <blockquote className="drawer-quote">「{localized?.narration ?? event.narration}」</blockquote>
+            {lang !== "zh" && (
+              <details className="drawer-original">
+                <summary>{t("drawer.original")}</summary>
+                <p className="drawer-summary">{event.summary}</p>
+                <blockquote className="drawer-quote">「{event.narration}」</blockquote>
+              </details>
+            )}
 
             <div className="drawer-block-title">{t("drawer.contribution")}</div>
             <div className="contrib-row">
@@ -172,7 +179,7 @@ export default function EventDrawer({ event, onClose }: Props) {
               {comments.length === 0 && <div className="empty">{t("drawer.empty")}</div>}
               {comments.map((c) => (
                 <div className="drawer-comment" key={c.id}>
-                  <div className="comment-meta">{c.author} · {new Date(c.createdAt).toLocaleString("zh-CN")}</div>
+                  <div className="comment-meta">{c.author} · {new Date(c.createdAt).toLocaleString(lang === "zh" ? "zh-CN" : lang === "ja" ? "ja-JP" : "en-US")}</div>
                   <div className="comment-text">{c.text}</div>
                   {c.source && (
                     <a className="comment-source" href={c.source} target="_blank" rel="noreferrer">{c.source} ↗</a>

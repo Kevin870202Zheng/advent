@@ -2,9 +2,13 @@
 
 视觉语言：白底、黑字、胶囊控件、克制留白，参照前沿智能实验室的设计风格；站点风格随该领域引领者持续更新。首页顶部置顶「最新确认节点」与「前沿实验室」两栏内容。
 
-多语言：中文 / English / 日本語。首次访问按浏览器 `Accept-Language` 自动匹配并写入 `sd-lang` cookie；顶部 ZH/EN/JA 可手动切换。事件标题在英文/日文界面显示其英文原名，正文保留中文原文。
+多语言：中文 / English / 日本語 / 한국어 / Español / Français / Deutsch / Português / Русский，共 9 种。首次访问按浏览器 `Accept-Language` 自动匹配并写入 `sd-lang` cookie；顶部语言下拉框可手动切换。事件的标题、摘要、旁白与日期在各语言下分别显示对应文本；非中文界面可在详情抽屉展开「原始中文记录」核对原文。新收录的事件/候选运行 `npm run translate` 补齐默认译文，`scripts/translate-ui.mjs` 可为新增语言生成界面与文档文案。
 
 一条从石器到现在的科技事件曲线。横轴时间、纵轴科技点；每个节点是一次已发生的科技突破，并标注人类与 AI 的贡献。曲线从暖色（人类点火）过渡到冷色（硅基自燃），右端标记"现在"。不收录未来预测。
+
+页头常驻「AI 运营 70%」角标：运营流程共 10 步，其中 7 步（发现抓取、去重、预排序、LLM 评分、翻译、候选草稿、校验）由 AI 自动完成；最终收录、来源核查与编辑原则由人决定。文档中列出完整明细与口径。
+
+页头还有背景咏唱开关，默认关闭，点一下开启并记住选择；音频元素放在根布局，切页不中断。音频为《Veni Sancte Spiritus》格里高利圣咏（公有领域，来自 Wikimedia Commons），已转为 `public/chant.mp3`。
 
 ## 快速开始
 
@@ -20,8 +24,28 @@ npm run build        # 生产构建
 npm run start        # 运行生产构建
 npm run validate     # 校验事件数据
 npm run ingest       # 手动抓取一次互联网突破
+npm run translate    # 补齐 events.json / candidates 的英日文正文
 npm run typecheck    # 类型检查
 ```
+
+### 事件内容的多语言数据
+
+`data/events.json` 中每条事件保留中文原文（`title` / `summary` / `narration`），并在 `i18n.en` / `i18n.ja` 中保存对应译文：
+
+```json
+{
+  "title": "奥杜威石器",
+  "titleEn": "Oldowan stone tools",
+  "summary": "…中文原文…",
+  "narration": "…",
+  "i18n": {
+    "en": { "title": "Oldowan stone tools", "summary": "…", "narration": "…" },
+    "ja": { "title": "オルドワン石器", "summary": "…", "narration": "…" }
+  }
+}
+```
+
+`npm run translate` 会跳过已有译文、只补缺失字段，可反复运行；可选 `--force` 重译全部，`--limit N` 只处理前 N 条。翻译走免费的 Google Translate 公共端点，无需 API key；如需人工润色，直接改 `i18n` 字段即可，下次运行不会覆盖。纪元、类别、维度等标签仍在 `src/lib/i18n.ts` 的 `ui` 字典中维护。
 
 ## 时间轴视图
 
@@ -91,6 +115,24 @@ Vercel Cron 可另设 `CRON_SECRET`（两者任一均可）。
 - `data/events.json` 与候选文件是**本地 JSON 文件**。在本地或持久化 Node 服务器上运行，审核写入会持久保存。
 - 部署到 Vercel 等无持久化文件系统平台时，运行时写入不会保留。正式上线请把 `src/lib/data.ts` 的读写替换为托管数据库（Supabase / Postgres 等），或改为通过 GitHub API 提交 `data/events.json`。该替换不影响前端与流水线逻辑。
 - 首页使用 ISR（`revalidate = 1800`），审核页为动态渲染。
+
+## 线上部署
+
+当前线上地址：https://adventcurve.com
+
+- 域名在 Cloudflare Registrar 注册，DNS 的 `@` / `www` 均 A 记录指向 `43.160.223.196`，代理开启；SSL 模式 Full，源站安装 Cloudflare Origin CA 证书（15 年）。
+- 服务器为腾讯云轻量应用服务器 Ubuntu 24.04。站点独立部署在 `/home/ubuntu/advent/standalone`，使用 Next.js standalone 输出， systemd 服务名 `advent`，监听 `127.0.0.1:3000`（对外由 nginx `/etc/nginx/sites-available/advent` 反代）。服务器上的其他项目未改动。
+- 更新流程：本地 `npm run build` 后，同步 `.next/standalone/` 到服务器同名目录，再同步 `.next/static/` 到 `standalone/.next/static/`，最后 `sudo systemctl restart advent`。
+- 部署用 SSH 私钥在部署机 `~/.ssh/advent_deploy`，公钥已加入服务器 `ubuntu` 用户的 `authorized_keys`。
+- LLM 评分走内网千问模型：本机 macOS LaunchAgent `com.advent.qwen-tunnel` 建立反向 SSH 隧道，把服务器 `127.0.0.1:38081` 转发到本机局域网 `192.168.80.81:3001`。服务器 `/etc/advent.env`（仅 root 可读）配置 `LLM_BASE_URL=http://127.0.0.1:38081/v1`、`LLM_MODEL=qwen3.8-flash-next-nvfp4`、`LLM_API_KEY`、`ADMIN_TOKEN`。本机离线时隧道断开，抓取会自动回退到启发式评分，不影响站点浏览。
+
+### 自动运营 agent（草稿模式）
+
+- 独立系统用户 `advent-agent`，工作区 `/srv/advent-agent`，与站点通过 `advent-data` 组共享 `data/`；该用户无法访问服务器上的其他项目。
+- systemd timer `advent-agent.timer` 每天 02:10 运行 `advent-agent.service`：抓取 → LLM 评分 → 去重 → 候选草稿 → `translate-events.mjs --llm` 用同一个免费模型补英日文 → 校验。
+- **只生成候选，不自动写入 `events.json`**；收录仍由 `/review` 社区共识（≥3 可信票、同意率 ≥70%）决定。维护者操作只在服务器端通过 `ADMIN_TOKEN` 调用接口，公开页面不再提供 token 输入框或管理按钮。
+- 运行日志：`/srv/advent-agent/logs/agent.log`；查看：`sudo tail -f /srv/advent-agent/logs/agent.log`。
+- 手动跑一次：`sudo systemctl start advent-agent.service`。
 
 ## 数据编纂依据
 

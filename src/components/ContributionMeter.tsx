@@ -2,7 +2,7 @@
 
 import { useMemo } from "react";
 import type { TechEvent } from "@/lib/types";
-import { formatPoints } from "@/lib/timeline";
+import { cssPercent, formatPoints } from "@/lib/timeline";
 import { useT } from "./i18n-context";
 
 export default function ContributionMeter({
@@ -49,8 +49,8 @@ export default function ContributionMeter({
           <span>{t("meter.human")}</span>
         </div>
         <div className="contrib-bar" aria-label={`${t("meter.human")} ${h}%, ${t("meter.ai")} ${a}%`}>
-          <i style={{ width: `${stats.humanPct}%` }} />
-          <b style={{ width: `${stats.aiPct}%` }} />
+          <i style={{ width: cssPercent(stats.humanPct) }} />
+          <b style={{ width: cssPercent(stats.aiPct) }} />
         </div>
         <div className="contrib-side cold">
           <strong>{a}%</strong>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SoundProvider } from "@/components/sound-context";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -11,7 +12,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="zh-CN">
       <body>
         <div className="site-grid" aria-hidden="true" />
-        {children}
+        <SoundProvider>{children}</SoundProvider>
       </body>
     </html>
   );

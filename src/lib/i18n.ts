@@ -1,7 +1,14 @@
-export type Lang = "zh" | "en" | "ja";
+import type { Candidate, TechEvent } from "./types";
 
-export const LANGS: Lang[] = ["zh", "en", "ja"];
-export const LANG_LABELS: Record<Lang, string> = { zh: "中文", en: "English", ja: "日本語" };
+import { docsI18nExtra, uiExtra } from "./i18n-extra";
+
+export type Lang = "zh" | "en" | "ja" | "ko" | "es" | "fr" | "de" | "pt" | "ru";
+
+export const LANGS: Lang[] = ["zh", "en", "ja", "ko", "es", "fr", "de", "pt", "ru"];
+export const LANG_LABELS: Record<Lang, string> = {
+  zh: "中文", en: "English", ja: "日本語", ko: "한국어", es: "Español",
+  fr: "Français", de: "Deutsch", pt: "Português", ru: "Русский",
+};
 
 export function isLang(v?: string | null): v is Lang {
   return !!v && (LANGS as string[]).includes(v);
@@ -21,7 +28,25 @@ export function detectLang(header?: string | null): Lang {
 
 type Dict = Record<string, string>;
 
-export const ui: Record<Lang, Dict> = {
+/** 运营流程拆分：AI 自动完成的步骤 vs 必须由人决定的步骤 */
+export const OPS_STEPS: { key: string; owner: "ai" | "human" }[] = [
+  { key: "discovery", owner: "ai" },
+  { key: "dedupe", owner: "ai" },
+  { key: "heuristic", owner: "ai" },
+  { key: "llm", owner: "ai" },
+  { key: "translation", owner: "ai" },
+  { key: "drafting", owner: "ai" },
+  { key: "validation", owner: "ai" },
+  { key: "consensus", owner: "human" },
+  { key: "verification", owner: "human" },
+  { key: "editorial", owner: "human" },
+];
+export const AI_OPS_PERCENT = Math.round(
+  (OPS_STEPS.filter((s) => s.owner === "ai").length / OPS_STEPS.length) * 100,
+);
+
+export const ui: Record<string, Dict> = {
+  // 其余语言由 scripts/translate-ui.mjs 生成到 uiExtra
   zh: {
     "nav.docs": "文档",
     "nav.back": "返回时间轴",
@@ -120,10 +145,6 @@ export const ui: Record<Lang, Dict> = {
     "review.title": "候选突破 · 由访问者裁定",
     "review.desc": "AI 只负责发现与初筛，确认权在访问者手里。做法参照维基百科：来源可核查、意见公开、达成共识后收录。",
     "review.author": "署名（可选）",
-    "review.token": "ADMIN_TOKEN（维护者可选）",
-    "review.ingest": "立即抓取",
-    "review.admin": "维护者直接操作",
-    "review.approve": "直接收录",
     "review.reason": "AI 给出的理由",
     "lang.switch": "语言",
     "controls.custom": "框选区间 ×",
@@ -150,6 +171,22 @@ export const ui: Record<Lang, Dict> = {
     "era.工业": "工业",
     "era.信息": "信息",
     "era.智能": "智能",
+    "ops.badge": "AI 运营",
+    "ops.title": "AI 运营占比",
+    "ops.desc": "以下运营步骤中由 AI 自动完成的比例；最终收录仍由社区共识决定。",
+    "ops.unit": "的流程步骤由 AI 自动完成",
+    "ops.ai": "AI 自动",
+    "ops.human": "人类决定",
+    "ops.step.discovery": "突破发现与抓取",
+    "ops.step.dedupe": "去重与归一化",
+    "ops.step.heuristic": "启发式预排序",
+    "ops.step.llm": "LLM 质量评分",
+    "ops.step.translation": "多语言翻译",
+    "ops.step.drafting": "候选草稿生成",
+    "ops.step.validation": "数据校验与类型检查",
+    "ops.step.consensus": "最终收录（社区共识）",
+    "ops.step.verification": "来源核查与公开质疑",
+    "ops.step.editorial": "编辑原则与叙事模型",
   },
   en: {
     "nav.docs": "Docs",
@@ -249,10 +286,6 @@ export const ui: Record<Lang, Dict> = {
     "review.title": "Candidate breakthroughs · decided by visitors",
     "review.desc": "AI only detects and screens. Visitors decide. Like Wikipedia: verifiable sources, public discussion, consensus before inclusion.",
     "review.author": "Name (optional)",
-    "review.token": "ADMIN_TOKEN (maintainer)",
-    "review.ingest": "Fetch now",
-    "review.admin": "Maintainer actions",
-    "review.approve": "Approve",
     "review.reason": "AI rationale",
     "lang.switch": "Language",
     "controls.custom": "Custom ×",
@@ -279,6 +312,22 @@ export const ui: Record<Lang, Dict> = {
     "era.工业": "Industry",
     "era.信息": "Information",
     "era.智能": "Intelligence",
+    "ops.badge": "AI-run ops",
+    "ops.title": "AI share of operations",
+    "ops.desc": "Share of operating steps handled automatically by AI. Final inclusion still requires community consensus.",
+    "ops.unit": "of operating steps are automated by AI",
+    "ops.ai": "Automated by AI",
+    "ops.human": "Human decision",
+    "ops.step.discovery": "Discovering and fetching breakthroughs",
+    "ops.step.dedupe": "Deduplication and normalization",
+    "ops.step.heuristic": "Heuristic pre-ranking",
+    "ops.step.llm": "LLM quality scoring",
+    "ops.step.translation": "Multilingual translation",
+    "ops.step.drafting": "Drafting candidate entries",
+    "ops.step.validation": "Data and type validation",
+    "ops.step.consensus": "Final inclusion (community consensus)",
+    "ops.step.verification": "Source checking and public scrutiny",
+    "ops.step.editorial": "Editorial principles and narrative model",
   },
   ja: {
     "nav.docs": "ドキュメント",
@@ -378,10 +427,6 @@ export const ui: Record<Lang, Dict> = {
     "review.title": "候補となる突破 · 訪問者が裁定",
     "review.desc": "AI は検知と絞り込みのみ。確認は訪問者が行います。",
     "review.author": "名前（任意）",
-    "review.token": "ADMIN_TOKEN（管理者）",
-    "review.ingest": "今すぐ取得",
-    "review.admin": "管理者操作",
-    "review.approve": "直接収録",
     "review.reason": "AI の理由",
     "lang.switch": "言語",
     "controls.custom": "範囲指定 ×",
@@ -408,28 +453,112 @@ export const ui: Record<Lang, Dict> = {
     "era.工业": "産業",
     "era.信息": "情報",
     "era.智能": "知能",
+    "ops.badge": "AI 運用",
+    "ops.title": "AI による運用比率",
+    "ops.desc": "運用ステップのうち AI が自動実行する割合です。最終的な収録はコミュニティの合意で決まります。",
+    "ops.unit": "の運用ステップを AI が自動実行",
+    "ops.ai": "AI が自動実行",
+    "ops.human": "人間が判断",
+    "ops.step.discovery": "突破口の発見と取得",
+    "ops.step.dedupe": "重複排除と正規化",
+    "ops.step.heuristic": "ヒューリスティックによる予備並べ替え",
+    "ops.step.llm": "LLM による品質評価",
+    "ops.step.translation": "多言語翻訳",
+    "ops.step.drafting": "候補の下書き作成",
+    "ops.step.validation": "データ検証と型チェック",
+    "ops.step.consensus": "最終収録（コミュニティ合意）",
+    "ops.step.verification": "出典確認と公開での検証",
+    "ops.step.editorial": "編集原則と物語モデル",
   },
+  ...(uiExtra as Record<string, Dict>),
 };
 
 export function translate(lang: Lang, key: string): string {
-  return ui[lang][key] ?? ui.zh[key] ?? key;
+  return ui[lang]?.[key] ?? ui.zh[key] ?? key;
 }
 
-const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const MONTHS: Record<Lang, string[]> = {
+  zh: ["1月","2月","3月","4月","5月","6月","7月","8月","9月","10月","11月","12月"],
+  en: ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
+  ja: ["1月","2月","3月","4月","5月","6月","7月","8月","9月","10月","11月","12月"],
+  ko: ["1월","2월","3월","4월","5월","6월","7월","8월","9월","10월","11월","12월"],
+  es: ["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"],
+  fr: ["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."],
+  de: ["Jan.","Feb.","März","Apr.","Mai","Juni","Juli","Aug.","Sep.","Okt.","Nov.","Dez."],
+  pt: ["jan.","fev.","mar.","abr.","mai.","jun.","jul.","ago.","set.","out.","nov.","dez."],
+  ru: ["янв.","фев.","мар.","апр.","мая","июня","июля","авг.","сент.","окт.","нояб.","дек."],
+};
+const MILLION_AGO: Record<Lang, string> = {
+  zh: "", en: "c. {n} million years ago", ja: "約 {n} 万年前",
+  ko: "약 {n}백만 년 전", es: "hace aprox. {n} millones de años",
+  fr: "il y a env. {n} millions d'années", de: "vor ca. {n} Mio. Jahren",
+  pt: "há cerca de {n} milhões de anos", ru: "около {n} млн лет назад",
+};
+const BCE: Record<Lang, string> = {
+  zh: "前{n}年", en: "{n} BCE", ja: "紀元前 {n} 年", ko: "기원전 {n}년",
+  es: "{n} a. C.", fr: "{n} av. J.-C.", de: "{n} v. Chr.", pt: "{n} a.C.", ru: "{n} до н. э.",
+};
+const NOW_TEXT: Record<Lang, string> = {
+  zh: "现在", en: "Now", ja: "現在", ko: "현재", es: "Ahora", fr: "Maintenant",
+  de: "Jetzt", pt: "Agora", ru: "Сейчас",
+};
 
 /** 把数据里的中文日期标签本地化；年份数字与"约"等语义保留 */
 export function localizeDateLabel(label: string, lang: Lang): string {
   if (lang === "zh") return label;
+  const fmt = (tpl: string, n: string) => tpl.replace("{n}", n);
   let m = label.match(/约\s*([\d.]+)\s*万年前/);
-  if (m) return lang === "en" ? `c. ${m[1]} million years ago` : `約 ${m[1]} 万年前`;
+  if (m) return fmt(MILLION_AGO[lang], m[1]);
   m = label.match(/前\s*([\d.]+)\s*年/);
-  if (m) return lang === "en" ? `${m[1]} BCE` : `紀元前 ${m[1]} 年`;
+  if (m) return fmt(BCE[lang], m[1]);
   m = label.match(/(\d{4})\s*年\s*(\d{1,2})\s*月/);
-  if (m) return lang === "en" ? `${MONTHS[Number(m[2]) - 1] || m[2]} ${m[1]}` : `${m[1]} 年 ${m[2]} 月`;
+  if (m) {
+    const y = m[1]; const mo = MONTHS[lang][Number(m[2]) - 1] || m[2];
+    if (lang === "ja") return `${y} 年 ${m[2]} 月`;
+    if (lang === "ko") return `${y}년 ${m[2]}월`;
+    if (lang === "ru") return `${mo} ${y} г.`;
+    return `${mo} ${y}`;
+  }
   m = label.match(/(\d{4})\s*年/);
-  if (m) return lang === "en" ? m[1] : `${m[1]} 年`;
-  if (label === "现在") return lang === "en" ? "Now" : "現在";
+  if (m) {
+    if (lang === "ja") return `${m[1]} 年`;
+    if (lang === "ko") return `${m[1]}년`;
+    if (lang === "ru") return `${m[1]} г.`;
+    return m[1];
+  }
+  if (label === "现在") return NOW_TEXT[lang];
   return label;
+}
+
+export interface LocalizedEventText {
+  title: string;
+  summary: string;
+  narration: string;
+  dateLabel: string;
+}
+
+/** 事件正文本地化：中文为原文，en/ja 优先取 i18n 译文，缺失时回退到英文名/中文原文 */
+export function localizeEvent(event: TechEvent, lang: Lang): LocalizedEventText {
+  const text = lang === "zh" ? undefined : event.i18n?.[lang];
+  return {
+    title: text?.title || (lang === "zh" ? event.title : event.titleEn || event.title),
+    summary: text?.summary || event.summary,
+    narration: text?.narration || event.narration,
+    dateLabel: localizeDateLabel(event.dateLabel, lang),
+  };
+}
+
+/** 候正文案本地化；尚无译文时英文回退到 titleEn，日文回退到英文标题 */
+export function localizeCandidate(candidate: Candidate, lang: Lang): LocalizedEventText {
+  const text = lang === "zh" ? undefined : candidate.i18n?.[lang];
+  return {
+    title: text?.title || (lang === "zh" ? candidate.title : candidate.titleEn || candidate.title),
+    summary: text?.summary || candidate.summary,
+    narration: text?.narration || candidate.reason,
+    dateLabel: new Date(candidate.publishedAt).toLocaleDateString(
+      lang === "zh" ? "zh-CN" : lang === "ja" ? "ja-JP" : "en-US",
+    ),
+  };
 }
 
 /** 坐标轴年份标签本地化 */
@@ -443,17 +572,37 @@ export function localizeYear(year: number, lang: Lang): string {
   }
   if (year < 0) {
     const abs = Math.abs(year);
-    if (lang === "en") return abs >= 10000 ? `${Number((abs / 10000).toFixed(1))}M BCE` : `${Math.round(abs)} BCE`;
-    return abs >= 10000 ? `紀元前 ${Number((abs / 10000).toFixed(1))} 万年` : `紀元前 ${Math.round(abs)} 年`;
+    const big = abs >= 10000;
+    const n = big ? Number((abs / 10000).toFixed(1)) : Math.round(abs);
+    const map: Record<Lang, string> = {
+      zh: "", en: big ? `${n}M BCE` : `${n} BCE`,
+      ja: big ? `紀元前 ${n} 万年` : `紀元前 ${n} 年`,
+      ko: big ? `기원전 ${n}만 년` : `기원전 ${n}년`,
+      es: big ? `${n} M a. C.` : `${n} a. C.`,
+      fr: big ? `${n} M av. J.-C.` : `${n} av. J.-C.`,
+      de: big ? `${n} Mio. v. Chr.` : `${n} v. Chr.`,
+      pt: big ? `${n} M a.C.` : `${n} a.C.`,
+      ru: big ? `${n} млн до н. э.` : `${n} до н. э.`,
+    };
+    return map[lang];
   }
   const v = Number.isInteger(year) ? String(year) : String(Number(year.toFixed(1)));
-  return lang === "ja" ? `${v} 年` : v;
+  if (lang === "ja") return `${v} 年`;
+  if (lang === "ko") return `${v}년`;
+  if (lang === "ru") return `${v} г.`;
+  return v;
 }
 
 export const DIMENSION_LABELS: Record<Lang, Record<string, string>> = {
   zh: { E: "能量", I: "信息", C: "复杂度", A: "自主性" },
   en: { E: "Energy", I: "Information", C: "Complexity", A: "Autonomy" },
   ja: { E: "エネルギー", I: "情報", C: "複雑度", A: "自律性" },
+  ko: { E: "에너지", I: "정보", C: "복잡도", A: "자율성" },
+  es: { E: "Energía", I: "Información", C: "Complejidad", A: "Autonomía" },
+  fr: { E: "Énergie", I: "Information", C: "Complexité", A: "Autonomie" },
+  de: { E: "Energie", I: "Information", C: "Komplexität", A: "Autonomie" },
+  pt: { E: "Energia", I: "Informação", C: "Complexidade", A: "Autonomia" },
+  ru: { E: "Энергия", I: "Информация", C: "Сложность", A: "Автономия" },
 };
 
 export interface DocSection {
@@ -461,7 +610,7 @@ export interface DocSection {
   body: string[];
 }
 
-export const docsI18n: Record<"en" | "ja", { title: string; sub: string; sections: DocSection[] }> = {
+export const docsI18n: Record<string, { title: string; sub: string; sections: DocSection[] }> = {
   en: {
     title: "Reading the curve",
     sub: "Everything about the model, the rules and the sources — collected here so the timeline stays clean.",
@@ -475,6 +624,7 @@ export const docsI18n: Record<"en" | "ja", { title: string; sub: string; section
       { title: "07 · Sources and confidence", body: ["Historical entries follow Wikipedia's timelines and discipline articles; 2026 entries follow 2026 in science and primary sources such as Nature, Science, NEJM, Lancet, NASA, ESA and the Clay Mathematics Institute.", "The frontier lab ranking uses the Artificial Analysis Intelligence Index v5, taking each lab's strongest model. Scores change as models update."] },
       { title: "08 · Monitoring pipeline", body: ["Fetch → deduplicate → heuristic ranking → optional LLM scoring → candidate queue → community claim → publish → incremental rebuild."] },
       { title: "09 · Limits", body: ["Point values and contribution ratios are editorial models. Records can be wrong — use visitor notes to point that out. Serverless deployments need a managed database for votes and comments."] },
+      { title: "10 · AI operations", body: ["Seven of the ten operating steps — discovery, deduplication, pre-ranking, LLM scoring, translation, candidate drafting and validation — are automated by AI, i.e. 70%.", "Humans decide the remaining steps: final inclusion through community consensus, source verification and public scrutiny, and the editorial principles behind the narrative model."] },
     ],
   },
   ja: {
@@ -490,7 +640,10 @@ export const docsI18n: Record<"en" | "ja", { title: string; sub: string; section
       { title: "07 · 出典と信頼度", body: ["過去の項目は Wikipedia の年表と各分野の項目、2026 年の項目は 2026 in science と Nature、Science、NEJM、Lancet、NASA、ESA、Clay 研究所などの一次情報に基づきます。", "前沿ラボの順位は Artificial Analysis Intelligence Index v5 で、各ラボの最強モデルを使用します。"] },
       { title: "08 · 監視パイプライン", body: ["取得 → 重複排除 → 発見的並べ替え → LLM 評価（任意）→ 候補キュー → コミュニティ認領 → 公開 → 増分ビルド。"] },
       { title: "09 · 限界", body: ["ポイントと貢献率は編集モデルです。記録に誤りがあればコメントで指摘してください。サーバーレス環境では投票とコメントを DB に移す必要があります。"] },
+      { title: "10 · AI 運用", body: ["運用は 10 ステップで、そのうち 7 ステップ（発見・取得、重複排除、予備並べ替え、LLM 評価、翻訳、候補の下書き、検証）を AI が自動実行します。割合は 70% です。", "残りの最終収録（コミュニティ合意）、出典確認と公開での検証、編集原則の策定は人が判断します。"] },
     ],
   },
+  ...docsI18nExtra,
 };
+
 

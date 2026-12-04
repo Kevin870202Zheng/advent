@@ -11,6 +11,21 @@ export const CANDIDATES_DIR = path.join(DATA_DIR, "candidates");
 
 const dimensionsSchema = z.object({ E: z.number(), I: z.number(), C: z.number(), A: z.number() });
 const contributionSchema = z.object({ human: z.number(), ai: z.number() });
+const eventTextI18nSchema = z.object({
+  title: z.string().optional(),
+  summary: z.string().optional(),
+  narration: z.string().optional(),
+});
+const eventI18nSchema = z.object({
+  en: eventTextI18nSchema.optional(),
+  ja: eventTextI18nSchema.optional(),
+  ko: eventTextI18nSchema.optional(),
+  es: eventTextI18nSchema.optional(),
+  fr: eventTextI18nSchema.optional(),
+  de: eventTextI18nSchema.optional(),
+  pt: eventTextI18nSchema.optional(),
+  ru: eventTextI18nSchema.optional(),
+});
 
 export const eventSchema = z.object({
   id: z.string().min(1),
@@ -28,6 +43,7 @@ export const eventSchema = z.object({
   sources: z.array(z.string()),
   confidence: z.enum(["high", "medium", "low"]),
   speculative: z.boolean(),
+  i18n: eventI18nSchema.optional(),
   status: z.enum(["published", "draft", "review", "rejected"]).optional(),
   addedAt: z.string().optional(),
 });
@@ -62,6 +78,7 @@ export const candidateSchema = z.object({
     .default({ confirm: 0, doubt: 0, reject: 0 }),
   voters: z.record(z.string(), reviewVoteSchema).default({}),
   discussion: z.array(reviewCommentSchema).default([]),
+  i18n: eventI18nSchema.optional(),
 });
 
 const eventCommentSchema = z.object({

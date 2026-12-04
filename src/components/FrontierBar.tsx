@@ -3,7 +3,7 @@
 import { useState } from "react";
 import type { TechEvent } from "@/lib/types";
 import { useLang, useT } from "./i18n-context";
-import { localizeDateLabel } from "@/lib/i18n";
+import { localizeEvent } from "@/lib/i18n";
 
 function LabLogo({ domain, name }: { domain: string; name: string }) {
   const [failed, setFailed] = useState(false);
@@ -64,13 +64,16 @@ export default function FrontierBar({
           <span className="frontier-sub">{t("frontier.latestSub")}</span>
         </div>
         <div className="frontier-list">
-          {latest.map((e) => (
-            <button key={e.id} className="frontier-item" onClick={() => onSelectEvent(e.id)}>
-              <span className="frontier-date">{localizeDateLabel(e.dateLabel, lang)}</span>
-              <span className="frontier-title">{lang === "zh" ? e.title : e.titleEn || e.title}</span>
-              <span className="frontier-ai">AI {(e.contribution.ai * 100).toFixed(0)}%</span>
-            </button>
-          ))}
+          {latest.map((e) => {
+            const text = localizeEvent(e, lang);
+            return (
+              <button key={e.id} className="frontier-item" onClick={() => onSelectEvent(e.id)}>
+                <span className="frontier-date">{text.dateLabel}</span>
+                <span className="frontier-title">{text.title}</span>
+                <span className="frontier-ai">AI {(e.contribution.ai * 100).toFixed(0)}%</span>
+              </button>
+            );
+          })}
         </div>
       </section>
 

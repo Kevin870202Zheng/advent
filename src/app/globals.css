@@ -61,9 +61,8 @@ button { font: inherit; }
   backdrop-filter: blur(14px);
 }
 .brand { display: flex; align-items: baseline; gap: 12px; text-decoration: none; }
-.brand-cn { font-family: var(--serif); font-size: 17px; letter-spacing: 0.22em; }
 .brand-en { font-family: var(--mono); font-size: 10px; letter-spacing: 0.32em; color: var(--dim); }
-.topbar-right { display: flex; align-items: center; gap: 18px; }
+.topbar-right { display: flex; align-items: center; gap: 10px; }
 .boot-readout { font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: 0.1em; }
 .boot-readout b { color: var(--cold); font-weight: 500; }
 .nav-link {
@@ -72,6 +71,18 @@ button { font: inherit; }
   padding: 6px 12px; border-radius: 3px; transition: 0.2s;
 }
 .nav-link:hover { color: var(--cold); border-color: rgba(98, 231, 255, 0.4); }
+.ops-badge {
+  font-family: var(--mono); font-size: 10px; letter-spacing: 0.08em; text-decoration: none;
+  color: var(--warm); border: 1px solid rgba(217, 119, 90, 0.35); border-radius: 999px;
+  padding: 5px 10px; white-space: nowrap;
+}
+.ops-badge b { font-weight: 600; }
+.sound-toggle {
+  display: inline-flex; align-items: center; gap: 5px; font-family: var(--mono);
+  font-size: 9px; letter-spacing: 0.1em; color: var(--dim); background: transparent;
+  border: 1px solid var(--line); border-radius: 999px; padding: 5px 9px; cursor: pointer;
+}
+.sound-toggle.on { color: var(--warm); border-color: rgba(217, 119, 90, 0.4); }
 
 /* ---------- Hero ---------- */
 .hero {
@@ -254,6 +265,16 @@ button { font: inherit; }
   font-family: var(--serif); font-size: 21px; line-height: 1.8; color: var(--text);
   border-left: 2px solid var(--warm); padding: 4px 0 4px 18px; margin: 0 0 34px;
 }
+.drawer-original { margin: -12px 0 30px; padding-top: 14px; border-top: 1px solid var(--line); }
+.drawer-original summary {
+  font-family: var(--mono); font-size: 10px; letter-spacing: 0.14em; color: var(--dim);
+  cursor: pointer; list-style: none;
+}
+.drawer-original summary::-webkit-details-marker { display: none; }
+.drawer-original summary::before { content: "+ "; }
+.drawer-original[open] summary::before { content: "− "; }
+.drawer-original .drawer-summary { font-size: 13px; margin: 12px 0 10px; }
+.drawer-original .drawer-quote { font-size: 16px; margin-bottom: 0; }
 .drawer-block-title {
   font-family: var(--mono); font-size: 10px; letter-spacing: 0.24em; color: var(--dim);
   margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1px solid var(--line);
@@ -308,9 +329,12 @@ button { font: inherit; }
 }
 
 /* ---------- 语言切换 ---------- */
-.lang-switch { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; background: #fff; }
-.lang-switch button { font-family: var(--mono); font-size: 9px; letter-spacing: 0.08em; padding: 6px 9px; border: 0; background: transparent; color: var(--dim); cursor: pointer; }
-.lang-switch button.active { background: #111214; color: #fff; }
+.lang-select {
+  font-family: var(--sans); font-size: 11px; letter-spacing: 0.04em;
+  padding: 6px 24px 6px 10px; border: 1px solid var(--line); border-radius: 4px;
+  background: #fff; color: #111214; cursor: pointer;
+}
+.lang-select:focus-visible { outline: 2px solid var(--cold); outline-offset: 1px; }
 
 /* ---------- 人类 vs AI 贡献率 ---------- */
 .contrib-meter { margin-bottom: 12px; padding: 14px 20px; background: #fff; border: 1px solid var(--line); border-radius: 14px; }
@@ -446,7 +470,6 @@ body { background: var(--bg); color: var(--text); }
 ::selection { background: rgba(47, 111, 237, 0.16); }
 
 .topbar { background: rgba(250, 250, 248, 0.86); border-color: var(--line); }
-.brand-cn { color: #111214; letter-spacing: 0.14em; }
 .brand-en { color: var(--dim); }
 .boot-readout { color: var(--muted); }
 .boot-readout b { color: var(--cold); }

@@ -5,6 +5,7 @@ import { serverLang } from "@/lib/server-lang";
 import { translate } from "@/lib/i18n";
 import { LangProvider } from "@/components/i18n-context";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
+import SoundToggle from "@/components/SoundToggle";
 
 export const metadata: Metadata = {
   title: "文档 · 降临",
@@ -21,20 +22,20 @@ const sections = [
   { id: "sources", title: "数据来源与可信度" },
   { id: "pipeline", title: "监测流水线" },
   { id: "limits", title: "局限与免责" },
+  { id: "ops", title: "AI 运营占比" },
 ];
 
 export default async function DocsPage() {
   const lang = await serverLang();
   if (lang !== "zh") {
-    const d = docsI18n[lang];
+    const d = docsI18n[lang] ?? docsI18n.en;
     return (
       <div className="app docs"><LangProvider lang={lang}>
         <header className="topbar">
           <Link className="brand" href="/">
-            <span className="brand-cn">降临</span>
             <span className="brand-en">THE ADVENT</span>
           </Link>
-          <div className="topbar-right"><Link className="nav-link" href="/">← {translate(lang, "nav.back")}</Link><LanguageSwitcher /></div>
+          <div className="topbar-right"><SoundToggle /><Link className="nav-link" href="/">← {translate(lang, "nav.back")}</Link><LanguageSwitcher /></div>
         </header>
         <div className="docs-layout">
           <nav className="docs-nav" aria-label="Docs">
@@ -65,10 +66,10 @@ export default async function DocsPage() {
     <div className="app docs"><LangProvider lang={lang}>
       <header className="topbar">
         <Link className="brand" href="/">
-          <span className="brand-cn">降临</span>
           <span className="brand-en">THE ADVENT</span>
         </Link>
         <div className="topbar-right">
+          <SoundToggle />
           <Link className="nav-link" href="/">← 返回时间轴</Link>
           <LanguageSwitcher />
         </div>
@@ -154,6 +155,13 @@ export default async function DocsPage() {
             <h2>09 · 局限与免责</h2>
             <p>科技点与贡献比例是编辑性叙事模型，不是科学结论。时间轴力求忠实记录已发生的突破，但任何记录都可能出错——欢迎通过评论指出。</p>
             <p>部署到无持久化文件系统时，社区投票与评论需要改由托管数据库保存；当前版本使用本地 JSON 文件，适合本地或常驻服务器运行。</p>
+          </section>
+
+          <section className="doc-section" id="ops">
+            <h2>10 · AI 运营占比</h2>
+            <p>运营流程共 10 步，其中 7 步由 AI 自动完成，占 <strong>70%</strong>：突破发现与抓取、去重与归一化、启发式预排序、LLM 质量评分、多语言翻译、候选草稿生成、数据校验与类型检查。</p>
+            <p>剩下的 3 步由人决定：最终收录（社区共识）、来源核查与公开质疑、编辑原则与叙事模型。AI 不直接发布任何事件，所有候选仍需在审核页由访问者确认。</p>
+            <div className="doc-callout"><strong>口径</strong><span>占比 = AI 自动步骤数 ÷ 运营总步骤数（10 步）。统计的是流程环节，不代表事件内容由 AI 撰写。</span></div>
           </section>
 
           <footer className="footer">

@@ -16,6 +16,23 @@ export interface Contribution {
   ai: number;
 }
 
+export interface EventTextI18n {
+  title?: string;
+  summary?: string;
+  narration?: string;
+}
+
+export interface EventI18n {
+  en?: EventTextI18n;
+  ja?: EventTextI18n;
+  ko?: EventTextI18n;
+  es?: EventTextI18n;
+  fr?: EventTextI18n;
+  de?: EventTextI18n;
+  pt?: EventTextI18n;
+  ru?: EventTextI18n;
+}
+
 export interface TechEvent {
   id: string;
   year: number;
@@ -32,6 +49,8 @@ export interface TechEvent {
   sources: string[];
   confidence: Confidence;
   speculative: boolean;
+  /** 英文/日文正文；中文原文仍保存在 title / summary / narration */
+  i18n?: EventI18n;
   status?: "published" | "draft" | "review" | "rejected";
   addedAt?: string;
   /** 运行时计算，不存在于源数据中 */
@@ -85,4 +104,6 @@ export interface Candidate {
   votes?: VoteSummary;
   voters?: Record<string, ReviewVote>;
   discussion?: ReviewComment[];
+  /** 候选被认领后也会进入时间轴，同样支持多语言正文 */
+  i18n?: EventI18n;
 }

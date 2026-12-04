@@ -3,7 +3,7 @@
 import { useRef, useState } from "react";
 import type { TechEvent } from "@/lib/types";
 import {
-  clamp01, formatTickYear, unwarpYear, warpYear,
+  clamp01, cssPercent, formatTickYear, unwarpYear, warpYear,
 } from "@/lib/timeline";
 import { useLang, useT } from "./i18n-context";
 import { localizeYear } from "@/lib/i18n";
@@ -35,8 +35,8 @@ export default function RangeBrush({ from, to, mode, events, onSelect }: Props) 
 
   const fromP = clamp01(warpYear(from, mode));
   const toP = clamp01(warpYear(to, mode));
-  const left = `${fromP * 100}%`;
-  const width = `${Math.max(0.6, (toP - fromP) * 100)}%`;
+  const left = cssPercent(fromP * 100);
+  const width = cssPercent(Math.max(0.6, (toP - fromP) * 100));
 
   function fraction(clientX: number, rect: DOMRect) {
     return clamp01((clientX - rect.left) / rect.width);
@@ -113,8 +113,8 @@ export default function RangeBrush({ from, to, mode, events, onSelect }: Props) 
             <i
               key={e.id}
               style={{
-                left: `${warpYear(e.year, mode) * 100}%`,
-                height: `${20 + Math.min(80, Math.log10(e.impact + 1) * 32)}%`,
+                left: cssPercent(warpYear(e.year, mode) * 100),
+                height: cssPercent(20 + Math.min(80, Math.log10(e.impact + 1) * 32)),
               }}
             />
           ))}

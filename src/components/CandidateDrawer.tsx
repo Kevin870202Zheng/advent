@@ -5,6 +5,8 @@ import { ExternalLink, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { getVisitorId } from "@/lib/client-id";
 import { CONSENSUS_MIN_CONFIRM, CONSENSUS_RATIO } from "@/lib/approve-shared";
+import { localizeCandidate } from "@/lib/i18n";
+import { cssPercent } from "@/lib/timeline";
 import { useLang, useT } from "./i18n-context";
 import type { Candidate, ReviewVote } from "@/lib/types";
 
@@ -23,6 +25,7 @@ export default function CandidateDrawer({ candidate, onClose, onUpdate, onApprov
   const [comment, setComment] = useState("");
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
+  const text = candidate ? localizeCandidate(candidate, lang) : null;
 
   useEffect(() => {
     setVoterId(getVisitorId());
@@ -77,18 +80,18 @@ export default function CandidateDrawer({ candidate, onClose, onUpdate, onApprov
             transition={{ type: "spring", damping: 28, stiffness: 240 }}
             role="dialog"
             aria-modal="true"
-            aria-label={candidate.title}
+            aria-label={text?.title ?? candidate.title}
           >
             <button className="drawer-close" onClick={onClose} aria-label={t("common.close")}><X size={15} /></button>
             <div className="drawer-era">{t("candidate.claim")}</div>
-            <div className="drawer-year">{new Date(candidate.publishedAt).toLocaleDateString(lang === "zh" ? "zh-CN" : lang === "ja" ? "ja-JP" : "en-US")} · {t("candidate.signal")} {candidate.significance}</div>
-            <h2 className="drawer-title">{candidate.title}</h2>
+            <div className="drawer-year">{text?.dateLabel} · {t("candidate.signal")} {candidate.significance}</div>
+            <h2 className="drawer-title">{text?.title ?? candidate.title}</h2>
             <div className="drawer-title-en">{candidate.source}</div>
             <span className="drawer-tag">{candidate.scoring === "llm" ? t("candidate.llm") : t("candidate.heuristic")}</span>
             <span className="drawer-tag">{t("drawer.confidence")} {t(`confidence.${candidate.confidence}`)}</span>
 
-            <p className="drawer-summary">{candidate.summary || t("candidate.noSummary")}</p>
-            <blockquote className="drawer-quote">「{candidate.reason}」</blockquote>
+            <p className="drawer-summary">{text?.summary || t("candidate.noSummary")}</p>
+            <blockquote className="drawer-quote">「{text?.narration ?? candidate.reason}」</blockquote>
 
             <div className="source-list" style={{ marginBottom: 22 }}>
               <a href={candidate.url} target="_blank" rel="noreferrer"><ExternalLink size={10} /> {t("candidate.source")} ↗</a>
@@ -107,7 +110,7 @@ export default function CandidateDrawer({ candidate, onClose, onUpdate, onApprov
                     <span>{t("candidate.agreement")} {ratio}%</span>
                   </div>
                   <div className="consensus-track" style={{ marginBottom: 10 }}>
-                    <i style={{ width: `${Math.min(100, (votes.confirm / CONSENSUS_MIN_CONFIRM) * 100)}%` }} />
+                    <i style={{ width: cssPercent(Math.min(100, (votes.confirm / CONSENSUS_MIN_CONFIRM) * 100)) }} />
                   </div>
                   <div className="vote-row">
                     <button className={`vote-btn confirm ${mine === "confirm" ? "mine" : ""}`} disabled={busy} onClick={() => decide("confirm")}>{t("candidate.confirm")} {votes.confirm}</button>
