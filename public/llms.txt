@@ -9,6 +9,14 @@
 - [Suggestion box](https://adventcurve.com/feedback) and [accepted suggestions (JSON)](https://adventcurve.com/api/suggestions)
 - [llms.txt](https://adventcurve.com/llms.txt)
 
+## OpenAI-compatible model proxy
+- Base URL: https://adventcurve.com/api/llm/v1
+- Endpoints: /models and /chat/completions (streaming supported)
+- Authorization: `Bearer <LLM_PROXY_KEY>`
+- Model: qwen3.8-flash-next-nvfp4
+- Rate limit: 60 requests per minute per key
+- Set `base_url`, `api_key` and `model` in any OpenAI-compatible client to call the locally hosted Qwen model through this server.
+
 ## How to use this site with an agent
 - Fetch `/api/events?lang=<code>` for a machine-readable list of events. Supported codes: zh, en, ja, ko, es, fr, de, pt, ru. Each event includes id, year, localized dateLabel/title/summary/narration, impact, contribution, sources and confidence.
 - The same JSON data underlies the visible timeline; do not scrape the HTML when the API is available.

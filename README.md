@@ -126,6 +126,15 @@ Vercel Cron 可另设 `CRON_SECRET`（两者任一均可）。
 - 部署用 SSH 私钥在部署机 `~/.ssh/advent_deploy`，公钥已加入服务器 `ubuntu` 用户的 `authorized_keys`。
 - LLM 评分走内网千问模型：本机 macOS LaunchAgent `com.advent.qwen-tunnel` 建立反向 SSH 隧道，把服务器 `127.0.0.1:38081` 转发到本机局域网 `192.168.80.81:3001`。服务器 `/etc/advent.env`（仅 root 可读）配置 `LLM_BASE_URL=http://127.0.0.1:38081/v1`、`LLM_MODEL=qwen3.8-flash-next-nvfp4`、`LLM_API_KEY`、`ADMIN_TOKEN`。本机离线时隧道断开，抓取会回退到启发式评分，但这类候选标记为 low，不会进入待确认队列，不影响站点浏览。
 
+### 对外提供 OpenAI 兼容模型代理
+
+- 任何地点都可用标准 OpenAI 客户端调用本服务器后方的本地千问模型：
+  - `base_url`: `https://adventcurve.com/api/llm/v1`
+  - `api_key`: 服务器 `/etc/advent.env` 中的 `LLM_PROXY_KEY`（与本地模型自身的 key 不同，不要公开）
+  - `model`: `qwen3.8-flash-next-nvfp4`
+  - 支持 `/models`、`/chat/completions`（含流式返回），默认 60 次/分钟限流，可用 `LLM_PROXY_RATE_LIMIT` 调整。
+- 代理只用 `LLM_API_KEY` 与内网隧道通信，本地模型与真实 key 不暴露给调用方；写入类接口仍然单独受 `ADMIN_TOKEN` 保护。
+
 ### 访客建议与 AI 筛选
 
 - `/feedback` 提供公开建议框，访客可提交标题、具体建议、署名和来源链接；同一访客最多保留 3 条待审建议。
